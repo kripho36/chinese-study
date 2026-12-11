@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ko" data-astryx-theme="matcha">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f0f0e0" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#12140e" media="(prefers-color-scheme: dark)">
+<meta name="description" content="종이에 쓰고 확인하는 중국어 기말 대비 연습장. 계정 없이, 기기 안에만 기록합니다.">
+<meta name="robots" content="noindex">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="중국어 연습">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<title>중국어 연습실</title>
+<style>
+/*__CSS__*/
+</style>
+</head>
+<body>
+<div id="root"><div class="boot"><div class="boot-mark" lang="zh-CN" aria-hidden="true">习</div><div id="boot-msg" role="status">불러오는 중…</div></div></div>
+<div id="print-sheet" aria-hidden="true"></div>
+<script id="modules" type="application/json">/*__MODULES__*/</script>
+<script>
+(function () {
+  var msg = document.getElementById('boot-msg');
+  var fail = function (t) { if (!document.documentElement.dataset.ready) msg.textContent = t; };
+  window.__APP_VERSION__ = '/*__VERSION__*/';
+  if (!(window.HTMLScriptElement && HTMLScriptElement.supports && HTMLScriptElement.supports('importmap'))) {
+    fail('이 브라우저에서는 열 수 없어요. 최신 Chrome(안드로이드)이나 Safari(아이폰 iOS 16.4 이상)로 열어 주세요.');
+    return;
+  }
+  var mods = JSON.parse(document.getElementById('modules').textContent);
+  var bare = /*__BARE__*/;
+  var imports = {};
+  for (var k in mods) imports['@m/' + k] = URL.createObjectURL(new Blob([mods[k]], {type: 'text/javascript'}));
+  for (var b in bare) imports[b] = imports['@m/' + bare[b]];
+  var map = document.createElement('script');
+  map.type = 'importmap';
+  map.textContent = JSON.stringify({imports: imports});
+  document.head.appendChild(map);
+  addEventListener('error', function (e) { fail('앱을 여는 중 문제가 생겼어요. 새로고침해 주세요. (' + (e.message || '알 수 없는 오류') + ')'); });
+  addEventListener('unhandledrejection', function (e) { fail('앱을 여는 중 문제가 생겼어요. 새로고침해 주세요. (' + ((e.reason && e.reason.message) || '') + ')'); });
+  var main = document.createElement('script');
+  main.type = 'module';
+  main.textContent = 'import "@m//*__ENTRY__*/";';
+  document.body.appendChild(main);
+  setTimeout(function () { fail('불러오는 데 시간이 오래 걸려요. 새로고침해 주세요.'); }, 20000);
+  if ('serviceWorker' in navigator && location.protocol === 'https:') {
+    addEventListener('load', function () { navigator.serviceWorker.register('sw.js').catch(function () {}); });
+  }
+})();
+</script>
+</body>
+</html>
