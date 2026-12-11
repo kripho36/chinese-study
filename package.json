@@ -1,0 +1,14 @@
+{
+  "name": "chinese-study-room",
+  "version": "1.0.0",
+  "private": true,
+  "description": "중국어 기말 대비 종이 쓰기 연습 PWA (Astryx + React, 단일 HTML)",
+  "type": "commonjs",
+  "scripts": {
+    "build": "node tools/build.cjs",
+    "test": "node --test tests/"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
