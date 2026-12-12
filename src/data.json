@@ -791,6 +791,16 @@
    "note": ""
   },
   {
+   "id": "v3-042",
+   "lesson": "3",
+   "hanzi": "巴西",
+   "pinyin": "Bāxī",
+   "meaning": "브라질",
+   "sourceKey": "user",
+   "sourceLabel": "직접 추가한 단어",
+   "note": "보일러 브랜드 BAXI와 병음 표기가 같아요(bāxī). 나라 이름 + 人 = 그 나라 사람: 巴西人 Bāxīrén 브라질 사람."
+  },
+  {
    "id": "v3-019",
    "lesson": "3",
    "hanzi": "聪明",
