@@ -21,7 +21,7 @@ There is no package install step. Do not add npm dependencies, a bundler, or a C
 
 - `src/logic.mjs` - `StudyStore` class: state, spaced repetition, sessions, grading, backup validation. Pure JS, no DOM. UI subscribes via `subscribe`/`getVersion` (`useSyncExternalStore`). Every mutation ends in `commit()` (persists to localStorage key `chinese-study-room-v1`).
 - `src/app.mjs` - UI. React 19 + [htm](https://github.com/developit/htm) tagged templates (`html\`<${Button} label="..." />\``), no JSX. Hash routes: `#/`, `#/units`, `#/unit/<id>`, `#/review`, `#/mock`, `#/settings`, `#/session`, `#/result`.
-- `src/data.json` - 175 cards, 60 questions, `meta`. Card: `{id, lesson, hanzi, pinyin, meaning, sourceLabel, note?}`. Question: `{id, lesson, kind: 'choice'|'writing', skill, prompt, choices?, answerIndex?, answer, explanation, criteria: [{key, label, guide}], sourceLabel}`.
+- `src/data.json` - 215 cards, 60 questions, `meta`. Card: `{id, lesson, hanzi, pinyin, meaning, sourceLabel, note?}`. Question: `{id, lesson, kind: 'choice'|'writing', skill, prompt, choices?, answerIndex?, answer, explanation, criteria: [{key, label, guide}], sourceLabel}`.
 - `tools/build.cjs` - walks the import graph from `src/app.mjs`, tree-shakes `@astryxdesign/core` down to the component entry files actually imported, rewrites imports to `@m/<path>`, inlines everything into `index.html`. At runtime `src/shell.html` turns modules into Blob URLs and registers an import map.
 - `vendor/` - frozen esm.sh builds (React 19.2.0, @astryxdesign/core + theme-matcha 0.7.22, lucide-react, htm 3.1.1) and the Korean Astryx catalog. Treat as read-only.
 
