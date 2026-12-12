@@ -57,7 +57,7 @@ manifest.webmanifest    PWA 설치 정보
 icons/                  앱 아이콘
 src/app.mjs             화면 (Astryx 컴포넌트, htm 템플릿)
 src/logic.mjs           학습 로직 (DOM 없음, 테스트 대상)
-src/data.json           카드 280개 + 연습문항 60개 + 자료 설명
+src/data.json           카드 281개 + 연습문항 60개 + 자료 설명
 src/app.css             앱 전용 스타일 (Astryx 토큰 사용)
 src/shell.html          HTML 틀 + 모듈 로더
 src/sw.js               서비스워커 원본
