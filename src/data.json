@@ -1,1 +1,3776 @@
-{"meta":{"captured":"2026-12-11","scope":"1~4과, 6과 본문1까지, 7과, 관련 학습지 및 해음문화","exam":{"choice":18,"writing":12,"total":30,"points":"현재 배점은 공지에서 확인되지 않음"},"sources":[{"name":"기말고사 안내 공지 (12월 7일)","note":"선택형 18문항 + 서술형 12문항. 현재 배점은 공지에서 확인되지 않음."},{"name":"이전 학기 기말고사 5회분","note":"출제 유형만 분석. 기출 원문은 앱에 복제하지 않음. 연도마다 배점이 달라 점수를 서로 비교할 수 없음."},{"name":"이전 학기 모범답안 1회분","note":"읽고 확인한 공식 답안. 앱의 새 연습문항 정답과는 별개. 제목과 지시문이 서로 다른 문항은 새 문제로 옮기지 않음."},{"name":"1~3과 듣기 평가 해설","note":"不 변조·경성·你/您·不都/都不·주어 구별을 확인."},{"name":"한어병음 결합표","note":"ü 표기 및 음절 결합·축약 규칙 참고. 양사 个가 문장 안에서 경성 ge로 읽히는 것은 허용."},{"name":"6과 취미 복습 자료","note":"본문1·79~85쪽으로 표시된 자료. 문항별 교재 대응은 원문 대조 전."},{"name":"7과 음식 복습 자료","note":"95~102쪽으로 표시된 자료. 원래 문제와 게임 구조는 복제하지 않음."},{"name":"2·3·4과 단어 학습지 사진","note":"112개 단어·표현. 명확한 필기 오류를 교정하고 공란·불명확한 항목·친구 이름은 제외."},{"name":"해음문화 학습지","note":"찾지 못함. 확인 대기. 일반 문화 상식으로 대체하지 않음."},{"name":"7과 단어 학습지·7과 정리 학습지 사진","note":"단어 45개 중 복습 자료와 겹치지 않는 28개와 정리 문장 12개를 추가. 빈칸 양식이라 병음·뜻·중국어 답은 앱이 채운 것이고 교사 공식 정답이 아님."}]},"cards":[{"id":"v2-001","lesson":"2","hanzi":"你好！","pinyin":"Nǐ hǎo!","meaning":"안녕!","sourceKey":"photos","sourceLabel":"사용자가 제공한 수업 학습지","note":"동일한 뜻의 다른 인사말도 있을 수 있습니다. 이 카드의 표현을 기준으로 점검하세요."},{"id":"v2-002","lesson":"2","hanzi":"早上好！","pinyin":"Zǎoshang hǎo!","meaning":"좋은 아침!","sourceKey":"photos","sourceLabel":"사용자가 제공한 수업 학습지","note":"동일한 뜻의 다른 인사말도 있을 수 있습니다. 이 카드의 표현을 기준으로 점검하세요."},{"id":"v2-003","lesson":"2","hanzi":"上午好！","pinyin":"Shàngwǔ hǎo!","meaning":"안녕하세요! (오전 인사)","sourceKey":"photos","sourceLabel":"사용자가 제공한 수업 학습지","note":"동일한 뜻의 다른 인사말도 있을 수 있습니다. 이 카드의 표현을 기준으로 점검하세요."},{"id":"v2-004","lesson":"2","hanzi":"中午好！","pinyin":"Zhōngwǔ hǎo!","meaning":"안녕하세요! (점심 인사)","sourceKey":"photos","sourceLabel":"사용자가 제공한 수업 학습지","note":"동일한 뜻의 다른 인사말도 있을 수 있습니다. 이 카드의 표현을 기준으로 점검하세요."},{"id":"v2-005","lesson":"2","hanzi":"下午好！","pinyin":"Xiàwǔ hǎo!","meaning":"안녕하세요! (오후 인사)","sourceKey":"photos","sourceLabel":"사용자가 제공한 수업 학습지","note":"동일한 뜻의 다른 인사말도 있을 수 있습니다. 이 카드의 표현을 기준으로 점검하세요."},{"id":"v2-006","lesson":"2","hanzi":"晚上好！","pinyin":"Wǎnshang hǎo!","meaning":"안녕하세요! (저녁 인사)","sourceKey":"photos","sourceLabel":"사용자가 제공한 수업 학습지","note":"동일한 뜻의 다른 인사말도 있을 수 있습니다. 이 카드의 표현을 기준으로 점검하세요."},{"id":"v2-007","lesson":"2","hanzi":"晚安！","pinyin":"Wǎn'ān!","meaning":"잘 자!","sourceKey":"photos","sourceLabel":"사용자가 제공한 수업 학습지","note":"동일한 뜻의 다른 인사말도 있을 수 있습니다. 이 카드의 표현을 기준으로 점검하세요."},{"id":"v2-008","lesson":"2","hanzi":"再见！","pinyin":"Zàijiàn!","meaning":"잘 가!; 또 보자!","sourceKey":"photos","sourceLabel":"사용자가 제공한 수업 학습지","note":"동일한 뜻의 다른 인사말도 있을 수 있습니다. 이 카드의 표현을 기준으로 점검하세요."},{"id":"v2-009","lesson":"2","hanzi":"一会儿见！","pinyin":"Yíhuìr jiàn!","meaning":"좀 있다가 보자!","sourceKey":"photos","sourceLabel":"사용자가 제공한 수업 학습지","note":"동일한 뜻의 다른 인사말도 있을 수 있습니다. 이 카드의 표현을 기준으로 점검하세요."},{"id":"v2-010","lesson":"2","hanzi":"慢走！","pinyin":"Màn zǒu!","meaning":"안녕히 가세요!","sourceKey":"photos","sourceLabel":"사용자가 제공한 수업 학습지","note":"동일한 뜻의 다른 인사말도 있을 수 있습니다. 이 카드의 표현을 기준으로 점검하세요."},{"id":"v2-011","lesson":"2","hanzi":"明天见！","pinyin":"Míngtiān jiàn!","meaning":"내일 보자!","sourceKey":"photos","sourceLabel":"사용자가 제공한 수업 학습지","note":"동일한 뜻의 다른 인사말도 있을 수 있습니다. 이 카드의 표현을 기준으로 점검하세요."},{"id":"v2-012","lesson":"2","hanzi":"谢谢！","pinyin":"Xièxie!","meaning":"고마워!","sourceKey":"photos","sourceLabel":"사용자가 제공한 수업 학습지","note":"동일한 뜻의 다른 인사말도 있을 수 있습니다. 이 카드의 표현을 기준으로 점검하세요."},{"id":"v2-013","lesson":"2","hanzi":"不客气！","pinyin":"Bú kèqi!","meaning":"천만에요!","sourceKey":"photos","sourceLabel":"사용자가 제공한 수업 학습지","note":"동일한 뜻의 다른 인사말도 있을 수 있습니다. 이 카드의 표현을 기준으로 점검하세요."},{"id":"v2-014","lesson":"2","hanzi":"对不起！","pinyin":"Duìbuqǐ!","meaning":"미안해!","sourceKey":"photos","sourceLabel":"사용자가 제공한 수업 학습지","note":"동일한 뜻의 다른 인사말도 있을 수 있습니다. 이 카드의 표현을 기준으로 점검하세요."},{"id":"v2-015","lesson":"2","hanzi":"不好意思！","pinyin":"Bù hǎoyìsi!","meaning":"미안해요!; 실례합니다!","sourceKey":"photos","sourceLabel":"사용자가 제공한 수업 학습지","note":"동일한 뜻의 다른 인사말도 있을 수 있습니다. 이 카드의 표현을 기준으로 점검하세요."},{"id":"v2-016","lesson":"2","hanzi":"没事儿！","pinyin":"Méi shìr!","meaning":"괜찮아!","sourceKey":"photos","sourceLabel":"사용자가 제공한 수업 학습지","note":"동일한 뜻의 다른 인사말도 있을 수 있습니다. 이 카드의 표현을 기준으로 점검하세요."},{"id":"v2-017","lesson":"2","hanzi":"没关系！","pinyin":"Méi guānxi!","meaning":"괜찮아!","sourceKey":"photos","sourceLabel":"사용자가 제공한 수업 학습지","note":"동일한 뜻의 다른 인사말도 있을 수 있습니다. 이 카드의 표현을 기준으로 점검하세요."},{"id":"v2-018","lesson":"2","hanzi":"你好吗？","pinyin":"Nǐ hǎo ma?","meaning":"잘 지내니?","sourceKey":"photos","sourceLabel":"사용자가 제공한 수업 학습지","note":"동일한 뜻의 다른 인사말도 있을 수 있습니다. 이 카드의 표현을 기준으로 점검하세요."},{"id":"v2-019","lesson":"2","hanzi":"我很好。","pinyin":"Wǒ hěn hǎo.","meaning":"나는 잘 지내.","sourceKey":"photos","sourceLabel":"사용자가 제공한 수업 학습지","note":"동일한 뜻의 다른 인사말도 있을 수 있습니다. 이 카드의 표현을 기준으로 점검하세요."},{"id":"v2-020","lesson":"2","hanzi":"你身体好吗？","pinyin":"Nǐ shēntǐ hǎo ma?","meaning":"건강은 어때요?","sourceKey":"photos","sourceLabel":"사용자가 제공한 수업 학습지","note":"동일한 뜻의 다른 인사말도 있을 수 있습니다. 이 카드의 표현을 기준으로 점검하세요."},{"id":"v2-021","lesson":"2","hanzi":"好久不见！","pinyin":"Hǎojiǔ bú jiàn!","meaning":"오랜만이야!","sourceKey":"photos","sourceLabel":"사용자가 제공한 수업 학습지","note":"동일한 뜻의 다른 인사말도 있을 수 있습니다. 이 카드의 표현을 기준으로 점검하세요."},{"id":"v2-022","lesson":"2","hanzi":"新年快乐！","pinyin":"Xīnnián kuàilè!","meaning":"새해 복 많이 받으세요!","sourceKey":"photos","sourceLabel":"사용자가 제공한 수업 학습지","note":"동일한 뜻의 다른 인사말도 있을 수 있습니다. 이 카드의 표현을 기준으로 점검하세요."},{"id":"v2-023","lesson":"2","hanzi":"恭喜发财！","pinyin":"Gōngxǐ fācái!","meaning":"부자 되세요!","sourceKey":"photos","sourceLabel":"사용자가 제공한 수업 학습지","note":"동일한 뜻의 다른 인사말도 있을 수 있습니다. 이 카드의 표현을 기준으로 점검하세요."},{"id":"v2-024","lesson":"2","hanzi":"你累吗？","pinyin":"Nǐ lèi ma?","meaning":"너 피곤하니?","sourceKey":"photos","sourceLabel":"사용자가 제공한 수업 학습지","note":"동일한 뜻의 다른 인사말도 있을 수 있습니다. 이 카드의 표현을 기준으로 점검하세요."},{"id":"v2-025","lesson":"2","hanzi":"你忙吗？","pinyin":"Nǐ máng ma?","meaning":"너 바쁘니?","sourceKey":"photos","sourceLabel":"사용자가 제공한 수업 학습지","note":"동일한 뜻의 다른 인사말도 있을 수 있습니다. 이 카드의 표현을 기준으로 점검하세요."},{"id":"v2-026","lesson":"2","hanzi":"你渴吗？","pinyin":"Nǐ kě ma?","meaning":"너 목마르니?","sourceKey":"photos","sourceLabel":"사용자가 제공한 수업 학습지","note":"동일한 뜻의 다른 인사말도 있을 수 있습니다. 이 카드의 표현을 기준으로 점검하세요."},{"id":"v2-027","lesson":"2","hanzi":"忙","pinyin":"máng","meaning":"바쁘다","sourceKey":"photos","sourceLabel":"사용자가 제공한 수업 학습지","note":"동일한 뜻의 다른 인사말도 있을 수 있습니다. 이 카드의 표현을 기준으로 점검하세요."},{"id":"v2-028","lesson":"2","hanzi":"吗","pinyin":"ma","meaning":"의문 조사 (~하니?)","sourceKey":"photos","sourceLabel":"사용자가 제공한 수업 학습지","note":"동일한 뜻의 다른 인사말도 있을 수 있습니다. 이 카드의 표현을 기준으로 점검하세요."},{"id":"v2-029","lesson":"2","hanzi":"我","pinyin":"wǒ","meaning":"나","sourceKey":"photos","sourceLabel":"사용자가 제공한 수업 학습지","note":"동일한 뜻의 다른 인사말도 있을 수 있습니다. 이 카드의 표현을 기준으로 점검하세요."},{"id":"v2-030","lesson":"2","hanzi":"我们","pinyin":"wǒmen","meaning":"우리","sourceKey":"photos","sourceLabel":"사용자가 제공한 수업 학습지","note":"동일한 뜻의 다른 인사말도 있을 수 있습니다. 이 카드의 표현을 기준으로 점검하세요."},{"id":"v2-031","lesson":"2","hanzi":"你","pinyin":"nǐ","meaning":"너","sourceKey":"photos","sourceLabel":"사용자가 제공한 수업 학습지","note":"동일한 뜻의 다른 인사말도 있을 수 있습니다. 이 카드의 표현을 기준으로 점검하세요."},{"id":"v2-032","lesson":"2","hanzi":"您","pinyin":"nín","meaning":"당신 (높임말)","sourceKey":"photos","sourceLabel":"사용자가 제공한 수업 학습지","note":"동일한 뜻의 다른 인사말도 있을 수 있습니다. 이 카드의 표현을 기준으로 점검하세요."},{"id":"v2-033","lesson":"2","hanzi":"你们","pinyin":"nǐmen","meaning":"너희; 여러분","sourceKey":"photos","sourceLabel":"사용자가 제공한 수업 학습지","note":"동일한 뜻의 다른 인사말도 있을 수 있습니다. 이 카드의 표현을 기준으로 점검하세요."},{"id":"v3-001","lesson":"3","hanzi":"叫","pinyin":"jiào","meaning":"(이름이) ~이다; 부르다","sourceKey":"photos","sourceLabel":"사용자가 제공한 수업 학습지","note":""},{"id":"v3-002","lesson":"3","hanzi":"姓","pinyin":"xìng","meaning":"성; 성이 ~이다","sourceKey":"photos","sourceLabel":"사용자가 제공한 수업 학습지","note":""},{"id":"v3-003","lesson":"3","hanzi":"什么","pinyin":"shénme","meaning":"무엇","sourceKey":"photos","sourceLabel":"사용자가 제공한 수업 학습지","note":""},{"id":"v3-004","lesson":"3","hanzi":"认识","pinyin":"rènshi","meaning":"알다; (사람을) 알게 되다","sourceKey":"photos","sourceLabel":"사용자가 제공한 수업 학습지","note":""},{"id":"v3-005","lesson":"3","hanzi":"高兴","pinyin":"gāoxìng","meaning":"기쁘다","sourceKey":"photos","sourceLabel":"사용자가 제공한 수업 학습지","note":""},{"id":"v3-006","lesson":"3","hanzi":"名字","pinyin":"míngzi","meaning":"이름","sourceKey":"photos","sourceLabel":"사용자가 제공한 수업 학습지","note":""},{"id":"v3-007","lesson":"3","hanzi":"也","pinyin":"yě","meaning":"~도; 또한","sourceKey":"photos","sourceLabel":"사용자가 제공한 수업 학습지","note":""},{"id":"v3-008","lesson":"3","hanzi":"是","pinyin":"shì","meaning":"~이다","sourceKey":"photos","sourceLabel":"사용자가 제공한 수업 학습지","note":""},{"id":"v3-009","lesson":"3","hanzi":"哪","pinyin":"nǎ","meaning":"어느","sourceKey":"photos","sourceLabel":"사용자가 제공한 수업 학습지","note":""},{"id":"v3-010","lesson":"3","hanzi":"国","pinyin":"guó","meaning":"나라","sourceKey":"photos","sourceLabel":"사용자가 제공한 수업 학습지","note":""},{"id":"v3-011","lesson":"3","hanzi":"人","pinyin":"rén","meaning":"사람","sourceKey":"photos","sourceLabel":"사용자가 제공한 수업 학습지","note":""},{"id":"v3-012","lesson":"3","hanzi":"韩国人","pinyin":"Hánguórén","meaning":"한국인","sourceKey":"photos","sourceLabel":"사용자가 제공한 수업 학습지","note":""},{"id":"v3-013","lesson":"3","hanzi":"都","pinyin":"dōu","meaning":"모두; 다","sourceKey":"photos","sourceLabel":"사용자가 제공한 수업 학습지","note":""},{"id":"v3-014","lesson":"3","hanzi":"您贵姓？","pinyin":"Nín guìxìng?","meaning":"성이 어떻게 되세요?","sourceKey":"photos","sourceLabel":"사용자가 제공한 수업 학습지","note":""},{"id":"v3-015","lesson":"3","hanzi":"中国人","pinyin":"Zhōngguórén","meaning":"중국인","sourceKey":"photos","sourceLabel":"사용자가 제공한 수업 학습지","note":""},{"id":"v3-016","lesson":"3","hanzi":"美国人","pinyin":"Měiguórén","meaning":"미국인","sourceKey":"photos","sourceLabel":"사용자가 제공한 수업 학습지","note":""},{"id":"v3-017","lesson":"3","hanzi":"日本人","pinyin":"Rìběnrén","meaning":"일본인","sourceKey":"photos","sourceLabel":"사용자가 제공한 수업 학습지","note":""},{"id":"v3-018","lesson":"3","hanzi":"西班牙人","pinyin":"Xībānyárén","meaning":"스페인 사람","sourceKey":"photos","sourceLabel":"사용자가 제공한 수업 학습지","note":""},{"id":"v3-019","lesson":"3","hanzi":"聪明","pinyin":"cōngming","meaning":"총명하다; 똑똑하다","sourceKey":"photos","sourceLabel":"사용자가 제공한 수업 학습지","note":""},{"id":"v3-020","lesson":"3","hanzi":"学生","pinyin":"xuésheng","meaning":"학생","sourceKey":"photos","sourceLabel":"사용자가 제공한 수업 학습지","note":""},{"id":"v3-021","lesson":"3","hanzi":"你姓什么？","pinyin":"Nǐ xìng shénme?","meaning":"너는 성이 뭐니?","sourceKey":"photos","sourceLabel":"사용자가 제공한 수업 학습지","note":""},{"id":"v3-022","lesson":"3","hanzi":"我姓王。","pinyin":"Wǒ xìng Wáng.","meaning":"내 성은 왕이야.","sourceKey":"photos","sourceLabel":"사용자가 제공한 수업 학습지","note":""},{"id":"v3-023","lesson":"3","hanzi":"认识你，我很高兴。","pinyin":"Rènshi nǐ, wǒ hěn gāoxìng.","meaning":"너를 알게 되어 나는 매우 기뻐.","sourceKey":"photos","sourceLabel":"사용자가 제공한 수업 학습지","note":""},{"id":"v3-024","lesson":"3","hanzi":"认识你，我也很高兴。","pinyin":"Rènshi nǐ, wǒ yě hěn gāoxìng.","meaning":"너를 알게 되어 나도 매우 기뻐.","sourceKey":"photos","sourceLabel":"사용자가 제공한 수업 학습지","note":""},{"id":"v3-025","lesson":"3","hanzi":"老师好！","pinyin":"Lǎoshī hǎo!","meaning":"선생님, 안녕하세요!","sourceKey":"photos","sourceLabel":"사용자가 제공한 수업 학습지","note":""},{"id":"v3-026","lesson":"3","hanzi":"你好，你是哪国人？","pinyin":"Nǐ hǎo, nǐ shì nǎ guó rén?","meaning":"안녕, 너는 어느 나라 사람이니?","sourceKey":"photos","sourceLabel":"사용자가 제공한 수업 학습지","note":""},{"id":"v3-027","lesson":"3","hanzi":"我是韩国人。","pinyin":"Wǒ shì Hánguórén.","meaning":"나는 한국인이야.","sourceKey":"photos","sourceLabel":"사용자가 제공한 수업 학습지","note":""},{"id":"v3-028","lesson":"3","hanzi":"你叫什么名字？","pinyin":"Nǐ jiào shénme míngzi?","meaning":"너는 이름이 뭐니?","sourceKey":"photos","sourceLabel":"사용자가 제공한 수업 학습지","note":""},{"id":"v3-029","lesson":"3","hanzi":"我叫……。","pinyin":"Wǒ jiào …….","meaning":"내 이름은 ……이야.","sourceKey":"photos","sourceLabel":"사용자가 제공한 수업 학습지","note":""},{"id":"v3-030","lesson":"3","hanzi":"他也是韩国人吗？","pinyin":"Tā yě shì Hánguórén ma?","meaning":"그도 한국인이니?","sourceKey":"photos","sourceLabel":"사용자가 제공한 수업 학습지","note":""},{"id":"v3-031","lesson":"3","hanzi":"对，我们都是韩国人。","pinyin":"Duì, wǒmen dōu shì Hánguórén.","meaning":"맞아, 우리는 모두 한국인이야.","sourceKey":"photos","sourceLabel":"사용자가 제공한 수업 학습지","note":""},{"id":"v4-001","lesson":"4","hanzi":"有","pinyin":"yǒu","meaning":"있다","sourceKey":"photos","sourceLabel":"사용자가 제공한 수업 학습지","note":""},{"id":"v4-002","lesson":"4","hanzi":"几","pinyin":"jǐ","meaning":"몇","sourceKey":"photos","sourceLabel":"사용자가 제공한 수업 학습지","note":""},{"id":"v4-003","lesson":"4","hanzi":"口","pinyin":"kǒu","meaning":"식구; 가족 수를 세는 단위","sourceKey":"photos","sourceLabel":"사용자가 제공한 수업 학습지","note":""},{"id":"v4-004","lesson":"4","hanzi":"爸爸","pinyin":"bàba","meaning":"아빠","sourceKey":"photos","sourceLabel":"사용자가 제공한 수업 학습지","note":""},{"id":"v4-005","lesson":"4","hanzi":"妈妈","pinyin":"māma","meaning":"엄마","sourceKey":"photos","sourceLabel":"사용자가 제공한 수업 학습지","note":""},{"id":"v4-006","lesson":"4","hanzi":"和","pinyin":"hé","meaning":"~와/과; ~하고","sourceKey":"photos","sourceLabel":"사용자가 제공한 수업 학습지","note":""},{"id":"v4-007","lesson":"4","hanzi":"个","pinyin":"gè","meaning":"개; 사람·사물 등을 세는 단위","sourceKey":"photos","sourceLabel":"사용자가 제공한 수업 학습지","note":""},{"id":"v4-008","lesson":"4","hanzi":"呢","pinyin":"ne","meaning":"~는요?","sourceKey":"photos","sourceLabel":"사용자가 제공한 수업 학습지","note":""},{"id":"v4-009","lesson":"4","hanzi":"做","pinyin":"zuò","meaning":"하다","sourceKey":"photos","sourceLabel":"사용자가 제공한 수업 학습지","note":""},{"id":"v4-010","lesson":"4","hanzi":"工作","pinyin":"gōngzuò","meaning":"일; 일하다","sourceKey":"photos","sourceLabel":"사용자가 제공한 수업 학습지","note":""},{"id":"v4-011","lesson":"4","hanzi":"教授","pinyin":"jiàoshòu","meaning":"교수","sourceKey":"photos","sourceLabel":"사용자가 제공한 수업 학습지","note":""},{"id":"v4-012","lesson":"4","hanzi":"研究员","pinyin":"yánjiūyuán","meaning":"연구원","sourceKey":"photos","sourceLabel":"사용자가 제공한 수업 학습지","note":""},{"id":"v4-013","lesson":"4","hanzi":"爷爷","pinyin":"yéye","meaning":"할아버지(친할아버지)","sourceKey":"photos","sourceLabel":"사용자가 제공한 수업 학습지","note":""},{"id":"v4-014","lesson":"4","hanzi":"奶奶","pinyin":"nǎinai","meaning":"할머니(친할머니)","sourceKey":"photos","sourceLabel":"사용자가 제공한 수업 학습지","note":""},{"id":"v4-015","lesson":"4","hanzi":"姥爷","pinyin":"lǎoye","meaning":"외할아버지","sourceKey":"photos","sourceLabel":"사용자가 제공한 수업 학습지","note":""},{"id":"v4-016","lesson":"4","hanzi":"姥姥","pinyin":"lǎolao","meaning":"외할머니","sourceKey":"photos","sourceLabel":"사용자가 제공한 수업 학습지","note":""},{"id":"v4-017","lesson":"4","hanzi":"哥哥","pinyin":"gēge","meaning":"형; 오빠","sourceKey":"photos","sourceLabel":"사용자가 제공한 수업 학습지","note":""},{"id":"v4-018","lesson":"4","hanzi":"姐姐","pinyin":"jiějie","meaning":"누나; 언니","sourceKey":"photos","sourceLabel":"사용자가 제공한 수업 학습지","note":""},{"id":"v4-019","lesson":"4","hanzi":"妹妹","pinyin":"mèimei","meaning":"여동생","sourceKey":"photos","sourceLabel":"사용자가 제공한 수업 학습지","note":""},{"id":"v4-020","lesson":"4","hanzi":"弟弟","pinyin":"dìdi","meaning":"남동생","sourceKey":"photos","sourceLabel":"사용자가 제공한 수업 학습지","note":""},{"id":"v4-021","lesson":"4","hanzi":"没有","pinyin":"méiyǒu","meaning":"없다","sourceKey":"photos","sourceLabel":"사용자가 제공한 수업 학습지","note":""},{"id":"v4-022","lesson":"4","hanzi":"只有","pinyin":"zhǐyǒu","meaning":"~만 있다","sourceKey":"photos","sourceLabel":"사용자가 제공한 수업 학습지","note":""},{"id":"v4-023","lesson":"4","hanzi":"两","pinyin":"liǎng","meaning":"둘","sourceKey":"photos","sourceLabel":"사용자가 제공한 수업 학습지","note":""},{"id":"v4-024","lesson":"4","hanzi":"哪儿","pinyin":"nǎr","meaning":"어디","sourceKey":"photos","sourceLabel":"사용자가 제공한 수업 학습지","note":""},{"id":"v4-025","lesson":"4","hanzi":"大夫","pinyin":"dàifu","meaning":"의사","sourceKey":"photos","sourceLabel":"사용자가 제공한 수업 학습지","note":""},{"id":"v4-026","lesson":"4","hanzi":"医院","pinyin":"yīyuàn","meaning":"병원","sourceKey":"photos","sourceLabel":"사용자가 제공한 수업 학습지","note":""},{"id":"v4-027","lesson":"4","hanzi":"高中","pinyin":"gāozhōng","meaning":"고등학교","sourceKey":"photos","sourceLabel":"사용자가 제공한 수업 학습지","note":""},{"id":"v4-028","lesson":"4","hanzi":"学生","pinyin":"xuésheng","meaning":"학생","sourceKey":"photos","sourceLabel":"사용자가 제공한 수업 학습지","note":""},{"id":"v4-029","lesson":"4","hanzi":"英语","pinyin":"Yīngyǔ","meaning":"영어","sourceKey":"photos","sourceLabel":"사용자가 제공한 수업 학습지","note":""},{"id":"v4-030","lesson":"4","hanzi":"面包","pinyin":"miànbāo","meaning":"빵","sourceKey":"photos","sourceLabel":"사용자가 제공한 수업 학습지","note":""},{"id":"v4-031","lesson":"4","hanzi":"汉语","pinyin":"Hànyǔ","meaning":"중국어","sourceKey":"photos","sourceLabel":"사용자가 제공한 수업 학습지","note":""},{"id":"v4-032","lesson":"4","hanzi":"书","pinyin":"shū","meaning":"책","sourceKey":"photos","sourceLabel":"사용자가 제공한 수업 학습지","note":""},{"id":"v4-033","lesson":"4","hanzi":"铅笔","pinyin":"qiānbǐ","meaning":"연필","sourceKey":"photos","sourceLabel":"사용자가 제공한 수업 학습지","note":""},{"id":"v4-034","lesson":"4","hanzi":"忙","pinyin":"máng","meaning":"바쁘다","sourceKey":"photos","sourceLabel":"사용자가 제공한 수업 학습지","note":""},{"id":"v4-035","lesson":"4","hanzi":"银行","pinyin":"yínháng","meaning":"은행","sourceKey":"photos","sourceLabel":"사용자가 제공한 수업 학습지","note":""},{"id":"v4-036","lesson":"4","hanzi":"律师","pinyin":"lǜshī","meaning":"변호사","sourceKey":"photos","sourceLabel":"사용자가 제공한 수업 학습지","note":""},{"id":"v4-037","lesson":"4","hanzi":"会计师","pinyin":"kuàijìshī","meaning":"회계사","sourceKey":"photos","sourceLabel":"사용자가 제공한 수업 학습지","note":""},{"id":"v4-038","lesson":"4","hanzi":"公司职员","pinyin":"gōngsī zhíyuán","meaning":"회사원","sourceKey":"photos","sourceLabel":"사용자가 제공한 수업 학습지","note":""},{"id":"v4-039","lesson":"4","hanzi":"工程师","pinyin":"gōngchéngshī","meaning":"엔지니어; 기술자","sourceKey":"photos","sourceLabel":"사용자가 제공한 수업 학습지","note":""},{"id":"v4-040","lesson":"4","hanzi":"公务员","pinyin":"gōngwùyuán","meaning":"공무원","sourceKey":"photos","sourceLabel":"사용자가 제공한 수업 학습지","note":""},{"id":"v4-041","lesson":"4","hanzi":"教室","pinyin":"jiàoshì","meaning":"교실","sourceKey":"photos","sourceLabel":"사용자가 제공한 수업 학습지","note":""},{"id":"v4-042","lesson":"4","hanzi":"上课","pinyin":"shàng kè","meaning":"수업하다; 수업을 듣다","sourceKey":"photos","sourceLabel":"사용자가 제공한 수업 학습지","note":""},{"id":"v4-043","lesson":"4","hanzi":"宿舍","pinyin":"sùshè","meaning":"기숙사","sourceKey":"photos","sourceLabel":"사용자가 제공한 수업 학습지","note":""},{"id":"v4-044","lesson":"4","hanzi":"上网","pinyin":"shàng wǎng","meaning":"인터넷에 접속하다","sourceKey":"photos","sourceLabel":"사용자가 제공한 수업 학습지","note":""},{"id":"v4-045","lesson":"4","hanzi":"韩语","pinyin":"Hányǔ","meaning":"한국어","sourceKey":"photos","sourceLabel":"사용자가 제공한 수업 학습지","note":""},{"id":"v4-046","lesson":"4","hanzi":"日语","pinyin":"Rìyǔ","meaning":"일본어","sourceKey":"photos","sourceLabel":"사용자가 제공한 수업 학습지","note":""},{"id":"v4-047","lesson":"4","hanzi":"法语","pinyin":"Fǎyǔ","meaning":"프랑스어","sourceKey":"photos","sourceLabel":"사용자가 제공한 수업 학습지","note":""},{"id":"v4-048","lesson":"4","hanzi":"今天","pinyin":"jīntiān","meaning":"오늘","sourceKey":"photos","sourceLabel":"사용자가 제공한 수업 학습지","note":""},{"id":"v6-001","lesson":"6","hanzi":"爱好","pinyin":"àihào","meaning":"취미","sourceKey":"teacher6","sourceLabel":"6과 수업 복습 자료 어휘","note":"수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."},{"id":"v6-002","lesson":"6","hanzi":"喜欢","pinyin":"xǐhuan","meaning":"좋아하다","sourceKey":"teacher6","sourceLabel":"6과 수업 복습 자료 어휘","note":"수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."},{"id":"v6-003","lesson":"6","hanzi":"美食店","pinyin":"měishídiàn","meaning":"맛집","sourceKey":"teacher6","sourceLabel":"6과 수업 복습 자료 어휘","note":"수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."},{"id":"v6-004","lesson":"6","hanzi":"探访","pinyin":"tànfǎng","meaning":"탐방하다; 방문하다","sourceKey":"teacher6","sourceLabel":"6과 수업 복습 자료 어휘","note":"수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."},{"id":"v6-005","lesson":"6","hanzi":"棒球","pinyin":"bàngqiú","meaning":"야구","sourceKey":"teacher6","sourceLabel":"6과 수업 복습 자료 어휘","note":"수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."},{"id":"v6-006","lesson":"6","hanzi":"篮球","pinyin":"lánqiú","meaning":"농구","sourceKey":"teacher6","sourceLabel":"6과 수업 복습 자료 어휘","note":"수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."},{"id":"v6-007","lesson":"6","hanzi":"排球","pinyin":"páiqiú","meaning":"배구","sourceKey":"teacher6","sourceLabel":"6과 수업 복습 자료 어휘","note":"수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."},{"id":"v6-008","lesson":"6","hanzi":"足球","pinyin":"zúqiú","meaning":"축구","sourceKey":"teacher6","sourceLabel":"6과 수업 복습 자료 어휘","note":"수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."},{"id":"v6-009","lesson":"6","hanzi":"弹钢琴","pinyin":"tán gāngqín","meaning":"피아노를 치다","sourceKey":"teacher6","sourceLabel":"6과 수업 복습 자료 어휘","note":"수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."},{"id":"v6-010","lesson":"6","hanzi":"弹吉他","pinyin":"tán jítā","meaning":"기타를 치다","sourceKey":"teacher6","sourceLabel":"6과 수업 복습 자료 어휘","note":"수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."},{"id":"v6-011","lesson":"6","hanzi":"吹笛子","pinyin":"chuī dízi","meaning":"피리를 불다","sourceKey":"teacher6","sourceLabel":"6과 수업 복습 자료 어휘","note":"수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."},{"id":"v6-012","lesson":"6","hanzi":"拉小提琴","pinyin":"lā xiǎotíqín","meaning":"바이올린을 켜다","sourceKey":"teacher6","sourceLabel":"6과 수업 복습 자료 어휘","note":"수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."},{"id":"v6-013","lesson":"6","hanzi":"羽毛球","pinyin":"yǔmáoqiú","meaning":"배드민턴","sourceKey":"teacher6","sourceLabel":"6과 수업 복습 자료 어휘","note":"수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."},{"id":"v6-014","lesson":"6","hanzi":"乒乓球","pinyin":"pīngpāngqiú","meaning":"탁구","sourceKey":"teacher6","sourceLabel":"6과 수업 복습 자료 어휘","note":"수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."},{"id":"v6-015","lesson":"6","hanzi":"网球","pinyin":"wǎngqiú","meaning":"테니스","sourceKey":"teacher6","sourceLabel":"6과 수업 복습 자료 어휘","note":"수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."},{"id":"v6-016","lesson":"6","hanzi":"保龄球","pinyin":"bǎolíngqiú","meaning":"볼링","sourceKey":"teacher6","sourceLabel":"6과 수업 복습 자료 어휘","note":"수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."},{"id":"v6-017","lesson":"6","hanzi":"拍照","pinyin":"pāizhào","meaning":"사진을 찍다","sourceKey":"teacher6","sourceLabel":"6과 수업 복습 자료 어휘","note":"수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."},{"id":"v6-018","lesson":"6","hanzi":"画画儿","pinyin":"huà huàr","meaning":"그림을 그리다","sourceKey":"teacher6","sourceLabel":"6과 수업 복습 자료 어휘","note":"수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."},{"id":"v6-019","lesson":"6","hanzi":"跳舞","pinyin":"tiàowǔ","meaning":"춤을 추다","sourceKey":"teacher6","sourceLabel":"6과 수업 복습 자료 어휘","note":"수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."},{"id":"v6-020","lesson":"6","hanzi":"散步","pinyin":"sànbù","meaning":"산책하다","sourceKey":"teacher6","sourceLabel":"6과 수업 복습 자료 어휘","note":"수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."},{"id":"v6-021","lesson":"6","hanzi":"当然","pinyin":"dāngrán","meaning":"당연하다; 물론이다","sourceKey":"teacher6","sourceLabel":"6과 수업 복습 자료 어휘","note":"수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."},{"id":"v6-022","lesson":"6","hanzi":"问题","pinyin":"wèntí","meaning":"문제","sourceKey":"teacher6","sourceLabel":"6과 수업 복습 자료 어휘","note":"수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."},{"id":"v6-023","lesson":"6","hanzi":"行","pinyin":"xíng","meaning":"괜찮다; 가능하다","sourceKey":"teacher6","sourceLabel":"6과 수업 복습 자료 어휘","note":"수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."},{"id":"v6-024","lesson":"6","hanzi":"没问题","pinyin":"méi wèntí","meaning":"문제없다","sourceKey":"teacher6","sourceLabel":"6과 수업 복습 자료 어휘","note":"수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."},{"id":"v6-025","lesson":"6","hanzi":"会","pinyin":"huì","meaning":"~할 줄 알다 (배운 능력)","sourceKey":"teacher6","sourceLabel":"6과 수업 복습 자료 어휘","note":"수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."},{"id":"v6-026","lesson":"6","hanzi":"想","pinyin":"xiǎng","meaning":"~하고 싶다","sourceKey":"teacher6","sourceLabel":"6과 수업 복습 자료 어휘","note":"수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."},{"id":"v6-027","lesson":"6","hanzi":"教教","pinyin":"jiāojiao","meaning":"좀 가르쳐 주다","sourceKey":"teacher6","sourceLabel":"6과 수업 복습 자료 어휘","note":"수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."},{"id":"v6-028","lesson":"6","hanzi":"尝尝","pinyin":"chángchang","meaning":"좀 맛보다","sourceKey":"teacher6","sourceLabel":"6과 수업 복습 자료 어휘","note":"수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."},{"id":"v6-029","lesson":"6","hanzi":"踢","pinyin":"tī","meaning":"(발로) 차다","sourceKey":"teacher6","sourceLabel":"6과 수업 복습 자료 어휘","note":"수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."},{"id":"v6-030","lesson":"6","hanzi":"打","pinyin":"dǎ","meaning":"(손으로 공을) 치다; 구기 운동을 하다","sourceKey":"teacher6","sourceLabel":"6과 수업 복습 자료 어휘","note":"수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."},{"id":"v6-031","lesson":"6","hanzi":"加入","pinyin":"jiārù","meaning":"가입하다; 참가하다","sourceKey":"teacher6","sourceLabel":"6과 수업 복습 자료 어휘","note":"수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."},{"id":"v6-032","lesson":"6","hanzi":"棒球队","pinyin":"bàngqiúduì","meaning":"야구팀","sourceKey":"teacher6","sourceLabel":"6과 수업 복습 자료 어휘","note":"수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."},{"id":"v6-033","lesson":"6","hanzi":"中国菜","pinyin":"Zhōngguócài","meaning":"중국 요리","sourceKey":"teacher6","sourceLabel":"6과 수업 복습 자료 어휘","note":"수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."},{"id":"v6-034","lesson":"6","hanzi":"做菜","pinyin":"zuò cài","meaning":"요리하다","sourceKey":"teacher6","sourceLabel":"6과 수업 복습 자료 어휘","note":"수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."},{"id":"v6-035","lesson":"6","hanzi":"游泳","pinyin":"yóuyǒng","meaning":"수영하다","sourceKey":"teacher6","sourceLabel":"6과 수업 복습 자료 어휘","note":"수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."},{"id":"v6-036","lesson":"6","hanzi":"那","pinyin":"nà","meaning":"그; 그러면","sourceKey":"teacher6","sourceLabel":"6과 수업 복습 자료 어휘","note":"수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."},{"id":"v6-037","lesson":"6","hanzi":"哪","pinyin":"nǎ","meaning":"어느","sourceKey":"teacher6","sourceLabel":"6과 수업 복습 자료 어휘","note":"수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."},{"id":"v6-038","lesson":"6","hanzi":"的","pinyin":"de","meaning":"~의 (소유·수식 조사)","sourceKey":"teacher6","sourceLabel":"6과 수업 복습 자료 어휘","note":"수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."},{"id":"v6-039","lesson":"6","hanzi":"太好了","pinyin":"tài hǎo le","meaning":"정말 좋다!","sourceKey":"teacher6","sourceLabel":"6과 수업 복습 자료 어휘","note":"수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."},{"id":"v6-040","lesson":"6","hanzi":"吧","pinyin":"ba","meaning":"~하자 (권유·제안 조사)","sourceKey":"teacher6","sourceLabel":"6과 수업 복습 자료 어휘","note":"수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."},{"id":"v6-041","lesson":"6","hanzi":"不会","pinyin":"bú huì","meaning":"~할 줄 모른다","sourceKey":"teacher6","sourceLabel":"6과 수업 복습 자료 어휘","note":"수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."},{"id":"v6-042","lesson":"6","hanzi":"不想","pinyin":"bù xiǎng","meaning":"~하고 싶지 않다","sourceKey":"teacher6","sourceLabel":"6과 수업 복습 자료 어휘","note":"수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."},{"id":"v6-043","lesson":"6","hanzi":"没有","pinyin":"méiyǒu","meaning":"없다","sourceKey":"teacher6","sourceLabel":"6과 수업 복습 자료 어휘","note":"수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."},{"id":"v7-001","lesson":"7","hanzi":"辣椒","pinyin":"làjiāo","meaning":"고추","sourceKey":"teacher7","sourceLabel":"7과 수업 복습 자료 어휘","note":"수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."},{"id":"v7-002","lesson":"7","hanzi":"大蒜","pinyin":"dàsuàn","meaning":"마늘","sourceKey":"teacher7","sourceLabel":"7과 수업 복습 자료 어휘","note":"수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."},{"id":"v7-003","lesson":"7","hanzi":"味道","pinyin":"wèidào","meaning":"맛","sourceKey":"teacher7","sourceLabel":"7과 수업 복습 자료 어휘","note":"수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."},{"id":"v7-004","lesson":"7","hanzi":"麻辣烫","pinyin":"málàtàng","meaning":"마라탕","sourceKey":"teacher7","sourceLabel":"7과 수업 복습 자료 어휘","note":"수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."},{"id":"v7-005","lesson":"7","hanzi":"麻婆豆腐","pinyin":"mápódòufu","meaning":"마파두부","sourceKey":"teacher7","sourceLabel":"7과 수업 복습 자료 어휘","note":"수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."},{"id":"v7-006","lesson":"7","hanzi":"辣子鸡","pinyin":"làzijī","meaning":"라쯔지 (고추 닭요리)","sourceKey":"teacher7","sourceLabel":"7과 수업 복습 자료 어휘","note":"수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."},{"id":"v7-007","lesson":"7","hanzi":"火锅","pinyin":"huǒguō","meaning":"훠궈; 중국식 샤브샤브","sourceKey":"teacher7","sourceLabel":"7과 수업 복습 자료 어휘","note":"수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."},{"id":"v7-008","lesson":"7","hanzi":"所以","pinyin":"suǒyǐ","meaning":"그래서","sourceKey":"teacher7","sourceLabel":"7과 수업 복습 자료 어휘","note":"수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."},{"id":"v7-009","lesson":"7","hanzi":"因为","pinyin":"yīnwèi","meaning":"왜냐하면; ~때문에","sourceKey":"teacher7","sourceLabel":"7과 수업 복습 자료 어휘","note":"수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."},{"id":"v7-010","lesson":"7","hanzi":"电脑","pinyin":"diànnǎo","meaning":"컴퓨터","sourceKey":"teacher7","sourceLabel":"7과 수업 복습 자료 어휘","note":"수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."},{"id":"v7-011","lesson":"7","hanzi":"因特网","pinyin":"yīntèwǎng","meaning":"인터넷","sourceKey":"teacher7","sourceLabel":"7과 수업 복습 자료 어휘","note":"수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."},{"id":"v7-012","lesson":"7","hanzi":"手机","pinyin":"shǒujī","meaning":"휴대전화","sourceKey":"teacher7","sourceLabel":"7과 수업 복습 자료 어휘","note":"수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."},{"id":"v7-013","lesson":"7","hanzi":"代表","pinyin":"dàibiǎo","meaning":"대표하다; 대표","sourceKey":"teacher7","sourceLabel":"7과 수업 복습 자료 어휘","note":"수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."},{"id":"v7-014","lesson":"7","hanzi":"下次","pinyin":"xià cì","meaning":"다음번","sourceKey":"teacher7","sourceLabel":"7과 수업 복습 자료 어휘","note":"수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."},{"id":"v7-015","lesson":"7","hanzi":"怎么样","pinyin":"zěnmeyàng","meaning":"어떠하다; 어떻다","sourceKey":"teacher7","sourceLabel":"7과 수업 복습 자료 어휘","note":"수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."},{"id":"v7-016","lesson":"7","hanzi":"尝尝","pinyin":"chángchang","meaning":"좀 맛보다","sourceKey":"teacher7","sourceLabel":"7과 수업 복습 자료 어휘","note":"수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."},{"id":"v7-017","lesson":"7","hanzi":"请","pinyin":"qǐng","meaning":"청하다; ~해 주세요; 초대하다; 대접하다","sourceKey":"teacher7","sourceLabel":"7과 수업 복습 자료 어휘","note":"수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."},{"id":"v7-018","lesson":"7","hanzi":"请客","pinyin":"qǐngkè","meaning":"한턱내다; 대접하다","sourceKey":"teacher7","sourceLabel":"7과 수업 복습 자료 어휘","note":"수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."},{"id":"v7-019","lesson":"7","hanzi":"什么的","pinyin":"shénme de","meaning":"~따위; ~등","sourceKey":"teacher7","sourceLabel":"7과 수업 복습 자료 어휘","note":"수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."},{"id":"v7-020","lesson":"7","hanzi":"流行","pinyin":"liúxíng","meaning":"유행하다","sourceKey":"teacher7","sourceLabel":"7과 수업 복습 자료 어휘","note":"수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."},{"id":"v7-021","lesson":"7","hanzi":"四川","pinyin":"Sìchuān","meaning":"쓰촨(사천) [지명]","sourceKey":"sheet7","sourceLabel":"7과 단어 학습지","note":"학습지에는 간화자만 인쇄돼 있어요. 병음과 뜻은 앱이 채운 답이니 교재와 대조하세요."},{"id":"v7-022","lesson":"7","hanzi":"吃","pinyin":"chī","meaning":"먹다","sourceKey":"sheet7","sourceLabel":"7과 단어 학습지","note":"학습지에는 뜻만 인쇄돼 있어요. 간화자와 병음은 앱이 채운 답이니 교재와 대조하세요."},{"id":"v7-023","lesson":"7","hanzi":"过","pinyin":"guo","meaning":"~한 적 있다 (경험)","sourceKey":"sheet7","sourceLabel":"7과 단어 학습지","note":"학습지에는 간화자만 인쇄돼 있어요. 병음과 뜻은 앱이 채운 답이니 교재와 대조하세요."},{"id":"v7-024","lesson":"7","hanzi":"没","pinyin":"méi","meaning":"~하지 않았다","sourceKey":"sheet7","sourceLabel":"7과 단어 학습지","note":"학습지에는 뜻만 인쇄돼 있어요. 간화자와 병음은 앱이 채운 답이니 교재와 대조하세요."},{"id":"v7-025","lesson":"7","hanzi":"放","pinyin":"fàng","meaning":"넣다","sourceKey":"sheet7","sourceLabel":"7과 단어 학습지","note":"학습지에는 뜻만 인쇄돼 있어요. 간화자와 병음은 앱이 채운 답이니 교재와 대조하세요."},{"id":"v7-026","lesson":"7","hanzi":"多","pinyin":"duō","meaning":"많다","sourceKey":"sheet7","sourceLabel":"7과 단어 학습지","note":"학습지에는 뜻만 인쇄돼 있어요. 간화자와 병음은 앱이 채운 답이니 교재와 대조하세요."},{"id":"v7-027","lesson":"7","hanzi":"辣","pinyin":"là","meaning":"맵다","sourceKey":"sheet7","sourceLabel":"7과 단어 학습지","note":"학습지에는 뜻만 인쇄돼 있어요. 간화자와 병음은 앱이 채운 답이니 교재와 대조하세요."},{"id":"v7-028","lesson":"7","hanzi":"现在","pinyin":"xiànzài","meaning":"지금","sourceKey":"sheet7","sourceLabel":"7과 단어 학습지","note":"학습지에는 뜻만 인쇄돼 있어요. 간화자와 병음은 앱이 채운 답이니 교재와 대조하세요."},{"id":"v7-029","lesson":"7","hanzi":"流行的","pinyin":"liúxíng de","meaning":"유행하는 (것)","sourceKey":"sheet7","sourceLabel":"7과 단어 학습지","note":"학습지에는 간화자만 인쇄돼 있어요. 병음과 뜻은 앱이 채운 답이니 교재와 대조하세요."},{"id":"v7-030","lesson":"7","hanzi":"辣的","pinyin":"là de","meaning":"매운 것","sourceKey":"sheet7","sourceLabel":"7과 단어 학습지","note":"학습지에는 간화자만 인쇄돼 있어요. 병음과 뜻은 앱이 채운 답이니 교재와 대조하세요."},{"id":"v7-031","lesson":"7","hanzi":"去","pinyin":"qù","meaning":"가다","sourceKey":"sheet7","sourceLabel":"7과 단어 학습지","note":"학습지에는 뜻만 인쇄돼 있어요. 간화자와 병음은 앱이 채운 답이니 교재와 대조하세요."},{"id":"v7-032","lesson":"7","hanzi":"图书馆","pinyin":"túshūguǎn","meaning":"도서관","sourceKey":"sheet7","sourceLabel":"7과 단어 학습지","note":"학습지에는 간화자만 인쇄돼 있어요. 병음과 뜻은 앱이 채운 답이니 교재와 대조하세요."},{"id":"v7-033","lesson":"7","hanzi":"饭","pinyin":"fàn","meaning":"밥","sourceKey":"sheet7","sourceLabel":"7과 단어 학습지","note":"학습지에는 뜻만 인쇄돼 있어요. 간화자와 병음은 앱이 채운 답이니 교재와 대조하세요."},{"id":"v7-034","lesson":"7","hanzi":"北京烤鸭","pinyin":"Běijīng kǎoyā","meaning":"베이징 카오야 (북경 오리구이)","sourceKey":"sheet7","sourceLabel":"7과 단어 학습지","note":"학습지에는 간화자만 인쇄돼 있어요. 병음과 뜻은 앱이 채운 답이니 교재와 대조하세요."},{"id":"v7-035","lesson":"7","hanzi":"外面","pinyin":"wàimian","meaning":"밖; 바깥","sourceKey":"sheet7","sourceLabel":"7과 단어 학습지","note":"학습지에는 간화자만 인쇄돼 있어요. 병음과 뜻은 앱이 채운 답이니 교재와 대조하세요."},{"id":"v7-036","lesson":"7","hanzi":"冷","pinyin":"lěng","meaning":"춥다","sourceKey":"sheet7","sourceLabel":"7과 단어 학습지","note":"학습지에는 뜻만 인쇄돼 있어요. 간화자와 병음은 앱이 채운 답이니 교재와 대조하세요."},{"id":"v7-037","lesson":"7","hanzi":"出去","pinyin":"chūqu","meaning":"나가다","sourceKey":"sheet7","sourceLabel":"7과 단어 학습지","note":"학습지에는 간화자만 인쇄돼 있어요. 병음과 뜻은 앱이 채운 답이니 교재와 대조하세요."},{"id":"v7-038","lesson":"7","hanzi":"汉堡包","pinyin":"hànbǎobāo","meaning":"햄버거","sourceKey":"sheet7","sourceLabel":"7과 단어 학습지","note":"학습지에는 간화자만 인쇄돼 있어요. 병음과 뜻은 앱이 채운 답이니 교재와 대조하세요."},{"id":"v7-039","lesson":"7","hanzi":"坐下","pinyin":"zuòxia","meaning":"앉다","sourceKey":"sheet7","sourceLabel":"7과 단어 학습지","note":"학습지에는 간화자만 인쇄돼 있어요. 병음과 뜻은 앱이 채운 답이니 교재와 대조하세요."},{"id":"v7-040","lesson":"7","hanzi":"巧克力","pinyin":"qiǎokèlì","meaning":"초콜릿","sourceKey":"sheet7","sourceLabel":"7과 단어 학습지","note":"학습지에는 간화자만 인쇄돼 있어요. 병음과 뜻은 앱이 채운 답이니 교재와 대조하세요."},{"id":"v7-041","lesson":"7","hanzi":"布丁","pinyin":"bùdīng","meaning":"푸딩","sourceKey":"sheet7","sourceLabel":"7과 단어 학습지","note":"학습지에는 간화자만 인쇄돼 있어요. 병음과 뜻은 앱이 채운 답이니 교재와 대조하세요."},{"id":"v7-042","lesson":"7","hanzi":"卡片","pinyin":"kǎpiàn","meaning":"카드","sourceKey":"sheet7","sourceLabel":"7과 단어 학습지","note":"학습지에는 간화자만 인쇄돼 있어요. 병음과 뜻은 앱이 채운 답이니 교재와 대조하세요."},{"id":"v7-043","lesson":"7","hanzi":"扑克","pinyin":"pūkè","meaning":"포커; 트럼프 카드","sourceKey":"sheet7","sourceLabel":"7과 단어 학습지","note":"학습지에는 간화자만 인쇄돼 있어요. 병음과 뜻은 앱이 채운 답이니 교재와 대조하세요."},{"id":"v7-044","lesson":"7","hanzi":"热狗","pinyin":"règǒu","meaning":"핫도그","sourceKey":"sheet7","sourceLabel":"7과 단어 학습지","note":"학습지에는 뜻만 인쇄돼 있어요. 간화자와 병음은 앱이 채운 답이니 교재와 대조하세요."},{"id":"v7-045","lesson":"7","hanzi":"景气","pinyin":"jǐngqì","meaning":"경기 (경제 상황)","sourceKey":"sheet7","sourceLabel":"7과 단어 학습지","note":"학습지에는 간화자만 인쇄돼 있어요. 병음과 뜻은 앱이 채운 답이니 교재와 대조하세요."},{"id":"v7-046","lesson":"7","hanzi":"东坡肉","pinyin":"dōngpōròu","meaning":"동파육","sourceKey":"sheet7","sourceLabel":"7과 단어 학습지","note":"학습지에는 간화자만 인쇄돼 있어요. 병음과 뜻은 앱이 채운 답이니 교재와 대조하세요."},{"id":"v7-047","lesson":"7","hanzi":"叫花鸡","pinyin":"jiàohuājī","meaning":"거지닭 (진흙에 싸서 구운 닭 요리)","sourceKey":"sheet7","sourceLabel":"7과 단어 학습지","note":"학습지에는 간화자만 인쇄돼 있어요. 병음과 뜻은 앱이 채운 답이니 교재와 대조하세요."},{"id":"v7-048","lesson":"7","hanzi":"佛跳墙","pinyin":"fótiàoqiáng","meaning":"불도장 (푸젠 지방 고급 탕 요리)","sourceKey":"sheet7","sourceLabel":"7과 단어 학습지","note":"학습지에는 간화자만 인쇄돼 있어요. 병음과 뜻은 앱이 채운 답이니 교재와 대조하세요."},{"id":"v7-049","lesson":"7","hanzi":"你吃过四川菜吗？","pinyin":"Nǐ chīguo Sìchuān cài ma?","meaning":"너 쓰촨 요리 먹어 본 적 있니?","sourceKey":"summary7","sourceLabel":"7과 정리 학습지","note":"학습지에는 한국어만 있어요. 중국어는 앱이 쓴 예시 답안이에요(교사 공식 정답 아님). 학습지 제목과 같은 문장이에요."},{"id":"v7-050","lesson":"7","hanzi":"味道怎么样？","pinyin":"Wèidào zěnmeyàng?","meaning":"맛이 어때?","sourceKey":"summary7","sourceLabel":"7과 정리 학습지","note":"학습지에는 한국어만 있어요. 중국어는 앱이 쓴 예시 답안이에요(교사 공식 정답 아님). 怎么样 의문문에는 吗를 붙이지 않아요."},{"id":"v7-051","lesson":"7","hanzi":"我还没吃过四川菜。","pinyin":"Wǒ hái méi chīguo Sìchuān cài.","meaning":"나는 아직 (쓰촨 요리를) 먹어 본 적이 없어.","sourceKey":"summary7","sourceLabel":"7과 정리 학습지","note":"학습지에는 한국어만 있어요. 중국어는 앱이 쓴 예시 답안이에요(교사 공식 정답 아님). 학습지 틀: 我(还)没吃(过)四川菜。 경험의 부정은 没…过."},{"id":"v7-052","lesson":"7","hanzi":"四川菜的代表有什么？","pinyin":"Sìchuān cài de dàibiǎo yǒu shénme?","meaning":"쓰촨 요리의 대표는 뭐가 있어?","sourceKey":"summary7","sourceLabel":"7과 정리 학습지","note":"학습지에는 한국어만 있어요. 중국어는 앱이 쓴 예시 답안이에요(교사 공식 정답 아님). 의문사 什么는 답이 들어갈 자리에 그대로 둬요."},{"id":"v7-053","lesson":"7","hanzi":"四川菜的味道很辣。","pinyin":"Sìchuān cài de wèidào hěn là.","meaning":"쓰촨 요리는 맛이 아주 매워.","sourceKey":"summary7","sourceLabel":"7과 정리 학습지","note":"학습지에는 한국어만 있어요. 중국어는 앱이 쓴 예시 답안이에요(교사 공식 정답 아님). 아주 = 很 (非常도 가능). 四川菜很辣。처럼 줄여 쓸 수도 있어요."},{"id":"v7-054","lesson":"7","hanzi":"我很喜欢吃辣的。","pinyin":"Wǒ hěn xǐhuan chī là de.","meaning":"나는 매운 것을 아주 좋아해.","sourceKey":"summary7","sourceLabel":"7과 정리 학습지","note":"학습지에는 한국어만 있어요. 중국어는 앱이 쓴 예시 답안이에요(교사 공식 정답 아님). 我很喜欢辣的。도 가능. 辣的 = 매운 것(的로 명사화)."},{"id":"v7-055","lesson":"7","hanzi":"今天我请你吃麻辣烫。","pinyin":"Jīntiān wǒ qǐng nǐ chī málàtàng.","meaning":"오늘은 내가 마라탕 사 줄게.","sourceKey":"summary7","sourceLabel":"7과 정리 학습지","note":"학습지에는 한국어만 있어요. 중국어는 앱이 쓴 예시 답안이에요(교사 공식 정답 아님). 请 + 사람 + 吃 + 음식 = (사람)에게 (음식)을 사 주다."},{"id":"v7-056","lesson":"7","hanzi":"谢谢，下次我请你。","pinyin":"Xièxie, xià cì wǒ qǐng nǐ.","meaning":"고마워, 다음번엔 내가 살게.","sourceKey":"summary7","sourceLabel":"7과 정리 학습지","note":"학습지에는 한국어만 있어요. 중국어는 앱이 쓴 예시 답안이에요(교사 공식 정답 아님). 下次我请客。도 가능."},{"id":"v7-057","lesson":"7","hanzi":"我吃过火锅。","pinyin":"Wǒ chīguo huǒguō.","meaning":"나는 훠궈를 먹어 본 적이 있어.","sourceKey":"summary7","sourceLabel":"7과 정리 학습지","note":"학습지에는 한국어만 있어요. 중국어는 앱이 쓴 예시 답안이에요(교사 공식 정답 아님). 过는 동사 바로 뒤. 경험에는 了를 쓰지 않아요."},{"id":"v7-058","lesson":"7","hanzi":"因为外面很冷，所以我不想出去。","pinyin":"Yīnwèi wàimian hěn lěng, suǒyǐ wǒ bù xiǎng chūqu.","meaning":"바깥이 아주 추워서, 나는 나가고 싶지 않아.","sourceKey":"summary7","sourceLabel":"7과 정리 학습지","note":"학습지에는 한국어만 있어요. 중국어는 앱이 쓴 예시 답안이에요(교사 공식 정답 아님). 因为(원인)…，所以(결과)… 순서."},{"id":"v7-059","lesson":"7","hanzi":"因为很辣，所以我喜欢四川菜。","pinyin":"Yīnwèi hěn là, suǒyǐ wǒ xǐhuan Sìchuān cài.","meaning":"아주 매워서, 나는 쓰촨 요리를 좋아해.","sourceKey":"summary7","sourceLabel":"7과 정리 학습지","note":"학습지에는 한국어만 있어요. 중국어는 앱이 쓴 예시 답안이에요(교사 공식 정답 아님). 因为四川菜很辣，所以我很喜欢。처럼 써도 돼요."},{"id":"v7-060","lesson":"7","hanzi":"没 + 동사 + 过","pinyin":"méi + 동사 + guo","meaning":"경험의 부정형: ___ + 동사 + 过 (~한 적 없다)","sourceKey":"summary7","sourceLabel":"7과 정리 학습지","note":"학습지에는 한국어만 있어요. 중국어는 앱이 쓴 예시 답안이에요(교사 공식 정답 아님). 不가 아니라 没. 예: 我没吃过。"}],"questions":[{"id":"q1-01","lesson":"1","kind":"choice","skill":"병음","prompt":"j·q·x 바로 뒤에 ü가 결합할 때 적용하는 병음 표기 규칙은?","choices":["ü를 항상 ou로 바꾼다.","ü의 두 점을 생략하여 u로 적되 ü의 소릿값은 유지한다.","ü의 두 점과 성조 부호를 모두 없앤다.","ü 앞에 w를 덧붙인다."],"answerIndex":1,"answer":"ü의 두 점을 생략하여 u로 적되 ü의 소릿값은 유지한다.","explanation":"j·q·x 뒤에서는 ü의 두 점만 생략한다. 표기에 u가 보이더라도 이때의 소릿값은 ü이다.","criteria":[{"key":"rule","label":"두 점 생략 규칙","guide":"j·q·x 뒤에서 두 점만 생략하고 소릿값은 유지하는 선택지를 고른다."}],"sourceKey":"exam2026","sourceLabel":"기출 유형을 참고한 새 연습문항"},{"id":"q1-02","lesson":"1","kind":"choice","skill":"병음","prompt":"n 또는 l에 ü를 결합해 음절을 적는다. j·q·x의 경우와 달리 필요한 처리는?","choices":["ü를 i로 바꾼다.","n과 l을 y로 바꾼다.","성조만 표시하고 두 점은 없앤다.","u와 구별하도록 ü의 두 점을 유지한다."],"answerIndex":3,"answer":"u와 구별하도록 ü의 두 점을 유지한다.","explanation":"n·l 뒤에서는 u와 ü가 구별되므로 ü의 두 점을 남긴다.","criteria":[{"key":"rule","label":"n/l 뒤의 ü","guide":"n·l 뒤 ü의 두 점을 유지한다는 규칙을 고른다."}],"sourceKey":"exam2026","sourceLabel":"기출 유형을 참고한 새 연습문항"},{"id":"q1-03","lesson":"1","kind":"choice","skill":"병음","prompt":"성모 없이 i·u·ü가 각각 하나의 음절을 이룰 때의 표기 대응으로 맞는 것은? 성조는 이 문항에서 고려하지 않는다.","choices":["i→yi, u→wu, ü→yu","i→i, u→u, ü→ü","i→yi, u→yu, ü→wu","i→wi, u→wu, ü→yü"],"answerIndex":0,"answer":"i→yi, u→wu, ü→yu","explanation":"이 세 운모가 단독 음절이 되면 각각 yi·wu·yu로 쓴다. yu에서는 ü의 두 점을 적지 않는다.","criteria":[{"key":"rule","label":"단독 음절 표기","guide":"i→yi, u→wu, ü→yu의 세 대응을 확인한다."}],"sourceKey":"exam2026","sourceLabel":"기출 유형을 참고한 새 연습문항"},{"id":"q1-04","lesson":"1","kind":"choice","skill":"병음","prompt":"성모 뒤에 붙은 iou·uei·uen의 축약 표기를 순서대로 바르게 연결한 것은?","choices":["iou→io, uei→ue, uen→ue","iou→iu, uei→ei, uen→en","iou→iu, uei→ui, uen→un","iou→you, uei→wei, uen→wen"],"answerIndex":2,"answer":"iou→iu, uei→ui, uen→un","explanation":"성모 뒤에서는 iou→iu, uei→ui, uen→un으로 줄여 적는다. 성모가 없는 경우의 표기와 구별한다.","criteria":[{"key":"rule","label":"성모 뒤 축약","guide":"성모가 있다는 조건 아래 세 축약형을 정확히 고른다."}],"sourceKey":"exam2026","sourceLabel":"기출 유형을 참고한 새 연습문항"},{"id":"q1-05","lesson":"1","kind":"choice","skill":"성조","prompt":"你好를 끊지 않고 자연스럽게 말한다. 병음은 기초교재 관례대로 기본 성조를 적고, 실제 발음의 변조는 따로 설명할 때 맞는 것은?","choices":["기본 표기는 2성+3성, 실제 발음도 2성+3성이다.","기본 표기는 3성+3성, 실제 발음은 2성+3성이다.","기본 표기는 3성+3성, 실제 발음은 3성+2성이다.","기본 표기와 실제 발음이 모두 4성+3성이다."],"answerIndex":1,"answer":"기본 표기는 3성+3성, 실제 발음은 2성+3성이다.","explanation":"기본 병음은 Nǐ hǎo이다. 두 3성이 연속하면 앞의 3성을 실제로는 2성으로 발음하지만, 이 문항의 교재식 표기에서는 기본 3성을 남긴다.","criteria":[{"key":"rule","label":"표기와 발음의 구별","guide":"기본 3+3과 실제 2+3을 구별한다."}],"sourceKey":"exam2026","sourceLabel":"기출 유형을 참고한 새 연습문항","pinyin":"Nǐ hǎo.","meaning":"안녕."},{"id":"q1-06","lesson":"1","kind":"choice","skill":"성조","prompt":"不是와 不好의 不를 비교한다. 이 문제은행은 不의 변조를 문장 병음에 반영한다. 두 표현의 不에 대한 설명으로 맞는 것은?","choices":["둘 다 뒤 음절과 관계없이 4성이다.","둘 다 2성이다.","不是에서는 4성, 不好에서는 2성이다.","不是에서는 2성, 不好에서는 4성이다."],"answerIndex":3,"answer":"不是에서는 2성, 不好에서는 4성이다.","explanation":"是(shì)는 4성이므로 不는 bú가 된다. 好(hǎo)는 3성이므로 不는 기본 성조인 bù를 유지한다.","criteria":[{"key":"rule","label":"不의 변조 조건","guide":"4성 앞에서만 이 두 예문의 不가 2성으로 바뀜을 확인한다."}],"sourceKey":"exam2026","sourceLabel":"기출 유형을 참고한 새 연습문항","pinyin":"bú shì; bù hǎo","meaning":"~이 아니다; 좋지 않다"},{"id":"q1-07","lesson":"1","kind":"writing","skill":"병음","prompt":"다음 결합을 축약하여 성조 부호까지 적고, 사용한 축약 규칙 3개를 쓰시오: l+iou(2성), g+uei(1성), l+uen(4성). 각 괄호는 완성된 음절의 성조이다.","answer":"liú, guī, lùn. 성모 뒤에서 iou→iu, uei→ui, uen→un으로 축약한다.","explanation":"성모 뒤의 운모를 각각 iu·ui·un으로 줄인다. iu·ui에서는 뒤에 적힌 모음에 성조 부호를 붙여 liú·guī로 쓰고, un에서는 u에 붙여 lùn으로 쓴다.","criteria":[{"key":"pinyin","label":"축약 병음과 성조","guide":"liú, guī, lùn을 순서대로 쓴다."},{"key":"rule","label":"세 축약 규칙","guide":"성모 뒤에서 iou→iu, uei→ui, uen→un임을 적는다."}],"sourceKey":"exam2026","sourceLabel":"기출 유형을 참고한 새 연습문항","pinyin":"liú; guī; lùn"},{"id":"q1-08","lesson":"1","kind":"writing","skill":"병음","prompt":"女는 n+ü의 3성, 绿은 l+ü의 4성이다. 두 글자의 병음을 순서대로 쓰고, 이때 ü의 두 점을 남겨야 하는 이유를 설명하시오. 뜻은 쓰지 않는다.","answer":"nǚ, lǜ. n· l 뒤에서는 u와 구별하기 위해 ü의 두 점을 유지한다.","explanation":"j·q·x 뒤의 생략 규칙을 n·l에 그대로 적용하지 않는다. nǚ와 lǜ는 두 점과 성조 부호를 모두 적는다.","criteria":[{"key":"pinyin","label":"ü와 성조 표시","guide":"nǚ, lǜ를 순서대로 정확히 쓴다."},{"key":"rule","label":"두 점 유지 이유","guide":"n·l 뒤에서는 u와 ü를 구별해야 함을 설명한다."}],"sourceKey":"exam2026","sourceLabel":"기출 유형을 참고한 새 연습문항","pinyin":"nǚ; lǜ"},{"id":"q1-09","lesson":"1","kind":"writing","skill":"성조","prompt":"是를 부정하는 두 글자 표현을 간화자와 병음으로 쓰고, 不의 성조가 정해지는 이유를 설명하시오. 병음에는 不의 실제 변조를 반영한다.","answer":"不是","explanation":"不의 기본 성조는 4성이지만 뒤의 是가 4성이므로 2성 bú로 바뀐다.","criteria":[{"key":"hanzi","label":"是의 부정","guide":"不是를 쓴다."},{"key":"pinyin","label":"변조 반영 병음","guide":"bú shì로 적는다. bù shì는 이 문항의 표기 조건에 맞지 않는다."},{"key":"rule","label":"변조 이유","guide":"4성인 shì 앞에서 不가 2성으로 변한다고 설명한다."}],"sourceKey":"exam2026","sourceLabel":"기출 유형을 참고한 새 연습문항","pinyin":"bú shì","meaning":"~이 아니다"},{"id":"q1-10","lesson":"1","kind":"writing","skill":"성조","prompt":"你好의 병음을 기본 성조로 적고, 두 음절을 이어 말할 때의 실제 성조 변화를 설명하시오. 이어서 你好吗의 吗를 경성으로 적을 때 성조 부호를 붙이는지도 설명하시오.","answer":"你好: 기본 성조 3+3, 연속 발음 2+3. 吗: 경성이므로 성조 부호를 붙이지 않는다.","explanation":"교재식 병음 nǐ hǎo와 실제 연속 발음 ní hǎo를 구별한다. 의문 조사 吗는 ma로 적고 성조 부호를 붙이지 않는다.","criteria":[{"key":"pinyin","label":"기본 성조 표기","guide":"nǐ hǎo를 적는다."},{"key":"rule","label":"변조와 경성","guide":"실제 3+3→2+3 및 경성 ma의 무성조 부호 표기를 모두 설명한다."}],"sourceKey":"exam2026","sourceLabel":"기출 유형을 참고한 새 연습문항","pinyin":"nǐ hǎo; ma"},{"id":"q2-01","lesson":"2","kind":"choice","skill":"상황","prompt":"아침에 처음 만난 친구에게 시간대에 맞는 인사를 하려고 한다. 보기 중 알맞은 것은?","choices":["晚安！","下午好！","早上好！","晚上好！"],"answerIndex":2,"answer":"早上好！","explanation":"早上好는 아침 인사이다. 晚安은 잠자리에 들 때의 인사이며, 下午好와 晚上好는 다른 시간대에 쓴다.","criteria":[{"key":"meaning","label":"아침 인사","guide":"早上好가 아침 인사임을 구별한다."}],"sourceKey":"exam2026","sourceLabel":"기출 유형을 참고한 새 연습문항","pinyin":"Zǎoshang hǎo!","meaning":"좋은 아침!"},{"id":"q2-02","lesson":"2","kind":"choice","skill":"상황","prompt":"잠자리에 들려는 친구에게 “잘 자!”라는 뜻만 전하려고 한다. 가장 직접적으로 맞는 표현은?","choices":["晚安！","中午好！","谢谢！","你忙吗？"],"answerIndex":0,"answer":"晚安！","explanation":"晚安은 잠자리에 들 때 “잘 자”라고 인사하는 말이다. 晚上好와 용도를 구별한다.","criteria":[{"key":"meaning","label":"취침 인사","guide":"晚安을 고른다."}],"sourceKey":"exam2026","sourceLabel":"기출 유형을 참고한 새 연습문항","pinyin":"Wǎn'ān!","meaning":"잘 자!"},{"id":"q2-03","lesson":"2","kind":"choice","skill":"상황","prompt":"도움을 받은 친구가 谢谢라고 했다. 그 감사에 “천만에”라고 답하는 표현은?","choices":["对不起！","明天见！","新年快乐！","不客气！"],"answerIndex":3,"answer":"不客气！","explanation":"감사에 대한 응답은 不客气이다. 문장 병음에는 不가 4성 kè 앞에서 bú로 바뀌는 것을 반영한다.","criteria":[{"key":"meaning","label":"감사에 대한 응답","guide":"不客气가 감사에 대한 응답임을 확인한다."}],"sourceKey":"exam2026","sourceLabel":"기출 유형을 참고한 새 연습문항","pinyin":"Bú kèqi!","meaning":"천만에!"},{"id":"q2-04","lesson":"2","kind":"choice","skill":"상황","prompt":"친구가 실수한 뒤 对不起라고 사과했다. “괜찮아”라는 뜻으로 그 사과를 받아 주는 것은?","choices":["好久不见！","没关系！","恭喜发财！","你渴吗？"],"answerIndex":1,"answer":"没关系！","explanation":"没关系는 상대의 사과에 괜찮다고 답할 때 쓸 수 있다. 다른 보기들은 사과 수용 표현이 아니다.","criteria":[{"key":"meaning","label":"사과를 받아 주기","guide":"没关系를 고른다."}],"sourceKey":"exam2026","sourceLabel":"기출 유형을 참고한 새 연습문항","pinyin":"Méi guānxi!","meaning":"괜찮아!"},{"id":"q2-05","lesson":"2","kind":"choice","skill":"뜻","prompt":"상대가 피곤한지 예·아니요로 대답할 수 있게 묻는 중국어 질문은?","choices":["你忙吗？","你渴吗？","你累吗？","你好吗？"],"answerIndex":2,"answer":"你累吗？","explanation":"累는 피곤하다, 忙은 바쁘다, 渴는 목마르다이다. 吗는 예·아니요로 대답할 수 있는 질문을 만든다.","criteria":[{"key":"meaning","label":"累의 뜻","guide":"피곤한지를 묻는 你累吗？를 고른다."}],"sourceKey":"exam2026","sourceLabel":"기출 유형을 참고한 새 연습문항","pinyin":"Nǐ lèi ma?","meaning":"너 피곤하니?"},{"id":"q2-06","lesson":"2","kind":"choice","skill":"뜻","prompt":"내일 다시 만날 약속이 있는 친구에게 “내일 보자!”라고 말하는 표현은?","choices":["明天见！","一会儿见！","慢走！","上午好！"],"answerIndex":0,"answer":"明天见！","explanation":"明天은 내일이다. 一会儿见는 잠시 뒤에 보자는 말이며, 慢走는 떠나는 상대에게 하는 배웅 인사이다.","criteria":[{"key":"meaning","label":"헤어질 때 시간 표현","guide":"明天见를 고른다."}],"sourceKey":"exam2026","sourceLabel":"기출 유형을 참고한 새 연습문항","pinyin":"Míngtiān jiàn!","meaning":"내일 보자!"},{"id":"q2-07","lesson":"2","kind":"writing","skill":"문장","prompt":"你们을 주어로 사용하여 “너희는 바쁘니?”를 간화자와 병음으로 쓰시오. 예·아니요로 답하는 질문이 되도록 吗를 쓴다.","answer":"你们忙吗？","explanation":"주어 你们 뒤에 忙을 두고 문장 끝에 吗를 붙인다. 们과 吗는 경성이다.","criteria":[{"key":"hanzi","label":"질문 완성","guide":"你们忙吗？를 쓴다."},{"key":"pinyin","label":"성조와 경성","guide":"Nǐmen máng ma?로 쓰고 men·ma에 성조 부호를 붙이지 않는다."}],"sourceKey":"exam2026","sourceLabel":"기출 유형을 참고한 새 연습문항","pinyin":"Nǐmen máng ma?","meaning":"너희는 바쁘니?"},{"id":"q2-08","lesson":"2","kind":"writing","skill":"어순","prompt":"주어진 말을 각각 한 번씩 사용하여 “나는 아주 피곤해”라는 문장을 만들고 한국어 뜻을 쓰시오: 累 / 我 / 很. 병음은 요구하지 않는다.","answer":"我很累。","explanation":"기본 어순은 주어 我 + 정도부사 很 + 형용사 累이다. 很은 이 문장에서 “아주/매우”로 풀이한다.","criteria":[{"key":"order","label":"어순","guide":"我很累。의 순서로 배열한다."},{"key":"meaning","label":"해석","guide":"내가 아주 피곤하다는 뜻을 쓴다."}],"sourceKey":"exam2026","sourceLabel":"기출 유형을 참고한 새 연습문항","meaning":"나는 아주 피곤해."},{"id":"q2-09","lesson":"2","kind":"writing","skill":"상황","prompt":"“여러분, 좋은 저녁이에요!”를 你们과 晚上好를 모두 사용하여 간화자와 병음으로 쓰시오. 잠자리에 들 때의 인사가 아니라 저녁에 만났을 때의 인사이다.","answer":"你们晚上好！","explanation":"저녁에 만나는 인사는 晚上好이다. 晚安은 취침 인사이므로 이 상황의 답으로 쓰지 않는다. 병음은 3성의 기본 표기를 유지한다.","criteria":[{"key":"hanzi","label":"저녁 인사 문장","guide":"你们晚上好！를 쓴다. 你们 뒤의 쉼표는 허용한다."},{"key":"pinyin","label":"인사 병음","guide":"Nǐmen wǎnshang hǎo!를 쓴다. men과 shang은 경성으로 적는다."}],"sourceKey":"exam2026","sourceLabel":"기출 유형을 참고한 새 연습문항","pinyin":"Nǐmen wǎnshang hǎo!","meaning":"여러분, 좋은 저녁이에요!"},{"id":"q2-10","lesson":"2","kind":"writing","skill":"문장","prompt":"감사 표현 다음에 내일 다시 만나자는 인사를 이어서, “고마워, 내일 보자!”를 간화자와 병음으로 쓰시오.","answer":"谢谢，明天见！","explanation":"谢谢는 감사, 明天见는 다음 날 다시 만남을 약속하는 인사이다. 谢谢의 둘째 음절은 경성으로 적는다.","criteria":[{"key":"hanzi","label":"감사와 작별 인사","guide":"谢谢，明天见！를 쓴다. 문장 부호의 동등한 변형은 허용한다."},{"key":"pinyin","label":"병음","guide":"Xièxie, míngtiān jiàn!를 쓰고 둘째 xie는 경성으로 적는다."}],"sourceKey":"exam2026","sourceLabel":"기출 유형을 참고한 새 연습문항","pinyin":"Xièxie, míngtiān jiàn!","meaning":"고마워, 내일 보자!"},{"id":"q3-01","lesson":"3","kind":"choice","skill":"문장","prompt":"남학생의 성이 王이라는 사실만 말하려고 한다. 전체 이름을 말하거나 국적을 말하지 않는 문장은?","choices":["他叫王明。","他姓王。","他是中国人。","他姓李。"],"answerIndex":1,"answer":"他姓王。","explanation":"姓은 성씨를 말할 때 쓴다. 叫王明은 이름을 말하며, 中国人은 국적 표현이다.","criteria":[{"key":"hanzi","label":"성씨 표현","guide":"他姓王。를 고른다."}],"sourceKey":"exam2026","sourceLabel":"기출 유형을 참고한 새 연습문항","pinyin":"Tā xìng Wáng.","meaning":"그의 성은 왕이다."},{"id":"q3-02","lesson":"3","kind":"choice","skill":"문장","prompt":"她是美国人。의 是를 부정하여 “그녀는 미국인이 아니다”로 바꾼 것은?","choices":["她没是美国人。","她不美国人。","她是不美国人。","她不是美国人。"],"answerIndex":3,"answer":"她不是美国人。","explanation":"是의 부정은 不是이다. 不를 是 앞에 놓으며 병음은 bú shì로 적는다.","criteria":[{"key":"rule","label":"是의 부정","guide":"不是 구조를 고른다."}],"sourceKey":"exam2026","sourceLabel":"기출 유형을 참고한 새 연습문항","pinyin":"Tā bú shì Měiguórén.","meaning":"그녀는 미국인이 아니다."},{"id":"q3-03","lesson":"3","kind":"choice","skill":"어순","prompt":"앞서 다른 사람들도 모두 학생이라고 말했다. 이번에는 他们을 주어로 “그들도 모두 학생이다”라고 하려 한다. 也와 都를 함께 쓴 기본 어순은?","choices":["他们也都是学生。","他们都也是学生。","他们是也都学生。","他们也是都学生。"],"answerIndex":0,"answer":"他们也都是学生。","explanation":"이 문항에서는 주어 뒤에 也都를 두고, 그 뒤에 是学生을 놓는다. 也는 “또한”, 都는 해당 사람들 전체를 가리킨다.","criteria":[{"key":"order","label":"也·都의 위치","guide":"他们 + 也 + 都 + 是学生의 순서를 고른다."}],"sourceKey":"exam2026","sourceLabel":"기출 유형을 참고한 새 연습문항","pinyin":"Tāmen yě dōu shì xuésheng.","meaning":"그들도 모두 학생이다."},{"id":"q3-04","lesson":"3","kind":"choice","skill":"뜻","prompt":"세 사람 가운데 한국인도 있고 한국인이 아닌 사람도 있다. “그들이 모두 한국인인 것은 아니다”라는 부분 부정을 정확히 나타내는 문장은?","choices":["他们都是韩国人。","他们都不是韩国人。","他们不都是韩国人。","他们也是韩国人。"],"answerIndex":2,"answer":"他们不都是韩国人。","explanation":"不都는 모두 그렇다는 판단을 부정한다. 都不는 각각에 대해 부정하므로, 한 명도 한국인이 없다는 뜻이 된다.","criteria":[{"key":"meaning","label":"부분 부정","guide":"他们不都是韩国人。를 고른다."}],"sourceKey":"exam2026","sourceLabel":"기출 유형을 참고한 새 연습문항","pinyin":"Tāmen bù dōu shì Hánguórén.","meaning":"그들이 모두 한국인인 것은 아니다."},{"id":"q3-05","lesson":"3","kind":"choice","skill":"뜻","prompt":"세 사람을 확인했더니 한국인이 한 명도 없다. 이 세 사람을 他们으로 가리키며 전원 부정을 나타내는 문장은?","choices":["他们都是韩国人。","他们都不是韩国人。","他们不都是韩国人。","他们也是韩国人。"],"answerIndex":1,"answer":"他们都不是韩国人。","explanation":"주어 + 都 + 不 + 是는 해당 사람 전원에 대해 “~이 아니다”라고 말한다. 不都는 전원이 그렇다는 것만 부정하므로 여기의 정확한 뜻과 다르다.","criteria":[{"key":"meaning","label":"전원 부정","guide":"他们都不是韩国人。를 고른다."}],"sourceKey":"exam2026","sourceLabel":"기출 유형을 참고한 새 연습문항","pinyin":"Tāmen dōu bú shì Hánguórén.","meaning":"그들 중 한국인은 한 명도 없다."},{"id":"q3-06","lesson":"3","kind":"choice","skill":"문장","prompt":"남학생 한 명의 이름이 무엇인지 직접 묻는다. 什么를 의문사로 쓰는 일반적인 정보 의문문으로 맞는 것은?","choices":["他叫什么名字吗？","他什么名字叫？","他叫吗什么名字？","他叫什么名字？"],"answerIndex":3,"answer":"他叫什么名字？","explanation":"이름을 묻는 직접 의문문은 他叫什么名字？이다. 什么를 정보 의문사로 쓰는 이 문장에는 다시 吗를 덧붙이지 않는다.","criteria":[{"key":"rule","label":"의문사 질문","guide":"什么를 목적어 자리에 두고 吗를 덧붙이지 않은 문장을 고른다."}],"sourceKey":"exam2026","sourceLabel":"기출 유형을 참고한 새 연습문항","pinyin":"Tā jiào shénme míngzi?","meaning":"그는 이름이 무엇이니?"},{"id":"q3-07","lesson":"3","kind":"writing","skill":"문장","prompt":"이름 전체가 王明(왕밍)인 사람이 자기 이름을 소개한다. 我와 叫를 사용하여 “내 이름은 왕밍이다”를 간화자와 병음으로 쓰시오. 王은 Wáng, 明은 Míng이다.","answer":"我叫王明。","explanation":"전체 이름을 소개하므로 叫를 쓴다. 姓은 성씨만 말하는 데 쓰므로 姓王明으로 쓰지 않는다.","criteria":[{"key":"hanzi","label":"전체 이름 소개","guide":"我叫王明。를 쓴다."},{"key":"pinyin","label":"이름과 문장 병음","guide":"Wǒ jiào Wáng Míng.를 쓴다. 성과 이름의 띄어쓰기 차이는 감점하지 않는다."}],"sourceKey":"exam2026","sourceLabel":"기출 유형을 참고한 새 연습문항","pinyin":"Wǒ jiào Wáng Míng.","meaning":"내 이름은 왕밍이다."},{"id":"q3-08","lesson":"3","kind":"writing","skill":"문장","prompt":"她를 주어로 “그녀는 일본인이 아니다”를 간화자와 병음으로 쓰시오. 不의 변조를 병음에 반영하시오.","answer":"她不是日本人。","explanation":"부정어 不는 是 앞에 온다. 是가 4성이므로 不는 bú로 적는다.","criteria":[{"key":"hanzi","label":"국적의 부정","guide":"她不是日本人。를 쓴다."},{"key":"pinyin","label":"不是의 성조","guide":"Tā bú shì Rìběnrén.를 쓴다."}],"sourceKey":"exam2026","sourceLabel":"기출 유형을 참고한 새 연습문항","pinyin":"Tā bú shì Rìběnrén.","meaning":"그녀는 일본인이 아니다."},{"id":"q3-09","lesson":"3","kind":"writing","skill":"어순","prompt":"다음 말을 각각 한 번씩 사용하여 “우리도 모두 학생이다”라는 문장을 만들고 한국어 뜻을 쓰시오: 学生 / 都 / 我们 / 是 / 也. 병음은 요구하지 않는다.","answer":"我们也都是学生。","explanation":"부사 也와 都는 서술어 앞에서 也都 순서로 결합한다. 주어는 我们이다.","criteria":[{"key":"order","label":"부사 어순","guide":"我们 + 也 + 都 + 是 + 学生 순서로 배열한다."},{"key":"meaning","label":"해석","guide":"“우리도”와 “모두”의 뜻을 둘 다 포함한다."}],"sourceKey":"exam2026","sourceLabel":"기출 유형을 참고한 새 연습문항","meaning":"우리도 모두 학생이다."},{"id":"q3-10","lesson":"3","kind":"writing","skill":"문장","prompt":"어느 나라 사람들인지 정보를 묻는 직접 의문문이다. 你们是哪国人吗？에서 불필요한 글자 하나만 지워 바른 문장을 쓰고, 수정 이유를 설명하시오. 병음과 해석은 요구하지 않는다.","answer":"你们是哪国人？","explanation":"哪가 “어느”라는 의문사로 쓰인 직접 정보 의문문이므로 끝에 吗를 덧붙이지 않는다. 이 설명은 의문사가 불특정 대상을 가리키는 별도의 용법에 대한 일반화가 아니다.","criteria":[{"key":"hanzi","label":"최소 수정","guide":"끝의 吗만 지운 你们是哪国人？를 쓴다."},{"key":"rule","label":"수정 이유","guide":"哪를 의문사로 쓰는 정보 의문문에 吗를 중복하지 않는다고 설명한다."}],"sourceKey":"exam2026","sourceLabel":"기출 유형을 참고한 새 연습문항"},{"id":"q4-01","lesson":"4","kind":"choice","skill":"문장","prompt":"“나에게는 남동생이 두 명 있다”를 말한다. 일반적인 인원 수 표현에서 빈칸에 맞는 것은? 我有___个弟弟。","choices":["二","两","吗","都"],"answerIndex":1,"answer":"两","explanation":"个 같은 양사 앞에서 두 명을 나타낼 때는 일반적으로 两을 쓴다. 단순히 숫자를 읽는 二와 구별한다.","criteria":[{"key":"rule","label":"两+양사","guide":"양사 个 앞에서 两을 고른다."}],"sourceKey":"exam2026","sourceLabel":"기출 유형을 참고한 새 연습문항","pinyin":"Wǒ yǒu liǎng ge dìdi.","meaning":"나에게는 남동생이 두 명 있다."},{"id":"q4-02","lesson":"4","kind":"choice","skill":"문장","prompt":"“나에게는 형이 없다”라는 뜻을 나타내는 문장은? 화자는 남학생이며, 사람의 존재 여부만 말한다.","choices":["我不有哥哥。","我不是哥哥。","我没有哥哥。","我不会哥哥。"],"answerIndex":2,"answer":"我没有哥哥。","explanation":"소유·존재를 나타내는 有는 没有로 부정한다. 不是哥哥는 “형이 아니다”이므로 뜻이 달라진다.","criteria":[{"key":"rule","label":"有의 부정","guide":"我没有哥哥。를 고른다."}],"sourceKey":"exam2026","sourceLabel":"기출 유형을 참고한 새 연습문항","pinyin":"Wǒ méiyǒu gēge.","meaning":"나에게는 형이 없다."},{"id":"q4-03","lesson":"4","kind":"choice","skill":"어순","prompt":"“엄마는 은행에서 일하신다”를 在+장소가 동사 앞에 오는 기본 어순으로 쓴 것은?","choices":["妈妈在银行工作。","妈妈银行在工作。","妈妈在工作银行。","妈妈银行工作在。"],"answerIndex":0,"answer":"妈妈在银行工作。","explanation":"동작이 이루어지는 장소를 나타내는 在银行은 동사 工作 앞에 온다.","criteria":[{"key":"order","label":"장소와 동사","guide":"妈妈 + 在银行 + 工作의 순서를 고른다."}],"sourceKey":"exam2026","sourceLabel":"기출 유형을 참고한 새 연습문항","pinyin":"Māma zài yínháng gōngzuò.","meaning":"엄마는 은행에서 일하신다."},{"id":"q4-04","lesson":"4","kind":"choice","skill":"뜻","prompt":"아버지의 어머니를 가리키는 가족 호칭은?","choices":["姥爷","爷爷","姥姥","奶奶"],"answerIndex":3,"answer":"奶奶","explanation":"奶奶는 친할머니이다. 姥姥는 외할머니, 爷爷는 친할아버지, 姥爷는 외할아버지이다.","criteria":[{"key":"meaning","label":"가족 관계","guide":"아버지의 어머니를 奶奶로 고른다."}],"sourceKey":"exam2026","sourceLabel":"기출 유형을 참고한 새 연습문항","pinyin":"nǎinai","meaning":"친할머니"},{"id":"q4-05","lesson":"4","kind":"choice","skill":"상황","prompt":"상대가 爸爸是工程师。라고 답했다. 바로 앞에서 아버지의 직업을 묻는 질문으로 알맞은 것은?","choices":["你家有几口人？","你爸爸做什么工作？","你爸爸是哪国人？","你爸爸在哪儿工作？"],"answerIndex":1,"answer":"你爸爸做什么工作？","explanation":"做什么工作는 직업의 종류를 묻는다. 在哪儿工作는 근무 장소를 물으므로 직업을 묻는 이 조건과 다르다.","criteria":[{"key":"meaning","label":"직업 질문","guide":"做什么工作를 포함한 질문을 고른다."}],"sourceKey":"exam2026","sourceLabel":"기출 유형을 참고한 새 연습문항","pinyin":"Nǐ bàba zuò shénme gōngzuò?","meaning":"너희 아버지는 무슨 일을 하시니?"},{"id":"q4-06","lesson":"4","kind":"choice","skill":"문장","prompt":"물건 개수를 세는 상황이 아니라 숫자를 0, 1, 2, 3 순서로 하나씩 읽는다. 숫자 2에 해당하는 글자는?","choices":["两","口","二","个"],"answerIndex":2,"answer":"二","explanation":"숫자 자체를 순서대로 읽을 때는 二를 쓴다. 两个人처럼 양사와 결합하여 수량을 나타내는 경우와 구별한다.","criteria":[{"key":"rule","label":"숫자 二","guide":"숫자 자체를 읽는 二를 고른다."}],"sourceKey":"exam2026","sourceLabel":"기출 유형을 참고한 새 연습문항","pinyin":"èr","meaning":"둘; 숫자 2"},{"id":"q4-07","lesson":"4","kind":"writing","skill":"문장","prompt":"여학생이 자기 가족을 소개한다. “나에게는 언니가 두 명 있다”를 我·有·个·姐姐를 사용하여 간화자와 병음으로 쓰시오.","answer":"我有两个姐姐。","explanation":"인원 수를 나타내므로 两个를 쓴다. 병음은 3성의 기본 표기를 유지하며, 수량구 속 个는 이 문항에서 경성 ge로 적는다.","criteria":[{"key":"hanzi","label":"수량과 가족 호칭","guide":"我有两个姐姐。를 쓴다."},{"key":"pinyin","label":"문장 병음","guide":"Wǒ yǒu liǎng ge jiějie.를 쓴다. liǎng의 기본 3성과 姐姐의 둘째 음절 경성을 확인한다."}],"sourceKey":"exam2026","sourceLabel":"기출 유형을 참고한 새 연습문항","pinyin":"Wǒ yǒu liǎng ge jiějie.","meaning":"나에게는 언니가 두 명 있다."},{"id":"q4-08","lesson":"4","kind":"writing","skill":"어순","prompt":"다음 말을 각각 한 번씩 사용하여 “형은 기숙사에서 인터넷을 한다”라는 문장을 만들고 한국어 뜻을 쓰시오. 在+장소가 동사 앞에 오는 어순을 사용한다: 上网 / 哥哥 / 宿舍 / 在. 병음은 요구하지 않는다.","answer":"哥哥在宿舍上网。","explanation":"在宿舍가 동작 上网이 이루어지는 장소를 나타내며 동사 앞에 온다.","criteria":[{"key":"order","label":"장소 부사어","guide":"哥哥 + 在宿舍 + 上网 순서로 배열한다."},{"key":"meaning","label":"해석","guide":"형이 기숙사에서 인터넷을 한다는 뜻을 쓴다."}],"sourceKey":"exam2026","sourceLabel":"기출 유형을 참고한 새 연습문항","meaning":"형은 기숙사에서 인터넷을 한다."},{"id":"q4-09","lesson":"4","kind":"writing","skill":"문장","prompt":"我有妹妹。를 “나에게는 여동생이 없다”라는 뜻으로 고쳐 간화자와 병음으로 쓰시오.","answer":"我没有妹妹。","explanation":"有의 부정은 没有이다. 不有를 쓰지 않는다. 妹妹의 둘째 음절은 경성이다.","criteria":[{"key":"hanzi","label":"没有 사용","guide":"我没有妹妹。를 쓴다."},{"key":"pinyin","label":"부정문 병음","guide":"Wǒ méiyǒu mèimei.를 쓴다."}],"sourceKey":"exam2026","sourceLabel":"기출 유형을 참고한 새 연습문항","pinyin":"Wǒ méiyǒu mèimei.","meaning":"나에게는 여동생이 없다."},{"id":"q4-10","lesson":"4","kind":"writing","skill":"문장","prompt":"아버지의 직업을 소개하려고 한다. “아빠는 변호사이시다”를 爸爸를 주어로 하여 간화자와 병음으로 쓰시오.","answer":"爸爸是律师。","explanation":"직업은 主语+是+직업명으로 말할 수 있다. 律师의 律는 lǜ로 적어 ü의 두 점을 남긴다.","criteria":[{"key":"hanzi","label":"직업 소개","guide":"爸爸是律师。를 쓴다."},{"key":"pinyin","label":"직업명 병음","guide":"Bàba shì lǜshī.를 쓰고 律의 ü 및 4성을 확인한다."}],"sourceKey":"exam2026","sourceLabel":"기출 유형을 참고한 새 연습문항","pinyin":"Bàba shì lǜshī.","meaning":"아빠는 변호사이시다."},{"id":"q6-01","lesson":"6","kind":"choice","skill":"뜻","prompt":"세 문장이 각각 ①취향 ②배워서 갖춘 능력 ③지금의 희망을 나타내도록 한다. 빈칸에 넣을 말을 순서대로 고르시오: ①我___打篮球。(농구를 좋아한다) ②我___踢足球。(축구할 줄 안다) ③我___做菜。(요리하고 싶다)","choices":["会 / 喜欢 / 想","想 / 会 / 喜欢","喜欢 / 会 / 想","喜欢 / 想 / 会"],"answerIndex":2,"answer":"喜欢 / 会 / 想","explanation":"喜欢는 좋아하는 취향, 会는 이 문맥에서 배운 기능, 想은 하고 싶은 희망을 나타낸다. 각 문장의 한국어 뜻이 선택을 제한한다.","criteria":[{"key":"meaning","label":"취향·능력·희망 구별","guide":"喜欢 / 会 / 想을 순서대로 고른다."}],"sourceKey":"teacher6","sourceLabel":"기출 유형을 참고한 새 연습문항","pinyin":"xǐhuan / huì / xiǎng"},{"id":"q6-02","lesson":"6","kind":"choice","skill":"문장","prompt":"“그는 축구와 농구를 할 줄 안다”를 완성한다. 두 운동을 하는 동사를 순서대로 고르시오: 他会___足球和___篮球。","choices":["踢 / 打","打 / 踢","做 / 打","踢 / 做"],"answerIndex":0,"answer":"踢 / 打","explanation":"축구는 踢足球, 농구는 打篮球라고 한다. 이 문항은 이 두 운동의 동사 결합만을 묻는다.","criteria":[{"key":"hanzi","label":"운동 동사 결합","guide":"踢足球와 打篮球의 결합을 고른다."}],"sourceKey":"teacher6","sourceLabel":"기출 유형을 참고한 새 연습문항","pinyin":"Tā huì tī zúqiú hé dǎ lánqiú.","meaning":"그는 축구와 농구를 할 줄 안다."},{"id":"q6-03","lesson":"6","kind":"choice","skill":"어순","prompt":"나는 축구를 할 줄 안다고 이미 말했다. 여기에 “나는 농구도 할 줄 안다”라는 능력을 추가한다. 还를 사용한 기본 어순으로 맞는 것은?","choices":["我会还打篮球。","我会打还篮球。","我还打会篮球。","我还会打篮球。"],"answerIndex":3,"answer":"我还会打篮球。","explanation":"능력을 더 보태는 还는 이 문장에서 会 앞에 온다. 我还会打篮球는 “나는 농구도 할 줄 안다”이다.","criteria":[{"key":"order","label":"还의 위치","guide":"我 + 还 + 会 + 打篮球 순서를 고른다."}],"sourceKey":"teacher6","sourceLabel":"기출 유형을 참고한 새 연습문항","pinyin":"Wǒ hái huì dǎ lánqiú.","meaning":"나는 농구도 할 줄 안다."},{"id":"q6-04","lesson":"6","kind":"choice","skill":"문장","prompt":"“너무 바빠!”라는 감탄을 太…了 틀로 나타낸 것은?","choices":["忙太了！","太忙了！","了太忙！","太了忙！"],"answerIndex":1,"answer":"太忙了！","explanation":"太와 了 사이에 형용사 忙을 놓아 太忙了라고 한다. 이 문장의 了는 경성이다.","criteria":[{"key":"order","label":"감탄 표현 틀","guide":"太 + 忙 + 了 순서를 고른다."}],"sourceKey":"teacher6","sourceLabel":"기출 유형을 참고한 새 연습문항","pinyin":"Tài máng le!","meaning":"너무 바빠!"},{"id":"q6-05","lesson":"6","kind":"choice","skill":"상황","prompt":"“우리 농구하자”라고 부드럽게 제안한다. 질문이나 과거 사실이 아니라 제안이 되도록 빈칸에 넣을 말은? 我们打篮球___。","choices":["吗","过","吧","的"],"answerIndex":2,"answer":"吧","explanation":"문장 끝의 吧는 이 문맥에서 제안을 부드럽게 한다. 吗는 질문을 만들며, 过와 的는 이 자리에서 요구한 제안을 만들지 않는다.","criteria":[{"key":"rule","label":"제안의 吧","guide":"부드러운 제안을 나타내는 吧를 고른다."}],"sourceKey":"teacher6","sourceLabel":"기출 유형을 참고한 새 연습문항","pinyin":"Wǒmen dǎ lánqiú ba.","meaning":"우리 농구하자."},{"id":"q6-06","lesson":"6","kind":"choice","skill":"성조","prompt":"“좀 가르쳐 주다”라는 가벼운 부탁에 쓰인 教教의 병음 표기 원칙은? 이때 教는 “가르치다”라는 뜻이다.","choices":["첫 음절은 1성, 두 번째 음절은 경성으로 적는다.","두 음절을 모두 4성으로 적는다.","첫 음절은 경성, 두 번째 음절은 1성으로 적는다.","두 음절을 모두 2성으로 적는다."],"answerIndex":0,"answer":"첫 음절은 1성, 두 번째 음절은 경성으로 적는다.","explanation":"이 용법의 教는 jiāo이고, 동사 중첩 教教에서는 두 번째 음절을 경성으로 적어 jiāojiao라고 한다.","criteria":[{"key":"rule","label":"동사 중첩의 경성","guide":"첫 음절 1성·둘째 음절 경성을 고른다."}],"sourceKey":"teacher6","sourceLabel":"기출 유형을 참고한 새 연습문항","pinyin":"jiāojiao","meaning":"좀 가르쳐 주다"},{"id":"q6-07","lesson":"6","kind":"writing","skill":"문장","prompt":"她를 주어로 “그녀는 농구를 할 줄 모른다”를 간화자와 병음으로 쓰시오. 배우지 못해 기능이 없다는 뜻이며, 不의 변조를 병음에 반영하시오.","answer":"她不会打篮球。","explanation":"기능의 부정은 不会이다. 会가 4성 huì이므로 不는 bú로 적는다. 농구를 하는 동사는 打이다.","criteria":[{"key":"hanzi","label":"능력의 부정","guide":"她不会打篮球。를 쓴다."},{"key":"pinyin","label":"不会의 변조","guide":"Tā bú huì dǎ lánqiú.를 쓴다."}],"sourceKey":"teacher6","sourceLabel":"기출 유형을 참고한 새 연습문항","pinyin":"Tā bú huì dǎ lánqiú.","meaning":"그녀는 농구를 할 줄 모른다."},{"id":"q6-08","lesson":"6","kind":"writing","skill":"문장","prompt":"“나는 오늘 축구를 하고 싶지 않다”를 간화자와 병음으로 쓰시오. 我로 시작하고 今天을 그 바로 뒤에 놓으며, 능력이 아니라 희망을 부정한다.","answer":"我今天不想踢足球。","explanation":"희망의 부정은 不想이다. 想은 3성이므로 不의 병음은 bù를 유지한다. 축구를 하는 동사는 踢이다.","criteria":[{"key":"hanzi","label":"희망의 부정","guide":"我今天不想踢足球。를 쓴다."},{"key":"pinyin","label":"不想의 성조","guide":"Wǒ jīntiān bù xiǎng tī zúqiú.를 쓴다. bù를 bú로 바꾸지 않는다."}],"sourceKey":"teacher6","sourceLabel":"기출 유형을 참고한 새 연습문항","pinyin":"Wǒ jīntiān bù xiǎng tī zúqiú.","meaning":"나는 오늘 축구를 하고 싶지 않다."},{"id":"q6-09","lesson":"6","kind":"writing","skill":"어순","prompt":"그가 다른 취미도 좋아한다는 말에 더하여 요리도 좋아한다고 한다. 다음 말을 각각 한 번씩 사용해 문장을 만들고 한국어 뜻을 쓰시오: 做菜 / 还 / 他 / 喜欢. 병음은 요구하지 않는다.","answer":"他还喜欢做菜。","explanation":"추가되는 취향을 나타내는 还는 喜欢 앞에 온다. 주어 他는 유지한다.","criteria":[{"key":"order","label":"还와 喜欢의 어순","guide":"他 + 还 + 喜欢 + 做菜 순서로 쓴다."},{"key":"meaning","label":"추가의 의미","guide":"그가 요리하는 것도 좋아한다는 뜻을 쓴다."}],"sourceKey":"teacher6","sourceLabel":"기출 유형을 참고한 새 연습문항","meaning":"그는 요리하는 것도 좋아한다."},{"id":"q6-10","lesson":"6","kind":"writing","skill":"문장","prompt":"친구에게 “너, 우리 좀 가르쳐 줘”라고 부드럽게 부탁한다. 你로 시작하고 教를 중첩하며 我们과 문장 끝의 吧를 사용해 간화자와 병음을 쓰시오. 중첩된 두 번째 教의 성조도 설명하시오.","answer":"你教教我们吧。","explanation":"가르치는 사람은 你, 배우는 사람들은 我们이다. 教教는 가벼운 부탁의 느낌을 내며 두 번째 教는 경성이다. 吧도 경성으로 적는다.","criteria":[{"key":"hanzi","label":"부탁 문장","guide":"你教教我们吧。를 쓴다."},{"key":"pinyin","label":"문장 병음","guide":"Nǐ jiāojiao wǒmen ba.를 쓴다."},{"key":"rule","label":"중첩 경성","guide":"두 번째 教는 경성이므로 성조 부호를 붙이지 않는다고 설명한다."}],"sourceKey":"teacher6","sourceLabel":"기출 유형을 참고한 새 연습문항","pinyin":"Nǐ jiāojiao wǒmen ba.","meaning":"너, 우리 좀 가르쳐 줘."},{"id":"q7-01","lesson":"7","kind":"choice","skill":"문장","prompt":"“그는 훠궈를 먹어 본 적이 없다”라는 경험의 부정을 정확히 나타내는 문장은?","choices":["他不吃火锅。","他没吃过火锅。","他不想吃火锅。","他没过吃火锅。"],"answerIndex":1,"answer":"他没吃过火锅。","explanation":"경험을 부정하려면 没를 동사 앞에, 过를 동사 바로 뒤에 놓는다. 不吃는 먹지 않는다는 뜻, 不想吃는 먹고 싶지 않다는 뜻이다.","criteria":[{"key":"rule","label":"경험의 부정","guide":"他没吃过火锅。를 고른다."}],"sourceKey":"teacher7","sourceLabel":"기출 유형을 참고한 새 연습문항","pinyin":"Tā méi chīguo huǒguō.","meaning":"그는 훠궈를 먹어 본 적이 없다."},{"id":"q7-02","lesson":"7","kind":"choice","skill":"문장","prompt":"원인은 “내가 아주 피곤하다”, 결과는 “농구를 하고 싶지 않다”이다. 원인→결과 순서를 유지하며 두 접속사를 모두 쓰려 한다. 빈칸에 넣을 말은? ___我很累，___我不想打篮球。","choices":["所以 / 因为","因为 / 因为","所以 / 所以","因为 / 所以"],"answerIndex":3,"answer":"因为 / 所以","explanation":"이 문항에서는 因为를 원인 앞, 所以를 결과 앞에 둔다. 실제 언어에서 둘 중 하나가 생략되는 경우도 있지만, 여기서는 둘 다 쓰도록 조건을 주었다.","criteria":[{"key":"rule","label":"원인과 결과","guide":"因为 / 所以를 순서대로 고른다."}],"sourceKey":"teacher7","sourceLabel":"기출 유형을 참고한 새 연습문항","pinyin":"Yīnwèi wǒ hěn lèi, suǒyǐ wǒ bù xiǎng dǎ lánqiú.","meaning":"나는 아주 피곤해서 농구를 하고 싶지 않다."},{"id":"q7-03","lesson":"7","kind":"choice","skill":"상황","prompt":"친구는 마파두부를 이미 맛보았다. 그 친구에게 “마파두부의 맛이 어때?”라고 정보를 묻는 일반적인 의문문은?","choices":["麻婆豆腐的味道怎么样？","麻婆豆腐的味道怎么样吗？","麻婆豆腐的味道吗怎么样？","麻婆豆腐的怎么样味道？"],"answerIndex":0,"answer":"麻婆豆腐的味道怎么样？","explanation":"맛을 묻는 말은 주제 麻婆豆腐的味道 뒤에 怎么样을 놓는다. 怎么样을 의문사로 쓰는 이 문장에는 吗를 다시 붙이지 않는다.","criteria":[{"key":"rule","label":"怎么样 질문","guide":"맛을 나타내는 명사구 뒤에 怎么样을 놓고 吗를 덧붙이지 않은 문장을 고른다."}],"sourceKey":"teacher7","sourceLabel":"기출 유형을 참고한 새 연습문항","pinyin":"Mápódòufu de wèidào zěnmeyàng?","meaning":"마파두부의 맛이 어때?"},{"id":"q7-04","lesson":"7","kind":"choice","skill":"문장","prompt":"엄마가 비용을 내고 선생님께 훠궈를 대접한다. 대접하는 사람과 받는 사람을 바르게 나타낸 문장은?","choices":["老师请妈妈吃火锅。","妈妈请客老师吃火锅。","妈妈请老师吃火锅。","妈妈吃老师请火锅。"],"answerIndex":2,"answer":"妈妈请老师吃火锅。","explanation":"대접하는 사람 妈妈 + 请 + 대접받는 사람 老师 + 吃火锅 순서이다. 请客 바로 뒤에 사람을 목적어처럼 붙이지 않는다.","criteria":[{"key":"order","label":"请+사람+동사","guide":"妈妈请老师吃火锅。를 고르고 두 사람의 역할을 뒤바꾸지 않는다."}],"sourceKey":"teacher7","sourceLabel":"기출 유형을 참고한 새 연습문항","pinyin":"Māma qǐng lǎoshī chī huǒguō.","meaning":"엄마가 선생님께 훠궈를 대접한다."},{"id":"q7-05","lesson":"7","kind":"choice","skill":"문장","prompt":"“매운 것(음식)”처럼 辣를 명사화하려고 한다. 형용사 뒤에 的를 붙이는 구조에 해당하는 것은?","choices":["的辣","辣的","辣吗","很辣"],"answerIndex":1,"answer":"辣的","explanation":"辣 뒤에 的를 붙인 辣的는 문맥상 매운 음식이나 매운 것을 가리킬 수 있다. 很辣는 매우 맵다는 형용사구이다.","criteria":[{"key":"rule","label":"的 명사화","guide":"형용사 辣 뒤에 的가 온 辣的를 고른다."}],"sourceKey":"teacher7","sourceLabel":"기출 유형을 참고한 새 연습문항","pinyin":"là de","meaning":"매운 것; 매운 음식"},{"id":"q7-06","lesson":"7","kind":"choice","skill":"상황","prompt":"가족들과 식사비를 누가 낼지 이야기하던 엄마가 今天我请客。라고 말했다. “한턱내다”라는 동작을 나타내는 두 글자는?","choices":["今天","我请","天我","请客"],"answerIndex":3,"answer":"请客","explanation":"请客는 “한턱내다/대접하다”라는 말이다. 今天我请客는 이 상황에서 “오늘은 내가 한턱낼게”라는 뜻이다.","criteria":[{"key":"meaning","label":"请客의 의미","guide":"请客를 고른다."}],"sourceKey":"teacher7","sourceLabel":"기출 유형을 참고한 새 연습문항","pinyin":"qǐngkè","meaning":"한턱내다"},{"id":"q7-07","lesson":"7","kind":"writing","skill":"문장","prompt":"“우리는 훠궈를 먹어 본 적이 있다”를 我们을 주어로 하여 간화자와 병음으로 쓰시오. 경험을 나타내는 过를 쓰며, 완료의 了는 쓰지 않는다.","answer":"我们吃过火锅。","explanation":"경험의 过는 동사 吃 뒤에, 목적어 火锅 앞에 놓는다. 이 용법의 过는 경성 guo로 적는다. 3성은 기본 표기를 유지한다.","criteria":[{"key":"hanzi","label":"경험 문장","guide":"我们吃过火锅。를 쓴다."},{"key":"pinyin","label":"경험의 过 병음","guide":"Wǒmen chīguo huǒguō.를 쓴다. guo는 경성으로 적는다."}],"sourceKey":"teacher7","sourceLabel":"기출 유형을 참고한 새 연습문항","pinyin":"Wǒmen chīguo huǒguō.","meaning":"우리는 훠궈를 먹어 본 적이 있다."},{"id":"q7-08","lesson":"7","kind":"writing","skill":"어순","prompt":"다음 두 절을 원인→결과 순서로 연결하고 한국어 뜻을 쓰시오. 원인은 妈妈很忙, 결과는 我做菜이다. 因为와 所以를 모두 사용하고 각 절 맨 앞에 놓으시오. 병음은 요구하지 않는다.","answer":"因为妈妈很忙，所以我做菜。","explanation":"因为妈妈很忙가 원인, 所以我做菜가 결과이다. 중국어에서는 원인과 결과의 주어가 서로 달라도 이 구조를 사용할 수 있다.","criteria":[{"key":"order","label":"원인·결과 연결","guide":"因为妈妈很忙，所以我做菜。 순서로 쓴다."},{"key":"meaning","label":"원인과 행동의 주체","guide":"엄마가 바쁜 것이 원인이고 내가 요리하는 것이 결과임을 드러낸다."}],"sourceKey":"teacher7","sourceLabel":"기출 유형을 참고한 새 연습문항","meaning":"엄마가 아주 바쁘시기 때문에 내가 요리한다."},{"id":"q7-09","lesson":"7","kind":"writing","skill":"문장","prompt":"“오늘은 아빠가 나에게 훠궈를 사 주신다”를 간화자와 병음으로 쓰시오. 爸爸로 시작하고 今天을 그 바로 뒤에 놓는다. 请+사람+吃+음식 구조를 사용한다.","answer":"爸爸今天请我吃火锅。","explanation":"돈을 내고 대접하는 사람은 爸爸, 대접받는 사람은 我이다. 请我吃火锅를 쓴다. qǐng wǒ는 실제 연속 발음에서 변조가 나지만 병음에는 기본 3성을 유지한다.","criteria":[{"key":"hanzi","label":"대접의 주체와 대상","guide":"爸爸今天请我吃火锅。를 쓰고 爸爸와 我의 역할을 바꾸지 않는다."},{"key":"pinyin","label":"기본 3성 병음","guide":"Bàba jīntiān qǐng wǒ chī huǒguō.를 쓴다. qǐng wǒ의 기본 3성을 유지한다."}],"sourceKey":"teacher7","sourceLabel":"기출 유형을 참고한 새 연습문항","pinyin":"Bàba jīntiān qǐng wǒ chī huǒguō.","meaning":"오늘은 아빠가 나에게 훠궈를 사 주신다."},{"id":"q7-10","lesson":"7","kind":"writing","skill":"문장","prompt":"“그녀는 매운 것을 먹고 싶지 않다”를 간화자와 병음으로 쓰시오. 她를 주어로 하고 不想·吃·辣的를 사용한다. 辣的의 뜻과 的의 역할도 설명하시오.","answer":"她不想吃辣的。","explanation":"不想은 하고 싶지 않다는 뜻이다. 辣的에서 的는 형용사 辣를 “매운 것”처럼 명사적으로 쓰이게 한다. de는 경성이다.","criteria":[{"key":"hanzi","label":"희망의 부정 문장","guide":"她不想吃辣的。를 쓴다."},{"key":"pinyin","label":"병음과 경성","guide":"Tā bù xiǎng chī là de.를 쓴다. 不는 bù, 的는 de이다."},{"key":"rule","label":"的의 역할","guide":"辣的는 매운 것이고 的가 명사화한다는 점을 설명한다."}],"sourceKey":"teacher7","sourceLabel":"기출 유형을 참고한 새 연습문항","pinyin":"Tā bù xiǎng chī là de.","meaning":"그녀는 매운 것을 먹고 싶지 않다."}]}
+{
+ "meta": {
+  "captured": "2026-12-11",
+  "scope": "1~4과, 6과 본문1까지, 7과, 관련 학습지 및 해음문화",
+  "exam": {
+   "choice": 18,
+   "writing": 12,
+   "total": 30,
+   "points": "현재 배점은 공지에서 확인되지 않음"
+  },
+  "sources": [
+   {
+    "name": "기말고사 안내 공지 (12월 7일)",
+    "note": "선택형 18문항 + 서술형 12문항. 현재 배점은 공지에서 확인되지 않음."
+   },
+   {
+    "name": "이전 학기 기말고사 5회분",
+    "note": "출제 유형만 분석. 기출 원문은 앱에 복제하지 않음. 연도마다 배점이 달라 점수를 서로 비교할 수 없음."
+   },
+   {
+    "name": "이전 학기 모범답안 1회분",
+    "note": "읽고 확인한 공식 답안. 앱의 새 연습문항 정답과는 별개. 제목과 지시문이 서로 다른 문항은 새 문제로 옮기지 않음."
+   },
+   {
+    "name": "1~3과 듣기 평가 해설",
+    "note": "不 변조·경성·你/您·不都/都不·주어 구별을 확인."
+   },
+   {
+    "name": "한어병음 결합표",
+    "note": "ü 표기 및 음절 결합·축약 규칙 참고. 양사 个가 문장 안에서 경성 ge로 읽히는 것은 허용."
+   },
+   {
+    "name": "6과 취미 복습 자료",
+    "note": "본문1·79~85쪽으로 표시된 자료. 문항별 교재 대응은 원문 대조 전."
+   },
+   {
+    "name": "7과 음식 복습 자료",
+    "note": "95~102쪽으로 표시된 자료. 원래 문제와 게임 구조는 복제하지 않음."
+   },
+   {
+    "name": "2·3·4과 단어 학습지 사진",
+    "note": "112개 단어·표현. 명확한 필기 오류를 교정하고 공란·불명확한 항목·친구 이름은 제외."
+   },
+   {
+    "name": "해음문화 학습지",
+    "note": "찾지 못함. 확인 대기. 일반 문화 상식으로 대체하지 않음."
+   },
+   {
+    "name": "7과 단어 학습지·7과 정리 학습지 사진",
+    "note": "단어 45개 중 복습 자료와 겹치지 않는 28개와 정리 문장 12개를 추가. 빈칸 양식이라 병음·뜻·중국어 답은 앱이 채운 것이고 교사 공식 정답이 아님."
+   }
+  ]
+ },
+ "cards": [
+  {
+   "id": "v2-001",
+   "lesson": "2",
+   "hanzi": "你好！",
+   "pinyin": "Nǐ hǎo!",
+   "meaning": "안녕!",
+   "sourceKey": "photos",
+   "sourceLabel": "사용자가 제공한 수업 학습지",
+   "note": "동일한 뜻의 다른 인사말도 있을 수 있습니다. 이 카드의 표현을 기준으로 점검하세요."
+  },
+  {
+   "id": "v2-002",
+   "lesson": "2",
+   "hanzi": "早上好！",
+   "pinyin": "Zǎoshang hǎo!",
+   "meaning": "좋은 아침!",
+   "sourceKey": "photos",
+   "sourceLabel": "사용자가 제공한 수업 학습지",
+   "note": "동일한 뜻의 다른 인사말도 있을 수 있습니다. 이 카드의 표현을 기준으로 점검하세요."
+  },
+  {
+   "id": "v2-003",
+   "lesson": "2",
+   "hanzi": "上午好！",
+   "pinyin": "Shàngwǔ hǎo!",
+   "meaning": "안녕하세요! (오전 인사)",
+   "sourceKey": "photos",
+   "sourceLabel": "사용자가 제공한 수업 학습지",
+   "note": "동일한 뜻의 다른 인사말도 있을 수 있습니다. 이 카드의 표현을 기준으로 점검하세요."
+  },
+  {
+   "id": "v2-004",
+   "lesson": "2",
+   "hanzi": "中午好！",
+   "pinyin": "Zhōngwǔ hǎo!",
+   "meaning": "안녕하세요! (점심 인사)",
+   "sourceKey": "photos",
+   "sourceLabel": "사용자가 제공한 수업 학습지",
+   "note": "동일한 뜻의 다른 인사말도 있을 수 있습니다. 이 카드의 표현을 기준으로 점검하세요."
+  },
+  {
+   "id": "v2-005",
+   "lesson": "2",
+   "hanzi": "下午好！",
+   "pinyin": "Xiàwǔ hǎo!",
+   "meaning": "안녕하세요! (오후 인사)",
+   "sourceKey": "photos",
+   "sourceLabel": "사용자가 제공한 수업 학습지",
+   "note": "동일한 뜻의 다른 인사말도 있을 수 있습니다. 이 카드의 표현을 기준으로 점검하세요."
+  },
+  {
+   "id": "v2-006",
+   "lesson": "2",
+   "hanzi": "晚上好！",
+   "pinyin": "Wǎnshang hǎo!",
+   "meaning": "안녕하세요! (저녁 인사)",
+   "sourceKey": "photos",
+   "sourceLabel": "사용자가 제공한 수업 학습지",
+   "note": "동일한 뜻의 다른 인사말도 있을 수 있습니다. 이 카드의 표현을 기준으로 점검하세요."
+  },
+  {
+   "id": "v2-007",
+   "lesson": "2",
+   "hanzi": "晚安！",
+   "pinyin": "Wǎn'ān!",
+   "meaning": "잘 자!",
+   "sourceKey": "photos",
+   "sourceLabel": "사용자가 제공한 수업 학습지",
+   "note": "동일한 뜻의 다른 인사말도 있을 수 있습니다. 이 카드의 표현을 기준으로 점검하세요."
+  },
+  {
+   "id": "v2-008",
+   "lesson": "2",
+   "hanzi": "再见！",
+   "pinyin": "Zàijiàn!",
+   "meaning": "잘 가!; 또 보자!",
+   "sourceKey": "photos",
+   "sourceLabel": "사용자가 제공한 수업 학습지",
+   "note": "동일한 뜻의 다른 인사말도 있을 수 있습니다. 이 카드의 표현을 기준으로 점검하세요."
+  },
+  {
+   "id": "v2-009",
+   "lesson": "2",
+   "hanzi": "一会儿见！",
+   "pinyin": "Yíhuìr jiàn!",
+   "meaning": "좀 있다가 보자!",
+   "sourceKey": "photos",
+   "sourceLabel": "사용자가 제공한 수업 학습지",
+   "note": "동일한 뜻의 다른 인사말도 있을 수 있습니다. 이 카드의 표현을 기준으로 점검하세요."
+  },
+  {
+   "id": "v2-010",
+   "lesson": "2",
+   "hanzi": "慢走！",
+   "pinyin": "Màn zǒu!",
+   "meaning": "안녕히 가세요!",
+   "sourceKey": "photos",
+   "sourceLabel": "사용자가 제공한 수업 학습지",
+   "note": "동일한 뜻의 다른 인사말도 있을 수 있습니다. 이 카드의 표현을 기준으로 점검하세요."
+  },
+  {
+   "id": "v2-011",
+   "lesson": "2",
+   "hanzi": "明天见！",
+   "pinyin": "Míngtiān jiàn!",
+   "meaning": "내일 보자!",
+   "sourceKey": "photos",
+   "sourceLabel": "사용자가 제공한 수업 학습지",
+   "note": "동일한 뜻의 다른 인사말도 있을 수 있습니다. 이 카드의 표현을 기준으로 점검하세요."
+  },
+  {
+   "id": "v2-012",
+   "lesson": "2",
+   "hanzi": "谢谢！",
+   "pinyin": "Xièxie!",
+   "meaning": "고마워!",
+   "sourceKey": "photos",
+   "sourceLabel": "사용자가 제공한 수업 학습지",
+   "note": "동일한 뜻의 다른 인사말도 있을 수 있습니다. 이 카드의 표현을 기준으로 점검하세요."
+  },
+  {
+   "id": "v2-013",
+   "lesson": "2",
+   "hanzi": "不客气！",
+   "pinyin": "Bú kèqi!",
+   "meaning": "천만에요!",
+   "sourceKey": "photos",
+   "sourceLabel": "사용자가 제공한 수업 학습지",
+   "note": "동일한 뜻의 다른 인사말도 있을 수 있습니다. 이 카드의 표현을 기준으로 점검하세요."
+  },
+  {
+   "id": "v2-014",
+   "lesson": "2",
+   "hanzi": "对不起！",
+   "pinyin": "Duìbuqǐ!",
+   "meaning": "미안해!",
+   "sourceKey": "photos",
+   "sourceLabel": "사용자가 제공한 수업 학습지",
+   "note": "동일한 뜻의 다른 인사말도 있을 수 있습니다. 이 카드의 표현을 기준으로 점검하세요."
+  },
+  {
+   "id": "v2-015",
+   "lesson": "2",
+   "hanzi": "不好意思！",
+   "pinyin": "Bù hǎoyìsi!",
+   "meaning": "미안해요!; 실례합니다!",
+   "sourceKey": "photos",
+   "sourceLabel": "사용자가 제공한 수업 학습지",
+   "note": "동일한 뜻의 다른 인사말도 있을 수 있습니다. 이 카드의 표현을 기준으로 점검하세요."
+  },
+  {
+   "id": "v2-016",
+   "lesson": "2",
+   "hanzi": "没事儿！",
+   "pinyin": "Méi shìr!",
+   "meaning": "괜찮아!",
+   "sourceKey": "photos",
+   "sourceLabel": "사용자가 제공한 수업 학습지",
+   "note": "동일한 뜻의 다른 인사말도 있을 수 있습니다. 이 카드의 표현을 기준으로 점검하세요."
+  },
+  {
+   "id": "v2-017",
+   "lesson": "2",
+   "hanzi": "没关系！",
+   "pinyin": "Méi guānxi!",
+   "meaning": "괜찮아!",
+   "sourceKey": "photos",
+   "sourceLabel": "사용자가 제공한 수업 학습지",
+   "note": "동일한 뜻의 다른 인사말도 있을 수 있습니다. 이 카드의 표현을 기준으로 점검하세요."
+  },
+  {
+   "id": "v2-018",
+   "lesson": "2",
+   "hanzi": "你好吗？",
+   "pinyin": "Nǐ hǎo ma?",
+   "meaning": "잘 지내니?",
+   "sourceKey": "photos",
+   "sourceLabel": "사용자가 제공한 수업 학습지",
+   "note": "동일한 뜻의 다른 인사말도 있을 수 있습니다. 이 카드의 표현을 기준으로 점검하세요."
+  },
+  {
+   "id": "v2-019",
+   "lesson": "2",
+   "hanzi": "我很好。",
+   "pinyin": "Wǒ hěn hǎo.",
+   "meaning": "나는 잘 지내.",
+   "sourceKey": "photos",
+   "sourceLabel": "사용자가 제공한 수업 학습지",
+   "note": "동일한 뜻의 다른 인사말도 있을 수 있습니다. 이 카드의 표현을 기준으로 점검하세요."
+  },
+  {
+   "id": "v2-020",
+   "lesson": "2",
+   "hanzi": "你身体好吗？",
+   "pinyin": "Nǐ shēntǐ hǎo ma?",
+   "meaning": "건강은 어때요?",
+   "sourceKey": "photos",
+   "sourceLabel": "사용자가 제공한 수업 학습지",
+   "note": "동일한 뜻의 다른 인사말도 있을 수 있습니다. 이 카드의 표현을 기준으로 점검하세요."
+  },
+  {
+   "id": "v2-021",
+   "lesson": "2",
+   "hanzi": "好久不见！",
+   "pinyin": "Hǎojiǔ bú jiàn!",
+   "meaning": "오랜만이야!",
+   "sourceKey": "photos",
+   "sourceLabel": "사용자가 제공한 수업 학습지",
+   "note": "동일한 뜻의 다른 인사말도 있을 수 있습니다. 이 카드의 표현을 기준으로 점검하세요."
+  },
+  {
+   "id": "v2-022",
+   "lesson": "2",
+   "hanzi": "新年快乐！",
+   "pinyin": "Xīnnián kuàilè!",
+   "meaning": "새해 복 많이 받으세요!",
+   "sourceKey": "photos",
+   "sourceLabel": "사용자가 제공한 수업 학습지",
+   "note": "동일한 뜻의 다른 인사말도 있을 수 있습니다. 이 카드의 표현을 기준으로 점검하세요."
+  },
+  {
+   "id": "v2-023",
+   "lesson": "2",
+   "hanzi": "恭喜发财！",
+   "pinyin": "Gōngxǐ fācái!",
+   "meaning": "부자 되세요!",
+   "sourceKey": "photos",
+   "sourceLabel": "사용자가 제공한 수업 학습지",
+   "note": "동일한 뜻의 다른 인사말도 있을 수 있습니다. 이 카드의 표현을 기준으로 점검하세요."
+  },
+  {
+   "id": "v2-024",
+   "lesson": "2",
+   "hanzi": "你累吗？",
+   "pinyin": "Nǐ lèi ma?",
+   "meaning": "너 피곤하니?",
+   "sourceKey": "photos",
+   "sourceLabel": "사용자가 제공한 수업 학습지",
+   "note": "동일한 뜻의 다른 인사말도 있을 수 있습니다. 이 카드의 표현을 기준으로 점검하세요."
+  },
+  {
+   "id": "v2-025",
+   "lesson": "2",
+   "hanzi": "你忙吗？",
+   "pinyin": "Nǐ máng ma?",
+   "meaning": "너 바쁘니?",
+   "sourceKey": "photos",
+   "sourceLabel": "사용자가 제공한 수업 학습지",
+   "note": "동일한 뜻의 다른 인사말도 있을 수 있습니다. 이 카드의 표현을 기준으로 점검하세요."
+  },
+  {
+   "id": "v2-026",
+   "lesson": "2",
+   "hanzi": "你渴吗？",
+   "pinyin": "Nǐ kě ma?",
+   "meaning": "너 목마르니?",
+   "sourceKey": "photos",
+   "sourceLabel": "사용자가 제공한 수업 학습지",
+   "note": "동일한 뜻의 다른 인사말도 있을 수 있습니다. 이 카드의 표현을 기준으로 점검하세요."
+  },
+  {
+   "id": "v2-027",
+   "lesson": "2",
+   "hanzi": "忙",
+   "pinyin": "máng",
+   "meaning": "바쁘다",
+   "sourceKey": "photos",
+   "sourceLabel": "사용자가 제공한 수업 학습지",
+   "note": "동일한 뜻의 다른 인사말도 있을 수 있습니다. 이 카드의 표현을 기준으로 점검하세요."
+  },
+  {
+   "id": "v2-028",
+   "lesson": "2",
+   "hanzi": "吗",
+   "pinyin": "ma",
+   "meaning": "의문 조사 (~하니?)",
+   "sourceKey": "photos",
+   "sourceLabel": "사용자가 제공한 수업 학습지",
+   "note": "동일한 뜻의 다른 인사말도 있을 수 있습니다. 이 카드의 표현을 기준으로 점검하세요."
+  },
+  {
+   "id": "v2-029",
+   "lesson": "2",
+   "hanzi": "我",
+   "pinyin": "wǒ",
+   "meaning": "나",
+   "sourceKey": "photos",
+   "sourceLabel": "사용자가 제공한 수업 학습지",
+   "note": "동일한 뜻의 다른 인사말도 있을 수 있습니다. 이 카드의 표현을 기준으로 점검하세요."
+  },
+  {
+   "id": "v2-030",
+   "lesson": "2",
+   "hanzi": "我们",
+   "pinyin": "wǒmen",
+   "meaning": "우리",
+   "sourceKey": "photos",
+   "sourceLabel": "사용자가 제공한 수업 학습지",
+   "note": "동일한 뜻의 다른 인사말도 있을 수 있습니다. 이 카드의 표현을 기준으로 점검하세요."
+  },
+  {
+   "id": "v2-031",
+   "lesson": "2",
+   "hanzi": "你",
+   "pinyin": "nǐ",
+   "meaning": "너",
+   "sourceKey": "photos",
+   "sourceLabel": "사용자가 제공한 수업 학습지",
+   "note": "동일한 뜻의 다른 인사말도 있을 수 있습니다. 이 카드의 표현을 기준으로 점검하세요."
+  },
+  {
+   "id": "v2-032",
+   "lesson": "2",
+   "hanzi": "您",
+   "pinyin": "nín",
+   "meaning": "당신 (높임말)",
+   "sourceKey": "photos",
+   "sourceLabel": "사용자가 제공한 수업 학습지",
+   "note": "동일한 뜻의 다른 인사말도 있을 수 있습니다. 이 카드의 표현을 기준으로 점검하세요."
+  },
+  {
+   "id": "v2-033",
+   "lesson": "2",
+   "hanzi": "你们",
+   "pinyin": "nǐmen",
+   "meaning": "너희; 여러분",
+   "sourceKey": "photos",
+   "sourceLabel": "사용자가 제공한 수업 학습지",
+   "note": "동일한 뜻의 다른 인사말도 있을 수 있습니다. 이 카드의 표현을 기준으로 점검하세요."
+  },
+  {
+   "id": "v3-001",
+   "lesson": "3",
+   "hanzi": "叫",
+   "pinyin": "jiào",
+   "meaning": "(이름이) ~이다; 부르다",
+   "sourceKey": "photos",
+   "sourceLabel": "사용자가 제공한 수업 학습지",
+   "note": ""
+  },
+  {
+   "id": "v3-002",
+   "lesson": "3",
+   "hanzi": "姓",
+   "pinyin": "xìng",
+   "meaning": "성; 성이 ~이다",
+   "sourceKey": "photos",
+   "sourceLabel": "사용자가 제공한 수업 학습지",
+   "note": ""
+  },
+  {
+   "id": "v3-003",
+   "lesson": "3",
+   "hanzi": "什么",
+   "pinyin": "shénme",
+   "meaning": "무엇",
+   "sourceKey": "photos",
+   "sourceLabel": "사용자가 제공한 수업 학습지",
+   "note": ""
+  },
+  {
+   "id": "v3-004",
+   "lesson": "3",
+   "hanzi": "认识",
+   "pinyin": "rènshi",
+   "meaning": "알다; (사람을) 알게 되다",
+   "sourceKey": "photos",
+   "sourceLabel": "사용자가 제공한 수업 학습지",
+   "note": ""
+  },
+  {
+   "id": "v3-005",
+   "lesson": "3",
+   "hanzi": "高兴",
+   "pinyin": "gāoxìng",
+   "meaning": "기쁘다",
+   "sourceKey": "photos",
+   "sourceLabel": "사용자가 제공한 수업 학습지",
+   "note": ""
+  },
+  {
+   "id": "v3-006",
+   "lesson": "3",
+   "hanzi": "名字",
+   "pinyin": "míngzi",
+   "meaning": "이름",
+   "sourceKey": "photos",
+   "sourceLabel": "사용자가 제공한 수업 학습지",
+   "note": ""
+  },
+  {
+   "id": "v3-007",
+   "lesson": "3",
+   "hanzi": "也",
+   "pinyin": "yě",
+   "meaning": "~도; 또한",
+   "sourceKey": "photos",
+   "sourceLabel": "사용자가 제공한 수업 학습지",
+   "note": ""
+  },
+  {
+   "id": "v3-008",
+   "lesson": "3",
+   "hanzi": "是",
+   "pinyin": "shì",
+   "meaning": "~이다",
+   "sourceKey": "photos",
+   "sourceLabel": "사용자가 제공한 수업 학습지",
+   "note": ""
+  },
+  {
+   "id": "v3-009",
+   "lesson": "3",
+   "hanzi": "哪",
+   "pinyin": "nǎ",
+   "meaning": "어느",
+   "sourceKey": "photos",
+   "sourceLabel": "사용자가 제공한 수업 학습지",
+   "note": ""
+  },
+  {
+   "id": "v3-010",
+   "lesson": "3",
+   "hanzi": "国",
+   "pinyin": "guó",
+   "meaning": "나라",
+   "sourceKey": "photos",
+   "sourceLabel": "사용자가 제공한 수업 학습지",
+   "note": ""
+  },
+  {
+   "id": "v3-011",
+   "lesson": "3",
+   "hanzi": "人",
+   "pinyin": "rén",
+   "meaning": "사람",
+   "sourceKey": "photos",
+   "sourceLabel": "사용자가 제공한 수업 학습지",
+   "note": ""
+  },
+  {
+   "id": "v3-012",
+   "lesson": "3",
+   "hanzi": "韩国人",
+   "pinyin": "Hánguórén",
+   "meaning": "한국인",
+   "sourceKey": "photos",
+   "sourceLabel": "사용자가 제공한 수업 학습지",
+   "note": ""
+  },
+  {
+   "id": "v3-013",
+   "lesson": "3",
+   "hanzi": "都",
+   "pinyin": "dōu",
+   "meaning": "모두; 다",
+   "sourceKey": "photos",
+   "sourceLabel": "사용자가 제공한 수업 학습지",
+   "note": ""
+  },
+  {
+   "id": "v3-014",
+   "lesson": "3",
+   "hanzi": "您贵姓？",
+   "pinyin": "Nín guìxìng?",
+   "meaning": "성이 어떻게 되세요?",
+   "sourceKey": "photos",
+   "sourceLabel": "사용자가 제공한 수업 학습지",
+   "note": ""
+  },
+  {
+   "id": "v3-015",
+   "lesson": "3",
+   "hanzi": "中国人",
+   "pinyin": "Zhōngguórén",
+   "meaning": "중국인",
+   "sourceKey": "photos",
+   "sourceLabel": "사용자가 제공한 수업 학습지",
+   "note": ""
+  },
+  {
+   "id": "v3-016",
+   "lesson": "3",
+   "hanzi": "美国人",
+   "pinyin": "Měiguórén",
+   "meaning": "미국인",
+   "sourceKey": "photos",
+   "sourceLabel": "사용자가 제공한 수업 학습지",
+   "note": ""
+  },
+  {
+   "id": "v3-017",
+   "lesson": "3",
+   "hanzi": "日本人",
+   "pinyin": "Rìběnrén",
+   "meaning": "일본인",
+   "sourceKey": "photos",
+   "sourceLabel": "사용자가 제공한 수업 학습지",
+   "note": ""
+  },
+  {
+   "id": "v3-018",
+   "lesson": "3",
+   "hanzi": "西班牙人",
+   "pinyin": "Xībānyárén",
+   "meaning": "스페인 사람",
+   "sourceKey": "photos",
+   "sourceLabel": "사용자가 제공한 수업 학습지",
+   "note": ""
+  },
+  {
+   "id": "v3-019",
+   "lesson": "3",
+   "hanzi": "聪明",
+   "pinyin": "cōngming",
+   "meaning": "총명하다; 똑똑하다",
+   "sourceKey": "photos",
+   "sourceLabel": "사용자가 제공한 수업 학습지",
+   "note": ""
+  },
+  {
+   "id": "v3-020",
+   "lesson": "3",
+   "hanzi": "学生",
+   "pinyin": "xuésheng",
+   "meaning": "학생",
+   "sourceKey": "photos",
+   "sourceLabel": "사용자가 제공한 수업 학습지",
+   "note": ""
+  },
+  {
+   "id": "v3-021",
+   "lesson": "3",
+   "hanzi": "你姓什么？",
+   "pinyin": "Nǐ xìng shénme?",
+   "meaning": "너는 성이 뭐니?",
+   "sourceKey": "photos",
+   "sourceLabel": "사용자가 제공한 수업 학습지",
+   "note": ""
+  },
+  {
+   "id": "v3-022",
+   "lesson": "3",
+   "hanzi": "我姓王。",
+   "pinyin": "Wǒ xìng Wáng.",
+   "meaning": "내 성은 왕이야.",
+   "sourceKey": "photos",
+   "sourceLabel": "사용자가 제공한 수업 학습지",
+   "note": ""
+  },
+  {
+   "id": "v3-023",
+   "lesson": "3",
+   "hanzi": "认识你，我很高兴。",
+   "pinyin": "Rènshi nǐ, wǒ hěn gāoxìng.",
+   "meaning": "너를 알게 되어 나는 매우 기뻐.",
+   "sourceKey": "photos",
+   "sourceLabel": "사용자가 제공한 수업 학습지",
+   "note": ""
+  },
+  {
+   "id": "v3-024",
+   "lesson": "3",
+   "hanzi": "认识你，我也很高兴。",
+   "pinyin": "Rènshi nǐ, wǒ yě hěn gāoxìng.",
+   "meaning": "너를 알게 되어 나도 매우 기뻐.",
+   "sourceKey": "photos",
+   "sourceLabel": "사용자가 제공한 수업 학습지",
+   "note": ""
+  },
+  {
+   "id": "v3-025",
+   "lesson": "3",
+   "hanzi": "老师好！",
+   "pinyin": "Lǎoshī hǎo!",
+   "meaning": "선생님, 안녕하세요!",
+   "sourceKey": "photos",
+   "sourceLabel": "사용자가 제공한 수업 학습지",
+   "note": ""
+  },
+  {
+   "id": "v3-026",
+   "lesson": "3",
+   "hanzi": "你好，你是哪国人？",
+   "pinyin": "Nǐ hǎo, nǐ shì nǎ guó rén?",
+   "meaning": "안녕, 너는 어느 나라 사람이니?",
+   "sourceKey": "photos",
+   "sourceLabel": "사용자가 제공한 수업 학습지",
+   "note": ""
+  },
+  {
+   "id": "v3-027",
+   "lesson": "3",
+   "hanzi": "我是韩国人。",
+   "pinyin": "Wǒ shì Hánguórén.",
+   "meaning": "나는 한국인이야.",
+   "sourceKey": "photos",
+   "sourceLabel": "사용자가 제공한 수업 학습지",
+   "note": ""
+  },
+  {
+   "id": "v3-028",
+   "lesson": "3",
+   "hanzi": "你叫什么名字？",
+   "pinyin": "Nǐ jiào shénme míngzi?",
+   "meaning": "너는 이름이 뭐니?",
+   "sourceKey": "photos",
+   "sourceLabel": "사용자가 제공한 수업 학습지",
+   "note": ""
+  },
+  {
+   "id": "v3-029",
+   "lesson": "3",
+   "hanzi": "我叫……。",
+   "pinyin": "Wǒ jiào …….",
+   "meaning": "내 이름은 ……이야.",
+   "sourceKey": "photos",
+   "sourceLabel": "사용자가 제공한 수업 학습지",
+   "note": ""
+  },
+  {
+   "id": "v3-030",
+   "lesson": "3",
+   "hanzi": "他也是韩国人吗？",
+   "pinyin": "Tā yě shì Hánguórén ma?",
+   "meaning": "그도 한국인이니?",
+   "sourceKey": "photos",
+   "sourceLabel": "사용자가 제공한 수업 학습지",
+   "note": ""
+  },
+  {
+   "id": "v3-031",
+   "lesson": "3",
+   "hanzi": "对，我们都是韩国人。",
+   "pinyin": "Duì, wǒmen dōu shì Hánguórén.",
+   "meaning": "맞아, 우리는 모두 한국인이야.",
+   "sourceKey": "photos",
+   "sourceLabel": "사용자가 제공한 수업 학습지",
+   "note": ""
+  },
+  {
+   "id": "v4-001",
+   "lesson": "4",
+   "hanzi": "有",
+   "pinyin": "yǒu",
+   "meaning": "있다",
+   "sourceKey": "photos",
+   "sourceLabel": "사용자가 제공한 수업 학습지",
+   "note": ""
+  },
+  {
+   "id": "v4-002",
+   "lesson": "4",
+   "hanzi": "几",
+   "pinyin": "jǐ",
+   "meaning": "몇",
+   "sourceKey": "photos",
+   "sourceLabel": "사용자가 제공한 수업 학습지",
+   "note": ""
+  },
+  {
+   "id": "v4-003",
+   "lesson": "4",
+   "hanzi": "口",
+   "pinyin": "kǒu",
+   "meaning": "식구; 가족 수를 세는 단위",
+   "sourceKey": "photos",
+   "sourceLabel": "사용자가 제공한 수업 학습지",
+   "note": ""
+  },
+  {
+   "id": "v4-004",
+   "lesson": "4",
+   "hanzi": "爸爸",
+   "pinyin": "bàba",
+   "meaning": "아빠",
+   "sourceKey": "photos",
+   "sourceLabel": "사용자가 제공한 수업 학습지",
+   "note": ""
+  },
+  {
+   "id": "v4-005",
+   "lesson": "4",
+   "hanzi": "妈妈",
+   "pinyin": "māma",
+   "meaning": "엄마",
+   "sourceKey": "photos",
+   "sourceLabel": "사용자가 제공한 수업 학습지",
+   "note": ""
+  },
+  {
+   "id": "v4-006",
+   "lesson": "4",
+   "hanzi": "和",
+   "pinyin": "hé",
+   "meaning": "~와/과; ~하고",
+   "sourceKey": "photos",
+   "sourceLabel": "사용자가 제공한 수업 학습지",
+   "note": ""
+  },
+  {
+   "id": "v4-007",
+   "lesson": "4",
+   "hanzi": "个",
+   "pinyin": "gè",
+   "meaning": "개; 사람·사물 등을 세는 단위",
+   "sourceKey": "photos",
+   "sourceLabel": "사용자가 제공한 수업 학습지",
+   "note": ""
+  },
+  {
+   "id": "v4-008",
+   "lesson": "4",
+   "hanzi": "呢",
+   "pinyin": "ne",
+   "meaning": "~는요?",
+   "sourceKey": "photos",
+   "sourceLabel": "사용자가 제공한 수업 학습지",
+   "note": ""
+  },
+  {
+   "id": "v4-009",
+   "lesson": "4",
+   "hanzi": "做",
+   "pinyin": "zuò",
+   "meaning": "하다",
+   "sourceKey": "photos",
+   "sourceLabel": "사용자가 제공한 수업 학습지",
+   "note": ""
+  },
+  {
+   "id": "v4-010",
+   "lesson": "4",
+   "hanzi": "工作",
+   "pinyin": "gōngzuò",
+   "meaning": "일; 일하다",
+   "sourceKey": "photos",
+   "sourceLabel": "사용자가 제공한 수업 학습지",
+   "note": ""
+  },
+  {
+   "id": "v4-011",
+   "lesson": "4",
+   "hanzi": "教授",
+   "pinyin": "jiàoshòu",
+   "meaning": "교수",
+   "sourceKey": "photos",
+   "sourceLabel": "사용자가 제공한 수업 학습지",
+   "note": ""
+  },
+  {
+   "id": "v4-012",
+   "lesson": "4",
+   "hanzi": "研究员",
+   "pinyin": "yánjiūyuán",
+   "meaning": "연구원",
+   "sourceKey": "photos",
+   "sourceLabel": "사용자가 제공한 수업 학습지",
+   "note": ""
+  },
+  {
+   "id": "v4-013",
+   "lesson": "4",
+   "hanzi": "爷爷",
+   "pinyin": "yéye",
+   "meaning": "할아버지(친할아버지)",
+   "sourceKey": "photos",
+   "sourceLabel": "사용자가 제공한 수업 학습지",
+   "note": ""
+  },
+  {
+   "id": "v4-014",
+   "lesson": "4",
+   "hanzi": "奶奶",
+   "pinyin": "nǎinai",
+   "meaning": "할머니(친할머니)",
+   "sourceKey": "photos",
+   "sourceLabel": "사용자가 제공한 수업 학습지",
+   "note": ""
+  },
+  {
+   "id": "v4-015",
+   "lesson": "4",
+   "hanzi": "姥爷",
+   "pinyin": "lǎoye",
+   "meaning": "외할아버지",
+   "sourceKey": "photos",
+   "sourceLabel": "사용자가 제공한 수업 학습지",
+   "note": ""
+  },
+  {
+   "id": "v4-016",
+   "lesson": "4",
+   "hanzi": "姥姥",
+   "pinyin": "lǎolao",
+   "meaning": "외할머니",
+   "sourceKey": "photos",
+   "sourceLabel": "사용자가 제공한 수업 학습지",
+   "note": ""
+  },
+  {
+   "id": "v4-017",
+   "lesson": "4",
+   "hanzi": "哥哥",
+   "pinyin": "gēge",
+   "meaning": "형; 오빠",
+   "sourceKey": "photos",
+   "sourceLabel": "사용자가 제공한 수업 학습지",
+   "note": ""
+  },
+  {
+   "id": "v4-018",
+   "lesson": "4",
+   "hanzi": "姐姐",
+   "pinyin": "jiějie",
+   "meaning": "누나; 언니",
+   "sourceKey": "photos",
+   "sourceLabel": "사용자가 제공한 수업 학습지",
+   "note": ""
+  },
+  {
+   "id": "v4-019",
+   "lesson": "4",
+   "hanzi": "妹妹",
+   "pinyin": "mèimei",
+   "meaning": "여동생",
+   "sourceKey": "photos",
+   "sourceLabel": "사용자가 제공한 수업 학습지",
+   "note": ""
+  },
+  {
+   "id": "v4-020",
+   "lesson": "4",
+   "hanzi": "弟弟",
+   "pinyin": "dìdi",
+   "meaning": "남동생",
+   "sourceKey": "photos",
+   "sourceLabel": "사용자가 제공한 수업 학습지",
+   "note": ""
+  },
+  {
+   "id": "v4-021",
+   "lesson": "4",
+   "hanzi": "没有",
+   "pinyin": "méiyǒu",
+   "meaning": "없다",
+   "sourceKey": "photos",
+   "sourceLabel": "사용자가 제공한 수업 학습지",
+   "note": ""
+  },
+  {
+   "id": "v4-022",
+   "lesson": "4",
+   "hanzi": "只有",
+   "pinyin": "zhǐyǒu",
+   "meaning": "~만 있다",
+   "sourceKey": "photos",
+   "sourceLabel": "사용자가 제공한 수업 학습지",
+   "note": ""
+  },
+  {
+   "id": "v4-023",
+   "lesson": "4",
+   "hanzi": "两",
+   "pinyin": "liǎng",
+   "meaning": "둘",
+   "sourceKey": "photos",
+   "sourceLabel": "사용자가 제공한 수업 학습지",
+   "note": ""
+  },
+  {
+   "id": "v4-024",
+   "lesson": "4",
+   "hanzi": "哪儿",
+   "pinyin": "nǎr",
+   "meaning": "어디",
+   "sourceKey": "photos",
+   "sourceLabel": "사용자가 제공한 수업 학습지",
+   "note": ""
+  },
+  {
+   "id": "v4-025",
+   "lesson": "4",
+   "hanzi": "大夫",
+   "pinyin": "dàifu",
+   "meaning": "의사",
+   "sourceKey": "photos",
+   "sourceLabel": "사용자가 제공한 수업 학습지",
+   "note": ""
+  },
+  {
+   "id": "v4-026",
+   "lesson": "4",
+   "hanzi": "医院",
+   "pinyin": "yīyuàn",
+   "meaning": "병원",
+   "sourceKey": "photos",
+   "sourceLabel": "사용자가 제공한 수업 학습지",
+   "note": ""
+  },
+  {
+   "id": "v4-027",
+   "lesson": "4",
+   "hanzi": "高中",
+   "pinyin": "gāozhōng",
+   "meaning": "고등학교",
+   "sourceKey": "photos",
+   "sourceLabel": "사용자가 제공한 수업 학습지",
+   "note": ""
+  },
+  {
+   "id": "v4-028",
+   "lesson": "4",
+   "hanzi": "学生",
+   "pinyin": "xuésheng",
+   "meaning": "학생",
+   "sourceKey": "photos",
+   "sourceLabel": "사용자가 제공한 수업 학습지",
+   "note": ""
+  },
+  {
+   "id": "v4-029",
+   "lesson": "4",
+   "hanzi": "英语",
+   "pinyin": "Yīngyǔ",
+   "meaning": "영어",
+   "sourceKey": "photos",
+   "sourceLabel": "사용자가 제공한 수업 학습지",
+   "note": ""
+  },
+  {
+   "id": "v4-030",
+   "lesson": "4",
+   "hanzi": "面包",
+   "pinyin": "miànbāo",
+   "meaning": "빵",
+   "sourceKey": "photos",
+   "sourceLabel": "사용자가 제공한 수업 학습지",
+   "note": ""
+  },
+  {
+   "id": "v4-031",
+   "lesson": "4",
+   "hanzi": "汉语",
+   "pinyin": "Hànyǔ",
+   "meaning": "중국어",
+   "sourceKey": "photos",
+   "sourceLabel": "사용자가 제공한 수업 학습지",
+   "note": ""
+  },
+  {
+   "id": "v4-032",
+   "lesson": "4",
+   "hanzi": "书",
+   "pinyin": "shū",
+   "meaning": "책",
+   "sourceKey": "photos",
+   "sourceLabel": "사용자가 제공한 수업 학습지",
+   "note": ""
+  },
+  {
+   "id": "v4-033",
+   "lesson": "4",
+   "hanzi": "铅笔",
+   "pinyin": "qiānbǐ",
+   "meaning": "연필",
+   "sourceKey": "photos",
+   "sourceLabel": "사용자가 제공한 수업 학습지",
+   "note": ""
+  },
+  {
+   "id": "v4-034",
+   "lesson": "4",
+   "hanzi": "忙",
+   "pinyin": "máng",
+   "meaning": "바쁘다",
+   "sourceKey": "photos",
+   "sourceLabel": "사용자가 제공한 수업 학습지",
+   "note": ""
+  },
+  {
+   "id": "v4-035",
+   "lesson": "4",
+   "hanzi": "银行",
+   "pinyin": "yínháng",
+   "meaning": "은행",
+   "sourceKey": "photos",
+   "sourceLabel": "사용자가 제공한 수업 학습지",
+   "note": ""
+  },
+  {
+   "id": "v4-036",
+   "lesson": "4",
+   "hanzi": "律师",
+   "pinyin": "lǜshī",
+   "meaning": "변호사",
+   "sourceKey": "photos",
+   "sourceLabel": "사용자가 제공한 수업 학습지",
+   "note": ""
+  },
+  {
+   "id": "v4-037",
+   "lesson": "4",
+   "hanzi": "会计师",
+   "pinyin": "kuàijìshī",
+   "meaning": "회계사",
+   "sourceKey": "photos",
+   "sourceLabel": "사용자가 제공한 수업 학습지",
+   "note": ""
+  },
+  {
+   "id": "v4-038",
+   "lesson": "4",
+   "hanzi": "公司职员",
+   "pinyin": "gōngsī zhíyuán",
+   "meaning": "회사원",
+   "sourceKey": "photos",
+   "sourceLabel": "사용자가 제공한 수업 학습지",
+   "note": ""
+  },
+  {
+   "id": "v4-039",
+   "lesson": "4",
+   "hanzi": "工程师",
+   "pinyin": "gōngchéngshī",
+   "meaning": "엔지니어; 기술자",
+   "sourceKey": "photos",
+   "sourceLabel": "사용자가 제공한 수업 학습지",
+   "note": ""
+  },
+  {
+   "id": "v4-040",
+   "lesson": "4",
+   "hanzi": "公务员",
+   "pinyin": "gōngwùyuán",
+   "meaning": "공무원",
+   "sourceKey": "photos",
+   "sourceLabel": "사용자가 제공한 수업 학습지",
+   "note": ""
+  },
+  {
+   "id": "v4-041",
+   "lesson": "4",
+   "hanzi": "教室",
+   "pinyin": "jiàoshì",
+   "meaning": "교실",
+   "sourceKey": "photos",
+   "sourceLabel": "사용자가 제공한 수업 학습지",
+   "note": ""
+  },
+  {
+   "id": "v4-042",
+   "lesson": "4",
+   "hanzi": "上课",
+   "pinyin": "shàng kè",
+   "meaning": "수업하다; 수업을 듣다",
+   "sourceKey": "photos",
+   "sourceLabel": "사용자가 제공한 수업 학습지",
+   "note": ""
+  },
+  {
+   "id": "v4-043",
+   "lesson": "4",
+   "hanzi": "宿舍",
+   "pinyin": "sùshè",
+   "meaning": "기숙사",
+   "sourceKey": "photos",
+   "sourceLabel": "사용자가 제공한 수업 학습지",
+   "note": ""
+  },
+  {
+   "id": "v4-044",
+   "lesson": "4",
+   "hanzi": "上网",
+   "pinyin": "shàng wǎng",
+   "meaning": "인터넷에 접속하다",
+   "sourceKey": "photos",
+   "sourceLabel": "사용자가 제공한 수업 학습지",
+   "note": ""
+  },
+  {
+   "id": "v4-045",
+   "lesson": "4",
+   "hanzi": "韩语",
+   "pinyin": "Hányǔ",
+   "meaning": "한국어",
+   "sourceKey": "photos",
+   "sourceLabel": "사용자가 제공한 수업 학습지",
+   "note": ""
+  },
+  {
+   "id": "v4-046",
+   "lesson": "4",
+   "hanzi": "日语",
+   "pinyin": "Rìyǔ",
+   "meaning": "일본어",
+   "sourceKey": "photos",
+   "sourceLabel": "사용자가 제공한 수업 학습지",
+   "note": ""
+  },
+  {
+   "id": "v4-047",
+   "lesson": "4",
+   "hanzi": "法语",
+   "pinyin": "Fǎyǔ",
+   "meaning": "프랑스어",
+   "sourceKey": "photos",
+   "sourceLabel": "사용자가 제공한 수업 학습지",
+   "note": ""
+  },
+  {
+   "id": "v4-048",
+   "lesson": "4",
+   "hanzi": "今天",
+   "pinyin": "jīntiān",
+   "meaning": "오늘",
+   "sourceKey": "photos",
+   "sourceLabel": "사용자가 제공한 수업 학습지",
+   "note": ""
+  },
+  {
+   "id": "v6-001",
+   "lesson": "6",
+   "hanzi": "爱好",
+   "pinyin": "àihào",
+   "meaning": "취미",
+   "sourceKey": "teacher6",
+   "sourceLabel": "6과 수업 복습 자료 어휘",
+   "note": "수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."
+  },
+  {
+   "id": "v6-002",
+   "lesson": "6",
+   "hanzi": "喜欢",
+   "pinyin": "xǐhuan",
+   "meaning": "좋아하다",
+   "sourceKey": "teacher6",
+   "sourceLabel": "6과 수업 복습 자료 어휘",
+   "note": "수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."
+  },
+  {
+   "id": "v6-003",
+   "lesson": "6",
+   "hanzi": "美食店",
+   "pinyin": "měishídiàn",
+   "meaning": "맛집",
+   "sourceKey": "teacher6",
+   "sourceLabel": "6과 수업 복습 자료 어휘",
+   "note": "수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."
+  },
+  {
+   "id": "v6-004",
+   "lesson": "6",
+   "hanzi": "探访",
+   "pinyin": "tànfǎng",
+   "meaning": "탐방하다; 방문하다",
+   "sourceKey": "teacher6",
+   "sourceLabel": "6과 수업 복습 자료 어휘",
+   "note": "수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."
+  },
+  {
+   "id": "v6-005",
+   "lesson": "6",
+   "hanzi": "棒球",
+   "pinyin": "bàngqiú",
+   "meaning": "야구",
+   "sourceKey": "teacher6",
+   "sourceLabel": "6과 수업 복습 자료 어휘",
+   "note": "수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."
+  },
+  {
+   "id": "v6-006",
+   "lesson": "6",
+   "hanzi": "篮球",
+   "pinyin": "lánqiú",
+   "meaning": "농구",
+   "sourceKey": "teacher6",
+   "sourceLabel": "6과 수업 복습 자료 어휘",
+   "note": "수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."
+  },
+  {
+   "id": "v6-007",
+   "lesson": "6",
+   "hanzi": "排球",
+   "pinyin": "páiqiú",
+   "meaning": "배구",
+   "sourceKey": "teacher6",
+   "sourceLabel": "6과 수업 복습 자료 어휘",
+   "note": "수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."
+  },
+  {
+   "id": "v6-008",
+   "lesson": "6",
+   "hanzi": "足球",
+   "pinyin": "zúqiú",
+   "meaning": "축구",
+   "sourceKey": "teacher6",
+   "sourceLabel": "6과 수업 복습 자료 어휘",
+   "note": "수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."
+  },
+  {
+   "id": "v6-009",
+   "lesson": "6",
+   "hanzi": "弹钢琴",
+   "pinyin": "tán gāngqín",
+   "meaning": "피아노를 치다",
+   "sourceKey": "teacher6",
+   "sourceLabel": "6과 수업 복습 자료 어휘",
+   "note": "수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."
+  },
+  {
+   "id": "v6-010",
+   "lesson": "6",
+   "hanzi": "弹吉他",
+   "pinyin": "tán jítā",
+   "meaning": "기타를 치다",
+   "sourceKey": "teacher6",
+   "sourceLabel": "6과 수업 복습 자료 어휘",
+   "note": "수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."
+  },
+  {
+   "id": "v6-011",
+   "lesson": "6",
+   "hanzi": "吹笛子",
+   "pinyin": "chuī dízi",
+   "meaning": "피리를 불다",
+   "sourceKey": "teacher6",
+   "sourceLabel": "6과 수업 복습 자료 어휘",
+   "note": "수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."
+  },
+  {
+   "id": "v6-012",
+   "lesson": "6",
+   "hanzi": "拉小提琴",
+   "pinyin": "lā xiǎotíqín",
+   "meaning": "바이올린을 켜다",
+   "sourceKey": "teacher6",
+   "sourceLabel": "6과 수업 복습 자료 어휘",
+   "note": "수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."
+  },
+  {
+   "id": "v6-013",
+   "lesson": "6",
+   "hanzi": "羽毛球",
+   "pinyin": "yǔmáoqiú",
+   "meaning": "배드민턴",
+   "sourceKey": "teacher6",
+   "sourceLabel": "6과 수업 복습 자료 어휘",
+   "note": "수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."
+  },
+  {
+   "id": "v6-014",
+   "lesson": "6",
+   "hanzi": "乒乓球",
+   "pinyin": "pīngpāngqiú",
+   "meaning": "탁구",
+   "sourceKey": "teacher6",
+   "sourceLabel": "6과 수업 복습 자료 어휘",
+   "note": "수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."
+  },
+  {
+   "id": "v6-015",
+   "lesson": "6",
+   "hanzi": "网球",
+   "pinyin": "wǎngqiú",
+   "meaning": "테니스",
+   "sourceKey": "teacher6",
+   "sourceLabel": "6과 수업 복습 자료 어휘",
+   "note": "수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."
+  },
+  {
+   "id": "v6-016",
+   "lesson": "6",
+   "hanzi": "保龄球",
+   "pinyin": "bǎolíngqiú",
+   "meaning": "볼링",
+   "sourceKey": "teacher6",
+   "sourceLabel": "6과 수업 복습 자료 어휘",
+   "note": "수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."
+  },
+  {
+   "id": "v6-017",
+   "lesson": "6",
+   "hanzi": "拍照",
+   "pinyin": "pāizhào",
+   "meaning": "사진을 찍다",
+   "sourceKey": "teacher6",
+   "sourceLabel": "6과 수업 복습 자료 어휘",
+   "note": "수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."
+  },
+  {
+   "id": "v6-018",
+   "lesson": "6",
+   "hanzi": "画画儿",
+   "pinyin": "huà huàr",
+   "meaning": "그림을 그리다",
+   "sourceKey": "teacher6",
+   "sourceLabel": "6과 수업 복습 자료 어휘",
+   "note": "수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."
+  },
+  {
+   "id": "v6-019",
+   "lesson": "6",
+   "hanzi": "跳舞",
+   "pinyin": "tiàowǔ",
+   "meaning": "춤을 추다",
+   "sourceKey": "teacher6",
+   "sourceLabel": "6과 수업 복습 자료 어휘",
+   "note": "수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."
+  },
+  {
+   "id": "v6-020",
+   "lesson": "6",
+   "hanzi": "散步",
+   "pinyin": "sànbù",
+   "meaning": "산책하다",
+   "sourceKey": "teacher6",
+   "sourceLabel": "6과 수업 복습 자료 어휘",
+   "note": "수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."
+  },
+  {
+   "id": "v6-021",
+   "lesson": "6",
+   "hanzi": "当然",
+   "pinyin": "dāngrán",
+   "meaning": "당연하다; 물론이다",
+   "sourceKey": "teacher6",
+   "sourceLabel": "6과 수업 복습 자료 어휘",
+   "note": "수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."
+  },
+  {
+   "id": "v6-022",
+   "lesson": "6",
+   "hanzi": "问题",
+   "pinyin": "wèntí",
+   "meaning": "문제",
+   "sourceKey": "teacher6",
+   "sourceLabel": "6과 수업 복습 자료 어휘",
+   "note": "수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."
+  },
+  {
+   "id": "v6-023",
+   "lesson": "6",
+   "hanzi": "行",
+   "pinyin": "xíng",
+   "meaning": "괜찮다; 가능하다",
+   "sourceKey": "teacher6",
+   "sourceLabel": "6과 수업 복습 자료 어휘",
+   "note": "수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."
+  },
+  {
+   "id": "v6-024",
+   "lesson": "6",
+   "hanzi": "没问题",
+   "pinyin": "méi wèntí",
+   "meaning": "문제없다",
+   "sourceKey": "teacher6",
+   "sourceLabel": "6과 수업 복습 자료 어휘",
+   "note": "수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."
+  },
+  {
+   "id": "v6-025",
+   "lesson": "6",
+   "hanzi": "会",
+   "pinyin": "huì",
+   "meaning": "~할 줄 알다 (배운 능력)",
+   "sourceKey": "teacher6",
+   "sourceLabel": "6과 수업 복습 자료 어휘",
+   "note": "수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."
+  },
+  {
+   "id": "v6-026",
+   "lesson": "6",
+   "hanzi": "想",
+   "pinyin": "xiǎng",
+   "meaning": "~하고 싶다",
+   "sourceKey": "teacher6",
+   "sourceLabel": "6과 수업 복습 자료 어휘",
+   "note": "수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."
+  },
+  {
+   "id": "v6-027",
+   "lesson": "6",
+   "hanzi": "教教",
+   "pinyin": "jiāojiao",
+   "meaning": "좀 가르쳐 주다",
+   "sourceKey": "teacher6",
+   "sourceLabel": "6과 수업 복습 자료 어휘",
+   "note": "수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."
+  },
+  {
+   "id": "v6-028",
+   "lesson": "6",
+   "hanzi": "尝尝",
+   "pinyin": "chángchang",
+   "meaning": "좀 맛보다",
+   "sourceKey": "teacher6",
+   "sourceLabel": "6과 수업 복습 자료 어휘",
+   "note": "수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."
+  },
+  {
+   "id": "v6-029",
+   "lesson": "6",
+   "hanzi": "踢",
+   "pinyin": "tī",
+   "meaning": "(발로) 차다",
+   "sourceKey": "teacher6",
+   "sourceLabel": "6과 수업 복습 자료 어휘",
+   "note": "수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."
+  },
+  {
+   "id": "v6-030",
+   "lesson": "6",
+   "hanzi": "打",
+   "pinyin": "dǎ",
+   "meaning": "(손으로 공을) 치다; 구기 운동을 하다",
+   "sourceKey": "teacher6",
+   "sourceLabel": "6과 수업 복습 자료 어휘",
+   "note": "수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."
+  },
+  {
+   "id": "v6-031",
+   "lesson": "6",
+   "hanzi": "加入",
+   "pinyin": "jiārù",
+   "meaning": "가입하다; 참가하다",
+   "sourceKey": "teacher6",
+   "sourceLabel": "6과 수업 복습 자료 어휘",
+   "note": "수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."
+  },
+  {
+   "id": "v6-032",
+   "lesson": "6",
+   "hanzi": "棒球队",
+   "pinyin": "bàngqiúduì",
+   "meaning": "야구팀",
+   "sourceKey": "teacher6",
+   "sourceLabel": "6과 수업 복습 자료 어휘",
+   "note": "수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."
+  },
+  {
+   "id": "v6-033",
+   "lesson": "6",
+   "hanzi": "中国菜",
+   "pinyin": "Zhōngguócài",
+   "meaning": "중국 요리",
+   "sourceKey": "teacher6",
+   "sourceLabel": "6과 수업 복습 자료 어휘",
+   "note": "수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."
+  },
+  {
+   "id": "v6-034",
+   "lesson": "6",
+   "hanzi": "做菜",
+   "pinyin": "zuò cài",
+   "meaning": "요리하다",
+   "sourceKey": "teacher6",
+   "sourceLabel": "6과 수업 복습 자료 어휘",
+   "note": "수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."
+  },
+  {
+   "id": "v6-035",
+   "lesson": "6",
+   "hanzi": "游泳",
+   "pinyin": "yóuyǒng",
+   "meaning": "수영하다",
+   "sourceKey": "teacher6",
+   "sourceLabel": "6과 수업 복습 자료 어휘",
+   "note": "수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."
+  },
+  {
+   "id": "v6-036",
+   "lesson": "6",
+   "hanzi": "那",
+   "pinyin": "nà",
+   "meaning": "그; 그러면",
+   "sourceKey": "teacher6",
+   "sourceLabel": "6과 수업 복습 자료 어휘",
+   "note": "수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."
+  },
+  {
+   "id": "v6-037",
+   "lesson": "6",
+   "hanzi": "哪",
+   "pinyin": "nǎ",
+   "meaning": "어느",
+   "sourceKey": "teacher6",
+   "sourceLabel": "6과 수업 복습 자료 어휘",
+   "note": "수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."
+  },
+  {
+   "id": "v6-038",
+   "lesson": "6",
+   "hanzi": "的",
+   "pinyin": "de",
+   "meaning": "~의 (소유·수식 조사)",
+   "sourceKey": "teacher6",
+   "sourceLabel": "6과 수업 복습 자료 어휘",
+   "note": "수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."
+  },
+  {
+   "id": "v6-039",
+   "lesson": "6",
+   "hanzi": "太好了",
+   "pinyin": "tài hǎo le",
+   "meaning": "정말 좋다!",
+   "sourceKey": "teacher6",
+   "sourceLabel": "6과 수업 복습 자료 어휘",
+   "note": "수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."
+  },
+  {
+   "id": "v6-040",
+   "lesson": "6",
+   "hanzi": "吧",
+   "pinyin": "ba",
+   "meaning": "~하자 (권유·제안 조사)",
+   "sourceKey": "teacher6",
+   "sourceLabel": "6과 수업 복습 자료 어휘",
+   "note": "수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."
+  },
+  {
+   "id": "v6-041",
+   "lesson": "6",
+   "hanzi": "不会",
+   "pinyin": "bú huì",
+   "meaning": "~할 줄 모른다",
+   "sourceKey": "teacher6",
+   "sourceLabel": "6과 수업 복습 자료 어휘",
+   "note": "수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."
+  },
+  {
+   "id": "v6-042",
+   "lesson": "6",
+   "hanzi": "不想",
+   "pinyin": "bù xiǎng",
+   "meaning": "~하고 싶지 않다",
+   "sourceKey": "teacher6",
+   "sourceLabel": "6과 수업 복습 자료 어휘",
+   "note": "수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."
+  },
+  {
+   "id": "v6-043",
+   "lesson": "6",
+   "hanzi": "没有",
+   "pinyin": "méiyǒu",
+   "meaning": "없다",
+   "sourceKey": "teacher6",
+   "sourceLabel": "6과 수업 복습 자료 어휘",
+   "note": "수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."
+  },
+  {
+   "id": "v7-001",
+   "lesson": "7",
+   "hanzi": "辣椒",
+   "pinyin": "làjiāo",
+   "meaning": "고추",
+   "sourceKey": "teacher7",
+   "sourceLabel": "7과 수업 복습 자료 어휘",
+   "note": "수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."
+  },
+  {
+   "id": "v7-002",
+   "lesson": "7",
+   "hanzi": "大蒜",
+   "pinyin": "dàsuàn",
+   "meaning": "마늘",
+   "sourceKey": "teacher7",
+   "sourceLabel": "7과 수업 복습 자료 어휘",
+   "note": "수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."
+  },
+  {
+   "id": "v7-003",
+   "lesson": "7",
+   "hanzi": "味道",
+   "pinyin": "wèidào",
+   "meaning": "맛",
+   "sourceKey": "teacher7",
+   "sourceLabel": "7과 수업 복습 자료 어휘",
+   "note": "수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."
+  },
+  {
+   "id": "v7-004",
+   "lesson": "7",
+   "hanzi": "麻辣烫",
+   "pinyin": "málàtàng",
+   "meaning": "마라탕",
+   "sourceKey": "teacher7",
+   "sourceLabel": "7과 수업 복습 자료 어휘",
+   "note": "수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."
+  },
+  {
+   "id": "v7-005",
+   "lesson": "7",
+   "hanzi": "麻婆豆腐",
+   "pinyin": "mápódòufu",
+   "meaning": "마파두부",
+   "sourceKey": "teacher7",
+   "sourceLabel": "7과 수업 복습 자료 어휘",
+   "note": "수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."
+  },
+  {
+   "id": "v7-006",
+   "lesson": "7",
+   "hanzi": "辣子鸡",
+   "pinyin": "làzijī",
+   "meaning": "라쯔지 (고추 닭요리)",
+   "sourceKey": "teacher7",
+   "sourceLabel": "7과 수업 복습 자료 어휘",
+   "note": "수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."
+  },
+  {
+   "id": "v7-007",
+   "lesson": "7",
+   "hanzi": "火锅",
+   "pinyin": "huǒguō",
+   "meaning": "훠궈; 중국식 샤브샤브",
+   "sourceKey": "teacher7",
+   "sourceLabel": "7과 수업 복습 자료 어휘",
+   "note": "수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."
+  },
+  {
+   "id": "v7-008",
+   "lesson": "7",
+   "hanzi": "所以",
+   "pinyin": "suǒyǐ",
+   "meaning": "그래서",
+   "sourceKey": "teacher7",
+   "sourceLabel": "7과 수업 복습 자료 어휘",
+   "note": "수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."
+  },
+  {
+   "id": "v7-009",
+   "lesson": "7",
+   "hanzi": "因为",
+   "pinyin": "yīnwèi",
+   "meaning": "왜냐하면; ~때문에",
+   "sourceKey": "teacher7",
+   "sourceLabel": "7과 수업 복습 자료 어휘",
+   "note": "수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."
+  },
+  {
+   "id": "v7-010",
+   "lesson": "7",
+   "hanzi": "电脑",
+   "pinyin": "diànnǎo",
+   "meaning": "컴퓨터",
+   "sourceKey": "teacher7",
+   "sourceLabel": "7과 수업 복습 자료 어휘",
+   "note": "수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."
+  },
+  {
+   "id": "v7-011",
+   "lesson": "7",
+   "hanzi": "因特网",
+   "pinyin": "yīntèwǎng",
+   "meaning": "인터넷",
+   "sourceKey": "teacher7",
+   "sourceLabel": "7과 수업 복습 자료 어휘",
+   "note": "수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."
+  },
+  {
+   "id": "v7-012",
+   "lesson": "7",
+   "hanzi": "手机",
+   "pinyin": "shǒujī",
+   "meaning": "휴대전화",
+   "sourceKey": "teacher7",
+   "sourceLabel": "7과 수업 복습 자료 어휘",
+   "note": "수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."
+  },
+  {
+   "id": "v7-013",
+   "lesson": "7",
+   "hanzi": "代表",
+   "pinyin": "dàibiǎo",
+   "meaning": "대표하다; 대표",
+   "sourceKey": "teacher7",
+   "sourceLabel": "7과 수업 복습 자료 어휘",
+   "note": "수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."
+  },
+  {
+   "id": "v7-014",
+   "lesson": "7",
+   "hanzi": "下次",
+   "pinyin": "xià cì",
+   "meaning": "다음번",
+   "sourceKey": "teacher7",
+   "sourceLabel": "7과 수업 복습 자료 어휘",
+   "note": "수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."
+  },
+  {
+   "id": "v7-015",
+   "lesson": "7",
+   "hanzi": "怎么样",
+   "pinyin": "zěnmeyàng",
+   "meaning": "어떠하다; 어떻다",
+   "sourceKey": "teacher7",
+   "sourceLabel": "7과 수업 복습 자료 어휘",
+   "note": "수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."
+  },
+  {
+   "id": "v7-016",
+   "lesson": "7",
+   "hanzi": "尝尝",
+   "pinyin": "chángchang",
+   "meaning": "좀 맛보다",
+   "sourceKey": "teacher7",
+   "sourceLabel": "7과 수업 복습 자료 어휘",
+   "note": "수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."
+  },
+  {
+   "id": "v7-017",
+   "lesson": "7",
+   "hanzi": "请",
+   "pinyin": "qǐng",
+   "meaning": "청하다; ~해 주세요; 초대하다; 대접하다",
+   "sourceKey": "teacher7",
+   "sourceLabel": "7과 수업 복습 자료 어휘",
+   "note": "수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."
+  },
+  {
+   "id": "v7-018",
+   "lesson": "7",
+   "hanzi": "请客",
+   "pinyin": "qǐngkè",
+   "meaning": "한턱내다; 대접하다",
+   "sourceKey": "teacher7",
+   "sourceLabel": "7과 수업 복습 자료 어휘",
+   "note": "수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."
+  },
+  {
+   "id": "v7-019",
+   "lesson": "7",
+   "hanzi": "什么的",
+   "pinyin": "shénme de",
+   "meaning": "~따위; ~등",
+   "sourceKey": "teacher7",
+   "sourceLabel": "7과 수업 복습 자료 어휘",
+   "note": "수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."
+  },
+  {
+   "id": "v7-020",
+   "lesson": "7",
+   "hanzi": "流行",
+   "pinyin": "liúxíng",
+   "meaning": "유행하다",
+   "sourceKey": "teacher7",
+   "sourceLabel": "7과 수업 복습 자료 어휘",
+   "note": "수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."
+  },
+  {
+   "id": "v7-021",
+   "lesson": "7",
+   "hanzi": "四川",
+   "pinyin": "Sìchuān",
+   "meaning": "쓰촨(사천) [지명]",
+   "sourceKey": "sheet7",
+   "sourceLabel": "7과 단어 학습지",
+   "note": "학습지에는 간화자만 인쇄돼 있어요. 병음과 뜻은 앱이 채운 답이니 교재와 대조하세요."
+  },
+  {
+   "id": "v7-022",
+   "lesson": "7",
+   "hanzi": "吃",
+   "pinyin": "chī",
+   "meaning": "먹다",
+   "sourceKey": "sheet7",
+   "sourceLabel": "7과 단어 학습지",
+   "note": "학습지에는 뜻만 인쇄돼 있어요. 간화자와 병음은 앱이 채운 답이니 교재와 대조하세요."
+  },
+  {
+   "id": "v7-023",
+   "lesson": "7",
+   "hanzi": "过",
+   "pinyin": "guo",
+   "meaning": "~한 적 있다 (경험)",
+   "sourceKey": "sheet7",
+   "sourceLabel": "7과 단어 학습지",
+   "note": "학습지에는 간화자만 인쇄돼 있어요. 병음과 뜻은 앱이 채운 답이니 교재와 대조하세요."
+  },
+  {
+   "id": "v7-024",
+   "lesson": "7",
+   "hanzi": "没",
+   "pinyin": "méi",
+   "meaning": "~하지 않았다",
+   "sourceKey": "sheet7",
+   "sourceLabel": "7과 단어 학습지",
+   "note": "학습지에는 뜻만 인쇄돼 있어요. 간화자와 병음은 앱이 채운 답이니 교재와 대조하세요."
+  },
+  {
+   "id": "v7-025",
+   "lesson": "7",
+   "hanzi": "放",
+   "pinyin": "fàng",
+   "meaning": "넣다",
+   "sourceKey": "sheet7",
+   "sourceLabel": "7과 단어 학습지",
+   "note": "학습지에는 뜻만 인쇄돼 있어요. 간화자와 병음은 앱이 채운 답이니 교재와 대조하세요."
+  },
+  {
+   "id": "v7-026",
+   "lesson": "7",
+   "hanzi": "多",
+   "pinyin": "duō",
+   "meaning": "많다",
+   "sourceKey": "sheet7",
+   "sourceLabel": "7과 단어 학습지",
+   "note": "학습지에는 뜻만 인쇄돼 있어요. 간화자와 병음은 앱이 채운 답이니 교재와 대조하세요."
+  },
+  {
+   "id": "v7-027",
+   "lesson": "7",
+   "hanzi": "辣",
+   "pinyin": "là",
+   "meaning": "맵다",
+   "sourceKey": "sheet7",
+   "sourceLabel": "7과 단어 학습지",
+   "note": "학습지에는 뜻만 인쇄돼 있어요. 간화자와 병음은 앱이 채운 답이니 교재와 대조하세요."
+  },
+  {
+   "id": "v7-028",
+   "lesson": "7",
+   "hanzi": "现在",
+   "pinyin": "xiànzài",
+   "meaning": "지금",
+   "sourceKey": "sheet7",
+   "sourceLabel": "7과 단어 학습지",
+   "note": "학습지에는 뜻만 인쇄돼 있어요. 간화자와 병음은 앱이 채운 답이니 교재와 대조하세요."
+  },
+  {
+   "id": "v7-029",
+   "lesson": "7",
+   "hanzi": "流行的",
+   "pinyin": "liúxíng de",
+   "meaning": "유행하는 (것)",
+   "sourceKey": "sheet7",
+   "sourceLabel": "7과 단어 학습지",
+   "note": "학습지에는 간화자만 인쇄돼 있어요. 병음과 뜻은 앱이 채운 답이니 교재와 대조하세요."
+  },
+  {
+   "id": "v7-030",
+   "lesson": "7",
+   "hanzi": "辣的",
+   "pinyin": "là de",
+   "meaning": "매운 것",
+   "sourceKey": "sheet7",
+   "sourceLabel": "7과 단어 학습지",
+   "note": "학습지에는 간화자만 인쇄돼 있어요. 병음과 뜻은 앱이 채운 답이니 교재와 대조하세요."
+  },
+  {
+   "id": "v7-031",
+   "lesson": "7",
+   "hanzi": "去",
+   "pinyin": "qù",
+   "meaning": "가다",
+   "sourceKey": "sheet7",
+   "sourceLabel": "7과 단어 학습지",
+   "note": "학습지에는 뜻만 인쇄돼 있어요. 간화자와 병음은 앱이 채운 답이니 교재와 대조하세요."
+  },
+  {
+   "id": "v7-032",
+   "lesson": "7",
+   "hanzi": "图书馆",
+   "pinyin": "túshūguǎn",
+   "meaning": "도서관",
+   "sourceKey": "sheet7",
+   "sourceLabel": "7과 단어 학습지",
+   "note": "학습지에는 간화자만 인쇄돼 있어요. 병음과 뜻은 앱이 채운 답이니 교재와 대조하세요."
+  },
+  {
+   "id": "v7-033",
+   "lesson": "7",
+   "hanzi": "饭",
+   "pinyin": "fàn",
+   "meaning": "밥",
+   "sourceKey": "sheet7",
+   "sourceLabel": "7과 단어 학습지",
+   "note": "학습지에는 뜻만 인쇄돼 있어요. 간화자와 병음은 앱이 채운 답이니 교재와 대조하세요."
+  },
+  {
+   "id": "v7-034",
+   "lesson": "7",
+   "hanzi": "北京烤鸭",
+   "pinyin": "Běijīng kǎoyā",
+   "meaning": "베이징 카오야 (북경 오리구이)",
+   "sourceKey": "sheet7",
+   "sourceLabel": "7과 단어 학습지",
+   "note": "학습지에는 간화자만 인쇄돼 있어요. 병음과 뜻은 앱이 채운 답이니 교재와 대조하세요."
+  },
+  {
+   "id": "v7-035",
+   "lesson": "7",
+   "hanzi": "外面",
+   "pinyin": "wàimian",
+   "meaning": "밖; 바깥",
+   "sourceKey": "sheet7",
+   "sourceLabel": "7과 단어 학습지",
+   "note": "학습지에는 간화자만 인쇄돼 있어요. 병음과 뜻은 앱이 채운 답이니 교재와 대조하세요."
+  },
+  {
+   "id": "v7-036",
+   "lesson": "7",
+   "hanzi": "冷",
+   "pinyin": "lěng",
+   "meaning": "춥다",
+   "sourceKey": "sheet7",
+   "sourceLabel": "7과 단어 학습지",
+   "note": "학습지에는 뜻만 인쇄돼 있어요. 간화자와 병음은 앱이 채운 답이니 교재와 대조하세요."
+  },
+  {
+   "id": "v7-037",
+   "lesson": "7",
+   "hanzi": "出去",
+   "pinyin": "chūqu",
+   "meaning": "나가다",
+   "sourceKey": "sheet7",
+   "sourceLabel": "7과 단어 학습지",
+   "note": "학습지에는 간화자만 인쇄돼 있어요. 병음과 뜻은 앱이 채운 답이니 교재와 대조하세요."
+  },
+  {
+   "id": "v7-038",
+   "lesson": "7",
+   "hanzi": "汉堡包",
+   "pinyin": "hànbǎobāo",
+   "meaning": "햄버거",
+   "sourceKey": "sheet7",
+   "sourceLabel": "7과 단어 학습지",
+   "note": "학습지에는 간화자만 인쇄돼 있어요. 병음과 뜻은 앱이 채운 답이니 교재와 대조하세요."
+  },
+  {
+   "id": "v7-039",
+   "lesson": "7",
+   "hanzi": "坐下",
+   "pinyin": "zuòxia",
+   "meaning": "앉다",
+   "sourceKey": "sheet7",
+   "sourceLabel": "7과 단어 학습지",
+   "note": "학습지에는 간화자만 인쇄돼 있어요. 병음과 뜻은 앱이 채운 답이니 교재와 대조하세요."
+  },
+  {
+   "id": "v7-040",
+   "lesson": "7",
+   "hanzi": "巧克力",
+   "pinyin": "qiǎokèlì",
+   "meaning": "초콜릿",
+   "sourceKey": "sheet7",
+   "sourceLabel": "7과 단어 학습지",
+   "note": "학습지에는 간화자만 인쇄돼 있어요. 병음과 뜻은 앱이 채운 답이니 교재와 대조하세요."
+  },
+  {
+   "id": "v7-041",
+   "lesson": "7",
+   "hanzi": "布丁",
+   "pinyin": "bùdīng",
+   "meaning": "푸딩",
+   "sourceKey": "sheet7",
+   "sourceLabel": "7과 단어 학습지",
+   "note": "학습지에는 간화자만 인쇄돼 있어요. 병음과 뜻은 앱이 채운 답이니 교재와 대조하세요."
+  },
+  {
+   "id": "v7-042",
+   "lesson": "7",
+   "hanzi": "卡片",
+   "pinyin": "kǎpiàn",
+   "meaning": "카드",
+   "sourceKey": "sheet7",
+   "sourceLabel": "7과 단어 학습지",
+   "note": "학습지에는 간화자만 인쇄돼 있어요. 병음과 뜻은 앱이 채운 답이니 교재와 대조하세요."
+  },
+  {
+   "id": "v7-043",
+   "lesson": "7",
+   "hanzi": "扑克",
+   "pinyin": "pūkè",
+   "meaning": "포커; 트럼프 카드",
+   "sourceKey": "sheet7",
+   "sourceLabel": "7과 단어 학습지",
+   "note": "학습지에는 간화자만 인쇄돼 있어요. 병음과 뜻은 앱이 채운 답이니 교재와 대조하세요."
+  },
+  {
+   "id": "v7-044",
+   "lesson": "7",
+   "hanzi": "热狗",
+   "pinyin": "règǒu",
+   "meaning": "핫도그",
+   "sourceKey": "sheet7",
+   "sourceLabel": "7과 단어 학습지",
+   "note": "학습지에는 뜻만 인쇄돼 있어요. 간화자와 병음은 앱이 채운 답이니 교재와 대조하세요."
+  },
+  {
+   "id": "v7-045",
+   "lesson": "7",
+   "hanzi": "景气",
+   "pinyin": "jǐngqì",
+   "meaning": "경기 (경제 상황)",
+   "sourceKey": "sheet7",
+   "sourceLabel": "7과 단어 학습지",
+   "note": "학습지에는 간화자만 인쇄돼 있어요. 병음과 뜻은 앱이 채운 답이니 교재와 대조하세요."
+  },
+  {
+   "id": "v7-046",
+   "lesson": "7",
+   "hanzi": "东坡肉",
+   "pinyin": "dōngpōròu",
+   "meaning": "동파육",
+   "sourceKey": "sheet7",
+   "sourceLabel": "7과 단어 학습지",
+   "note": "학습지에는 간화자만 인쇄돼 있어요. 병음과 뜻은 앱이 채운 답이니 교재와 대조하세요."
+  },
+  {
+   "id": "v7-047",
+   "lesson": "7",
+   "hanzi": "叫花鸡",
+   "pinyin": "jiàohuājī",
+   "meaning": "거지닭 (진흙에 싸서 구운 닭 요리)",
+   "sourceKey": "sheet7",
+   "sourceLabel": "7과 단어 학습지",
+   "note": "학습지에는 간화자만 인쇄돼 있어요. 병음과 뜻은 앱이 채운 답이니 교재와 대조하세요."
+  },
+  {
+   "id": "v7-048",
+   "lesson": "7",
+   "hanzi": "佛跳墙",
+   "pinyin": "fótiàoqiáng",
+   "meaning": "불도장 (푸젠 지방 고급 탕 요리)",
+   "sourceKey": "sheet7",
+   "sourceLabel": "7과 단어 학습지",
+   "note": "학습지에는 간화자만 인쇄돼 있어요. 병음과 뜻은 앱이 채운 답이니 교재와 대조하세요."
+  },
+  {
+   "id": "v7-049",
+   "lesson": "7",
+   "hanzi": "你吃过四川菜吗？",
+   "pinyin": "Nǐ chīguo Sìchuān cài ma?",
+   "meaning": "너 쓰촨 요리 먹어 본 적 있니?",
+   "sourceKey": "summary7",
+   "sourceLabel": "7과 정리 학습지",
+   "note": "학습지에는 한국어만 있어요. 중국어는 앱이 쓴 예시 답안이에요(교사 공식 정답 아님). 학습지 제목과 같은 문장이에요."
+  },
+  {
+   "id": "v7-050",
+   "lesson": "7",
+   "hanzi": "味道怎么样？",
+   "pinyin": "Wèidào zěnmeyàng?",
+   "meaning": "맛이 어때?",
+   "sourceKey": "summary7",
+   "sourceLabel": "7과 정리 학습지",
+   "note": "학습지에는 한국어만 있어요. 중국어는 앱이 쓴 예시 답안이에요(교사 공식 정답 아님). 怎么样 의문문에는 吗를 붙이지 않아요."
+  },
+  {
+   "id": "v7-051",
+   "lesson": "7",
+   "hanzi": "我还没吃过四川菜。",
+   "pinyin": "Wǒ hái méi chīguo Sìchuān cài.",
+   "meaning": "나는 아직 (쓰촨 요리를) 먹어 본 적이 없어.",
+   "sourceKey": "summary7",
+   "sourceLabel": "7과 정리 학습지",
+   "note": "학습지에는 한국어만 있어요. 중국어는 앱이 쓴 예시 답안이에요(교사 공식 정답 아님). 학습지 틀: 我(还)没吃(过)四川菜。 경험의 부정은 没…过."
+  },
+  {
+   "id": "v7-052",
+   "lesson": "7",
+   "hanzi": "四川菜的代表有什么？",
+   "pinyin": "Sìchuān cài de dàibiǎo yǒu shénme?",
+   "meaning": "쓰촨 요리의 대표는 뭐가 있어?",
+   "sourceKey": "summary7",
+   "sourceLabel": "7과 정리 학습지",
+   "note": "학습지에는 한국어만 있어요. 중국어는 앱이 쓴 예시 답안이에요(교사 공식 정답 아님). 의문사 什么는 답이 들어갈 자리에 그대로 둬요."
+  },
+  {
+   "id": "v7-053",
+   "lesson": "7",
+   "hanzi": "四川菜的味道很辣。",
+   "pinyin": "Sìchuān cài de wèidào hěn là.",
+   "meaning": "쓰촨 요리는 맛이 아주 매워.",
+   "sourceKey": "summary7",
+   "sourceLabel": "7과 정리 학습지",
+   "note": "학습지에는 한국어만 있어요. 중국어는 앱이 쓴 예시 답안이에요(교사 공식 정답 아님). 아주 = 很 (非常도 가능). 四川菜很辣。처럼 줄여 쓸 수도 있어요."
+  },
+  {
+   "id": "v7-054",
+   "lesson": "7",
+   "hanzi": "我很喜欢吃辣的。",
+   "pinyin": "Wǒ hěn xǐhuan chī là de.",
+   "meaning": "나는 매운 것을 아주 좋아해.",
+   "sourceKey": "summary7",
+   "sourceLabel": "7과 정리 학습지",
+   "note": "학습지에는 한국어만 있어요. 중국어는 앱이 쓴 예시 답안이에요(교사 공식 정답 아님). 我很喜欢辣的。도 가능. 辣的 = 매운 것(的로 명사화)."
+  },
+  {
+   "id": "v7-055",
+   "lesson": "7",
+   "hanzi": "今天我请你吃麻辣烫。",
+   "pinyin": "Jīntiān wǒ qǐng nǐ chī málàtàng.",
+   "meaning": "오늘은 내가 마라탕 사 줄게.",
+   "sourceKey": "summary7",
+   "sourceLabel": "7과 정리 학습지",
+   "note": "학습지에는 한국어만 있어요. 중국어는 앱이 쓴 예시 답안이에요(교사 공식 정답 아님). 请 + 사람 + 吃 + 음식 = (사람)에게 (음식)을 사 주다."
+  },
+  {
+   "id": "v7-056",
+   "lesson": "7",
+   "hanzi": "谢谢，下次我请你。",
+   "pinyin": "Xièxie, xià cì wǒ qǐng nǐ.",
+   "meaning": "고마워, 다음번엔 내가 살게.",
+   "sourceKey": "summary7",
+   "sourceLabel": "7과 정리 학습지",
+   "note": "학습지에는 한국어만 있어요. 중국어는 앱이 쓴 예시 답안이에요(교사 공식 정답 아님). 下次我请客。도 가능."
+  },
+  {
+   "id": "v7-057",
+   "lesson": "7",
+   "hanzi": "我吃过火锅。",
+   "pinyin": "Wǒ chīguo huǒguō.",
+   "meaning": "나는 훠궈를 먹어 본 적이 있어.",
+   "sourceKey": "summary7",
+   "sourceLabel": "7과 정리 학습지",
+   "note": "학습지에는 한국어만 있어요. 중국어는 앱이 쓴 예시 답안이에요(교사 공식 정답 아님). 过는 동사 바로 뒤. 경험에는 了를 쓰지 않아요."
+  },
+  {
+   "id": "v7-058",
+   "lesson": "7",
+   "hanzi": "因为外面很冷，所以我不想出去。",
+   "pinyin": "Yīnwèi wàimian hěn lěng, suǒyǐ wǒ bù xiǎng chūqu.",
+   "meaning": "바깥이 아주 추워서, 나는 나가고 싶지 않아.",
+   "sourceKey": "summary7",
+   "sourceLabel": "7과 정리 학습지",
+   "note": "학습지에는 한국어만 있어요. 중국어는 앱이 쓴 예시 답안이에요(교사 공식 정답 아님). 因为(원인)…，所以(결과)… 순서."
+  },
+  {
+   "id": "v7-059",
+   "lesson": "7",
+   "hanzi": "因为很辣，所以我喜欢四川菜。",
+   "pinyin": "Yīnwèi hěn là, suǒyǐ wǒ xǐhuan Sìchuān cài.",
+   "meaning": "아주 매워서, 나는 쓰촨 요리를 좋아해.",
+   "sourceKey": "summary7",
+   "sourceLabel": "7과 정리 학습지",
+   "note": "학습지에는 한국어만 있어요. 중국어는 앱이 쓴 예시 답안이에요(교사 공식 정답 아님). 因为四川菜很辣，所以我很喜欢。처럼 써도 돼요."
+  },
+  {
+   "id": "v7-060",
+   "lesson": "7",
+   "hanzi": "没 + 동사 + 过",
+   "pinyin": "méi + 동사 + guo",
+   "meaning": "경험의 부정형: ___ + 동사 + 过 (~한 적 없다)",
+   "sourceKey": "summary7",
+   "sourceLabel": "7과 정리 학습지",
+   "note": "학습지에는 한국어만 있어요. 중국어는 앱이 쓴 예시 답안이에요(교사 공식 정답 아님). 不가 아니라 没. 예: 我没吃过。"
+  }
+ ],
+ "questions": [
+  {
+   "id": "q1-01",
+   "lesson": "1",
+   "kind": "choice",
+   "skill": "병음",
+   "prompt": "j·q·x 바로 뒤에 ü가 결합할 때 적용하는 병음 표기 규칙은?",
+   "choices": [
+    "ü를 항상 ou로 바꾼다.",
+    "ü의 두 점을 생략하여 u로 적되 ü의 소릿값은 유지한다.",
+    "ü의 두 점과 성조 부호를 모두 없앤다.",
+    "ü 앞에 w를 덧붙인다."
+   ],
+   "answerIndex": 1,
+   "answer": "ü의 두 점을 생략하여 u로 적되 ü의 소릿값은 유지한다.",
+   "explanation": "j·q·x 뒤에서는 ü의 두 점만 생략한다. 표기에 u가 보이더라도 이때의 소릿값은 ü이다.",
+   "criteria": [
+    {
+     "key": "rule",
+     "label": "두 점 생략 규칙",
+     "guide": "j·q·x 뒤에서 두 점만 생략하고 소릿값은 유지하는 선택지를 고른다."
+    }
+   ],
+   "sourceKey": "exam2026",
+   "sourceLabel": "기출 유형을 참고한 새 연습문항"
+  },
+  {
+   "id": "q1-02",
+   "lesson": "1",
+   "kind": "choice",
+   "skill": "병음",
+   "prompt": "n 또는 l에 ü를 결합해 음절을 적는다. j·q·x의 경우와 달리 필요한 처리는?",
+   "choices": [
+    "ü를 i로 바꾼다.",
+    "n과 l을 y로 바꾼다.",
+    "성조만 표시하고 두 점은 없앤다.",
+    "u와 구별하도록 ü의 두 점을 유지한다."
+   ],
+   "answerIndex": 3,
+   "answer": "u와 구별하도록 ü의 두 점을 유지한다.",
+   "explanation": "n·l 뒤에서는 u와 ü가 구별되므로 ü의 두 점을 남긴다.",
+   "criteria": [
+    {
+     "key": "rule",
+     "label": "n/l 뒤의 ü",
+     "guide": "n·l 뒤 ü의 두 점을 유지한다는 규칙을 고른다."
+    }
+   ],
+   "sourceKey": "exam2026",
+   "sourceLabel": "기출 유형을 참고한 새 연습문항"
+  },
+  {
+   "id": "q1-03",
+   "lesson": "1",
+   "kind": "choice",
+   "skill": "병음",
+   "prompt": "성모 없이 i·u·ü가 각각 하나의 음절을 이룰 때의 표기 대응으로 맞는 것은? 성조는 이 문항에서 고려하지 않는다.",
+   "choices": [
+    "i→yi, u→wu, ü→yu",
+    "i→i, u→u, ü→ü",
+    "i→yi, u→yu, ü→wu",
+    "i→wi, u→wu, ü→yü"
+   ],
+   "answerIndex": 0,
+   "answer": "i→yi, u→wu, ü→yu",
+   "explanation": "이 세 운모가 단독 음절이 되면 각각 yi·wu·yu로 쓴다. yu에서는 ü의 두 점을 적지 않는다.",
+   "criteria": [
+    {
+     "key": "rule",
+     "label": "단독 음절 표기",
+     "guide": "i→yi, u→wu, ü→yu의 세 대응을 확인한다."
+    }
+   ],
+   "sourceKey": "exam2026",
+   "sourceLabel": "기출 유형을 참고한 새 연습문항"
+  },
+  {
+   "id": "q1-04",
+   "lesson": "1",
+   "kind": "choice",
+   "skill": "병음",
+   "prompt": "성모 뒤에 붙은 iou·uei·uen의 축약 표기를 순서대로 바르게 연결한 것은?",
+   "choices": [
+    "iou→io, uei→ue, uen→ue",
+    "iou→iu, uei→ei, uen→en",
+    "iou→iu, uei→ui, uen→un",
+    "iou→you, uei→wei, uen→wen"
+   ],
+   "answerIndex": 2,
+   "answer": "iou→iu, uei→ui, uen→un",
+   "explanation": "성모 뒤에서는 iou→iu, uei→ui, uen→un으로 줄여 적는다. 성모가 없는 경우의 표기와 구별한다.",
+   "criteria": [
+    {
+     "key": "rule",
+     "label": "성모 뒤 축약",
+     "guide": "성모가 있다는 조건 아래 세 축약형을 정확히 고른다."
+    }
+   ],
+   "sourceKey": "exam2026",
+   "sourceLabel": "기출 유형을 참고한 새 연습문항"
+  },
+  {
+   "id": "q1-05",
+   "lesson": "1",
+   "kind": "choice",
+   "skill": "성조",
+   "prompt": "你好를 끊지 않고 자연스럽게 말한다. 병음은 기초교재 관례대로 기본 성조를 적고, 실제 발음의 변조는 따로 설명할 때 맞는 것은?",
+   "choices": [
+    "기본 표기는 2성+3성, 실제 발음도 2성+3성이다.",
+    "기본 표기는 3성+3성, 실제 발음은 2성+3성이다.",
+    "기본 표기는 3성+3성, 실제 발음은 3성+2성이다.",
+    "기본 표기와 실제 발음이 모두 4성+3성이다."
+   ],
+   "answerIndex": 1,
+   "answer": "기본 표기는 3성+3성, 실제 발음은 2성+3성이다.",
+   "explanation": "기본 병음은 Nǐ hǎo이다. 두 3성이 연속하면 앞의 3성을 실제로는 2성으로 발음하지만, 이 문항의 교재식 표기에서는 기본 3성을 남긴다.",
+   "criteria": [
+    {
+     "key": "rule",
+     "label": "표기와 발음의 구별",
+     "guide": "기본 3+3과 실제 2+3을 구별한다."
+    }
+   ],
+   "sourceKey": "exam2026",
+   "sourceLabel": "기출 유형을 참고한 새 연습문항",
+   "pinyin": "Nǐ hǎo.",
+   "meaning": "안녕."
+  },
+  {
+   "id": "q1-06",
+   "lesson": "1",
+   "kind": "choice",
+   "skill": "성조",
+   "prompt": "不是와 不好의 不를 비교한다. 이 문제은행은 不의 변조를 문장 병음에 반영한다. 두 표현의 不에 대한 설명으로 맞는 것은?",
+   "choices": [
+    "둘 다 뒤 음절과 관계없이 4성이다.",
+    "둘 다 2성이다.",
+    "不是에서는 4성, 不好에서는 2성이다.",
+    "不是에서는 2성, 不好에서는 4성이다."
+   ],
+   "answerIndex": 3,
+   "answer": "不是에서는 2성, 不好에서는 4성이다.",
+   "explanation": "是(shì)는 4성이므로 不는 bú가 된다. 好(hǎo)는 3성이므로 不는 기본 성조인 bù를 유지한다.",
+   "criteria": [
+    {
+     "key": "rule",
+     "label": "不의 변조 조건",
+     "guide": "4성 앞에서만 이 두 예문의 不가 2성으로 바뀜을 확인한다."
+    }
+   ],
+   "sourceKey": "exam2026",
+   "sourceLabel": "기출 유형을 참고한 새 연습문항",
+   "pinyin": "bú shì; bù hǎo",
+   "meaning": "~이 아니다; 좋지 않다"
+  },
+  {
+   "id": "q1-07",
+   "lesson": "1",
+   "kind": "writing",
+   "skill": "병음",
+   "prompt": "다음 결합을 축약하여 성조 부호까지 적고, 사용한 축약 규칙 3개를 쓰시오: l+iou(2성), g+uei(1성), l+uen(4성). 각 괄호는 완성된 음절의 성조이다.",
+   "answer": "liú, guī, lùn. 성모 뒤에서 iou→iu, uei→ui, uen→un으로 축약한다.",
+   "explanation": "성모 뒤의 운모를 각각 iu·ui·un으로 줄인다. iu·ui에서는 뒤에 적힌 모음에 성조 부호를 붙여 liú·guī로 쓰고, un에서는 u에 붙여 lùn으로 쓴다.",
+   "criteria": [
+    {
+     "key": "pinyin",
+     "label": "축약 병음과 성조",
+     "guide": "liú, guī, lùn을 순서대로 쓴다."
+    },
+    {
+     "key": "rule",
+     "label": "세 축약 규칙",
+     "guide": "성모 뒤에서 iou→iu, uei→ui, uen→un임을 적는다."
+    }
+   ],
+   "sourceKey": "exam2026",
+   "sourceLabel": "기출 유형을 참고한 새 연습문항",
+   "pinyin": "liú; guī; lùn"
+  },
+  {
+   "id": "q1-08",
+   "lesson": "1",
+   "kind": "writing",
+   "skill": "병음",
+   "prompt": "女는 n+ü의 3성, 绿은 l+ü의 4성이다. 두 글자의 병음을 순서대로 쓰고, 이때 ü의 두 점을 남겨야 하는 이유를 설명하시오. 뜻은 쓰지 않는다.",
+   "answer": "nǚ, lǜ. n· l 뒤에서는 u와 구별하기 위해 ü의 두 점을 유지한다.",
+   "explanation": "j·q·x 뒤의 생략 규칙을 n·l에 그대로 적용하지 않는다. nǚ와 lǜ는 두 점과 성조 부호를 모두 적는다.",
+   "criteria": [
+    {
+     "key": "pinyin",
+     "label": "ü와 성조 표시",
+     "guide": "nǚ, lǜ를 순서대로 정확히 쓴다."
+    },
+    {
+     "key": "rule",
+     "label": "두 점 유지 이유",
+     "guide": "n·l 뒤에서는 u와 ü를 구별해야 함을 설명한다."
+    }
+   ],
+   "sourceKey": "exam2026",
+   "sourceLabel": "기출 유형을 참고한 새 연습문항",
+   "pinyin": "nǚ; lǜ"
+  },
+  {
+   "id": "q1-09",
+   "lesson": "1",
+   "kind": "writing",
+   "skill": "성조",
+   "prompt": "是를 부정하는 두 글자 표현을 간화자와 병음으로 쓰고, 不의 성조가 정해지는 이유를 설명하시오. 병음에는 不의 실제 변조를 반영한다.",
+   "answer": "不是",
+   "explanation": "不의 기본 성조는 4성이지만 뒤의 是가 4성이므로 2성 bú로 바뀐다.",
+   "criteria": [
+    {
+     "key": "hanzi",
+     "label": "是의 부정",
+     "guide": "不是를 쓴다."
+    },
+    {
+     "key": "pinyin",
+     "label": "변조 반영 병음",
+     "guide": "bú shì로 적는다. bù shì는 이 문항의 표기 조건에 맞지 않는다."
+    },
+    {
+     "key": "rule",
+     "label": "변조 이유",
+     "guide": "4성인 shì 앞에서 不가 2성으로 변한다고 설명한다."
+    }
+   ],
+   "sourceKey": "exam2026",
+   "sourceLabel": "기출 유형을 참고한 새 연습문항",
+   "pinyin": "bú shì",
+   "meaning": "~이 아니다"
+  },
+  {
+   "id": "q1-10",
+   "lesson": "1",
+   "kind": "writing",
+   "skill": "성조",
+   "prompt": "你好의 병음을 기본 성조로 적고, 두 음절을 이어 말할 때의 실제 성조 변화를 설명하시오. 이어서 你好吗의 吗를 경성으로 적을 때 성조 부호를 붙이는지도 설명하시오.",
+   "answer": "你好: 기본 성조 3+3, 연속 발음 2+3. 吗: 경성이므로 성조 부호를 붙이지 않는다.",
+   "explanation": "교재식 병음 nǐ hǎo와 실제 연속 발음 ní hǎo를 구별한다. 의문 조사 吗는 ma로 적고 성조 부호를 붙이지 않는다.",
+   "criteria": [
+    {
+     "key": "pinyin",
+     "label": "기본 성조 표기",
+     "guide": "nǐ hǎo를 적는다."
+    },
+    {
+     "key": "rule",
+     "label": "변조와 경성",
+     "guide": "실제 3+3→2+3 및 경성 ma의 무성조 부호 표기를 모두 설명한다."
+    }
+   ],
+   "sourceKey": "exam2026",
+   "sourceLabel": "기출 유형을 참고한 새 연습문항",
+   "pinyin": "nǐ hǎo; ma"
+  },
+  {
+   "id": "q2-01",
+   "lesson": "2",
+   "kind": "choice",
+   "skill": "상황",
+   "prompt": "아침에 처음 만난 친구에게 시간대에 맞는 인사를 하려고 한다. 보기 중 알맞은 것은?",
+   "choices": [
+    "晚安！",
+    "下午好！",
+    "早上好！",
+    "晚上好！"
+   ],
+   "answerIndex": 2,
+   "answer": "早上好！",
+   "explanation": "早上好는 아침 인사이다. 晚安은 잠자리에 들 때의 인사이며, 下午好와 晚上好는 다른 시간대에 쓴다.",
+   "criteria": [
+    {
+     "key": "meaning",
+     "label": "아침 인사",
+     "guide": "早上好가 아침 인사임을 구별한다."
+    }
+   ],
+   "sourceKey": "exam2026",
+   "sourceLabel": "기출 유형을 참고한 새 연습문항",
+   "pinyin": "Zǎoshang hǎo!",
+   "meaning": "좋은 아침!"
+  },
+  {
+   "id": "q2-02",
+   "lesson": "2",
+   "kind": "choice",
+   "skill": "상황",
+   "prompt": "잠자리에 들려는 친구에게 “잘 자!”라는 뜻만 전하려고 한다. 가장 직접적으로 맞는 표현은?",
+   "choices": [
+    "晚安！",
+    "中午好！",
+    "谢谢！",
+    "你忙吗？"
+   ],
+   "answerIndex": 0,
+   "answer": "晚安！",
+   "explanation": "晚安은 잠자리에 들 때 “잘 자”라고 인사하는 말이다. 晚上好와 용도를 구별한다.",
+   "criteria": [
+    {
+     "key": "meaning",
+     "label": "취침 인사",
+     "guide": "晚安을 고른다."
+    }
+   ],
+   "sourceKey": "exam2026",
+   "sourceLabel": "기출 유형을 참고한 새 연습문항",
+   "pinyin": "Wǎn'ān!",
+   "meaning": "잘 자!"
+  },
+  {
+   "id": "q2-03",
+   "lesson": "2",
+   "kind": "choice",
+   "skill": "상황",
+   "prompt": "도움을 받은 친구가 谢谢라고 했다. 그 감사에 “천만에”라고 답하는 표현은?",
+   "choices": [
+    "对不起！",
+    "明天见！",
+    "新年快乐！",
+    "不客气！"
+   ],
+   "answerIndex": 3,
+   "answer": "不客气！",
+   "explanation": "감사에 대한 응답은 不客气이다. 문장 병음에는 不가 4성 kè 앞에서 bú로 바뀌는 것을 반영한다.",
+   "criteria": [
+    {
+     "key": "meaning",
+     "label": "감사에 대한 응답",
+     "guide": "不客气가 감사에 대한 응답임을 확인한다."
+    }
+   ],
+   "sourceKey": "exam2026",
+   "sourceLabel": "기출 유형을 참고한 새 연습문항",
+   "pinyin": "Bú kèqi!",
+   "meaning": "천만에!"
+  },
+  {
+   "id": "q2-04",
+   "lesson": "2",
+   "kind": "choice",
+   "skill": "상황",
+   "prompt": "친구가 실수한 뒤 对不起라고 사과했다. “괜찮아”라는 뜻으로 그 사과를 받아 주는 것은?",
+   "choices": [
+    "好久不见！",
+    "没关系！",
+    "恭喜发财！",
+    "你渴吗？"
+   ],
+   "answerIndex": 1,
+   "answer": "没关系！",
+   "explanation": "没关系는 상대의 사과에 괜찮다고 답할 때 쓸 수 있다. 다른 보기들은 사과 수용 표현이 아니다.",
+   "criteria": [
+    {
+     "key": "meaning",
+     "label": "사과를 받아 주기",
+     "guide": "没关系를 고른다."
+    }
+   ],
+   "sourceKey": "exam2026",
+   "sourceLabel": "기출 유형을 참고한 새 연습문항",
+   "pinyin": "Méi guānxi!",
+   "meaning": "괜찮아!"
+  },
+  {
+   "id": "q2-05",
+   "lesson": "2",
+   "kind": "choice",
+   "skill": "뜻",
+   "prompt": "상대가 피곤한지 예·아니요로 대답할 수 있게 묻는 중국어 질문은?",
+   "choices": [
+    "你忙吗？",
+    "你渴吗？",
+    "你累吗？",
+    "你好吗？"
+   ],
+   "answerIndex": 2,
+   "answer": "你累吗？",
+   "explanation": "累는 피곤하다, 忙은 바쁘다, 渴는 목마르다이다. 吗는 예·아니요로 대답할 수 있는 질문을 만든다.",
+   "criteria": [
+    {
+     "key": "meaning",
+     "label": "累의 뜻",
+     "guide": "피곤한지를 묻는 你累吗？를 고른다."
+    }
+   ],
+   "sourceKey": "exam2026",
+   "sourceLabel": "기출 유형을 참고한 새 연습문항",
+   "pinyin": "Nǐ lèi ma?",
+   "meaning": "너 피곤하니?"
+  },
+  {
+   "id": "q2-06",
+   "lesson": "2",
+   "kind": "choice",
+   "skill": "뜻",
+   "prompt": "내일 다시 만날 약속이 있는 친구에게 “내일 보자!”라고 말하는 표현은?",
+   "choices": [
+    "明天见！",
+    "一会儿见！",
+    "慢走！",
+    "上午好！"
+   ],
+   "answerIndex": 0,
+   "answer": "明天见！",
+   "explanation": "明天은 내일이다. 一会儿见는 잠시 뒤에 보자는 말이며, 慢走는 떠나는 상대에게 하는 배웅 인사이다.",
+   "criteria": [
+    {
+     "key": "meaning",
+     "label": "헤어질 때 시간 표현",
+     "guide": "明天见를 고른다."
+    }
+   ],
+   "sourceKey": "exam2026",
+   "sourceLabel": "기출 유형을 참고한 새 연습문항",
+   "pinyin": "Míngtiān jiàn!",
+   "meaning": "내일 보자!"
+  },
+  {
+   "id": "q2-07",
+   "lesson": "2",
+   "kind": "writing",
+   "skill": "문장",
+   "prompt": "你们을 주어로 사용하여 “너희는 바쁘니?”를 간화자와 병음으로 쓰시오. 예·아니요로 답하는 질문이 되도록 吗를 쓴다.",
+   "answer": "你们忙吗？",
+   "explanation": "주어 你们 뒤에 忙을 두고 문장 끝에 吗를 붙인다. 们과 吗는 경성이다.",
+   "criteria": [
+    {
+     "key": "hanzi",
+     "label": "질문 완성",
+     "guide": "你们忙吗？를 쓴다."
+    },
+    {
+     "key": "pinyin",
+     "label": "성조와 경성",
+     "guide": "Nǐmen máng ma?로 쓰고 men·ma에 성조 부호를 붙이지 않는다."
+    }
+   ],
+   "sourceKey": "exam2026",
+   "sourceLabel": "기출 유형을 참고한 새 연습문항",
+   "pinyin": "Nǐmen máng ma?",
+   "meaning": "너희는 바쁘니?"
+  },
+  {
+   "id": "q2-08",
+   "lesson": "2",
+   "kind": "writing",
+   "skill": "어순",
+   "prompt": "주어진 말을 각각 한 번씩 사용하여 “나는 아주 피곤해”라는 문장을 만들고 한국어 뜻을 쓰시오: 累 / 我 / 很. 병음은 요구하지 않는다.",
+   "answer": "我很累。",
+   "explanation": "기본 어순은 주어 我 + 정도부사 很 + 형용사 累이다. 很은 이 문장에서 “아주/매우”로 풀이한다.",
+   "criteria": [
+    {
+     "key": "order",
+     "label": "어순",
+     "guide": "我很累。의 순서로 배열한다."
+    },
+    {
+     "key": "meaning",
+     "label": "해석",
+     "guide": "내가 아주 피곤하다는 뜻을 쓴다."
+    }
+   ],
+   "sourceKey": "exam2026",
+   "sourceLabel": "기출 유형을 참고한 새 연습문항",
+   "meaning": "나는 아주 피곤해."
+  },
+  {
+   "id": "q2-09",
+   "lesson": "2",
+   "kind": "writing",
+   "skill": "상황",
+   "prompt": "“여러분, 좋은 저녁이에요!”를 你们과 晚上好를 모두 사용하여 간화자와 병음으로 쓰시오. 잠자리에 들 때의 인사가 아니라 저녁에 만났을 때의 인사이다.",
+   "answer": "你们晚上好！",
+   "explanation": "저녁에 만나는 인사는 晚上好이다. 晚安은 취침 인사이므로 이 상황의 답으로 쓰지 않는다. 병음은 3성의 기본 표기를 유지한다.",
+   "criteria": [
+    {
+     "key": "hanzi",
+     "label": "저녁 인사 문장",
+     "guide": "你们晚上好！를 쓴다. 你们 뒤의 쉼표는 허용한다."
+    },
+    {
+     "key": "pinyin",
+     "label": "인사 병음",
+     "guide": "Nǐmen wǎnshang hǎo!를 쓴다. men과 shang은 경성으로 적는다."
+    }
+   ],
+   "sourceKey": "exam2026",
+   "sourceLabel": "기출 유형을 참고한 새 연습문항",
+   "pinyin": "Nǐmen wǎnshang hǎo!",
+   "meaning": "여러분, 좋은 저녁이에요!"
+  },
+  {
+   "id": "q2-10",
+   "lesson": "2",
+   "kind": "writing",
+   "skill": "문장",
+   "prompt": "감사 표현 다음에 내일 다시 만나자는 인사를 이어서, “고마워, 내일 보자!”를 간화자와 병음으로 쓰시오.",
+   "answer": "谢谢，明天见！",
+   "explanation": "谢谢는 감사, 明天见는 다음 날 다시 만남을 약속하는 인사이다. 谢谢의 둘째 음절은 경성으로 적는다.",
+   "criteria": [
+    {
+     "key": "hanzi",
+     "label": "감사와 작별 인사",
+     "guide": "谢谢，明天见！를 쓴다. 문장 부호의 동등한 변형은 허용한다."
+    },
+    {
+     "key": "pinyin",
+     "label": "병음",
+     "guide": "Xièxie, míngtiān jiàn!를 쓰고 둘째 xie는 경성으로 적는다."
+    }
+   ],
+   "sourceKey": "exam2026",
+   "sourceLabel": "기출 유형을 참고한 새 연습문항",
+   "pinyin": "Xièxie, míngtiān jiàn!",
+   "meaning": "고마워, 내일 보자!"
+  },
+  {
+   "id": "q3-01",
+   "lesson": "3",
+   "kind": "choice",
+   "skill": "문장",
+   "prompt": "남학생의 성이 王이라는 사실만 말하려고 한다. 전체 이름을 말하거나 국적을 말하지 않는 문장은?",
+   "choices": [
+    "他叫王明。",
+    "他姓王。",
+    "他是中国人。",
+    "他姓李。"
+   ],
+   "answerIndex": 1,
+   "answer": "他姓王。",
+   "explanation": "姓은 성씨를 말할 때 쓴다. 叫王明은 이름을 말하며, 中国人은 국적 표현이다.",
+   "criteria": [
+    {
+     "key": "hanzi",
+     "label": "성씨 표현",
+     "guide": "他姓王。를 고른다."
+    }
+   ],
+   "sourceKey": "exam2026",
+   "sourceLabel": "기출 유형을 참고한 새 연습문항",
+   "pinyin": "Tā xìng Wáng.",
+   "meaning": "그의 성은 왕이다."
+  },
+  {
+   "id": "q3-02",
+   "lesson": "3",
+   "kind": "choice",
+   "skill": "문장",
+   "prompt": "她是美国人。의 是를 부정하여 “그녀는 미국인이 아니다”로 바꾼 것은?",
+   "choices": [
+    "她没是美国人。",
+    "她不美国人。",
+    "她是不美国人。",
+    "她不是美国人。"
+   ],
+   "answerIndex": 3,
+   "answer": "她不是美国人。",
+   "explanation": "是의 부정은 不是이다. 不를 是 앞에 놓으며 병음은 bú shì로 적는다.",
+   "criteria": [
+    {
+     "key": "rule",
+     "label": "是의 부정",
+     "guide": "不是 구조를 고른다."
+    }
+   ],
+   "sourceKey": "exam2026",
+   "sourceLabel": "기출 유형을 참고한 새 연습문항",
+   "pinyin": "Tā bú shì Měiguórén.",
+   "meaning": "그녀는 미국인이 아니다."
+  },
+  {
+   "id": "q3-03",
+   "lesson": "3",
+   "kind": "choice",
+   "skill": "어순",
+   "prompt": "앞서 다른 사람들도 모두 학생이라고 말했다. 이번에는 他们을 주어로 “그들도 모두 학생이다”라고 하려 한다. 也와 都를 함께 쓴 기본 어순은?",
+   "choices": [
+    "他们也都是学生。",
+    "他们都也是学生。",
+    "他们是也都学生。",
+    "他们也是都学生。"
+   ],
+   "answerIndex": 0,
+   "answer": "他们也都是学生。",
+   "explanation": "이 문항에서는 주어 뒤에 也都를 두고, 그 뒤에 是学生을 놓는다. 也는 “또한”, 都는 해당 사람들 전체를 가리킨다.",
+   "criteria": [
+    {
+     "key": "order",
+     "label": "也·都의 위치",
+     "guide": "他们 + 也 + 都 + 是学生의 순서를 고른다."
+    }
+   ],
+   "sourceKey": "exam2026",
+   "sourceLabel": "기출 유형을 참고한 새 연습문항",
+   "pinyin": "Tāmen yě dōu shì xuésheng.",
+   "meaning": "그들도 모두 학생이다."
+  },
+  {
+   "id": "q3-04",
+   "lesson": "3",
+   "kind": "choice",
+   "skill": "뜻",
+   "prompt": "세 사람 가운데 한국인도 있고 한국인이 아닌 사람도 있다. “그들이 모두 한국인인 것은 아니다”라는 부분 부정을 정확히 나타내는 문장은?",
+   "choices": [
+    "他们都是韩国人。",
+    "他们都不是韩国人。",
+    "他们不都是韩国人。",
+    "他们也是韩国人。"
+   ],
+   "answerIndex": 2,
+   "answer": "他们不都是韩国人。",
+   "explanation": "不都는 모두 그렇다는 판단을 부정한다. 都不는 각각에 대해 부정하므로, 한 명도 한국인이 없다는 뜻이 된다.",
+   "criteria": [
+    {
+     "key": "meaning",
+     "label": "부분 부정",
+     "guide": "他们不都是韩国人。를 고른다."
+    }
+   ],
+   "sourceKey": "exam2026",
+   "sourceLabel": "기출 유형을 참고한 새 연습문항",
+   "pinyin": "Tāmen bù dōu shì Hánguórén.",
+   "meaning": "그들이 모두 한국인인 것은 아니다."
+  },
+  {
+   "id": "q3-05",
+   "lesson": "3",
+   "kind": "choice",
+   "skill": "뜻",
+   "prompt": "세 사람을 확인했더니 한국인이 한 명도 없다. 이 세 사람을 他们으로 가리키며 전원 부정을 나타내는 문장은?",
+   "choices": [
+    "他们都是韩国人。",
+    "他们都不是韩国人。",
+    "他们不都是韩国人。",
+    "他们也是韩国人。"
+   ],
+   "answerIndex": 1,
+   "answer": "他们都不是韩国人。",
+   "explanation": "주어 + 都 + 不 + 是는 해당 사람 전원에 대해 “~이 아니다”라고 말한다. 不都는 전원이 그렇다는 것만 부정하므로 여기의 정확한 뜻과 다르다.",
+   "criteria": [
+    {
+     "key": "meaning",
+     "label": "전원 부정",
+     "guide": "他们都不是韩国人。를 고른다."
+    }
+   ],
+   "sourceKey": "exam2026",
+   "sourceLabel": "기출 유형을 참고한 새 연습문항",
+   "pinyin": "Tāmen dōu bú shì Hánguórén.",
+   "meaning": "그들 중 한국인은 한 명도 없다."
+  },
+  {
+   "id": "q3-06",
+   "lesson": "3",
+   "kind": "choice",
+   "skill": "문장",
+   "prompt": "남학생 한 명의 이름이 무엇인지 직접 묻는다. 什么를 의문사로 쓰는 일반적인 정보 의문문으로 맞는 것은?",
+   "choices": [
+    "他叫什么名字吗？",
+    "他什么名字叫？",
+    "他叫吗什么名字？",
+    "他叫什么名字？"
+   ],
+   "answerIndex": 3,
+   "answer": "他叫什么名字？",
+   "explanation": "이름을 묻는 직접 의문문은 他叫什么名字？이다. 什么를 정보 의문사로 쓰는 이 문장에는 다시 吗를 덧붙이지 않는다.",
+   "criteria": [
+    {
+     "key": "rule",
+     "label": "의문사 질문",
+     "guide": "什么를 목적어 자리에 두고 吗를 덧붙이지 않은 문장을 고른다."
+    }
+   ],
+   "sourceKey": "exam2026",
+   "sourceLabel": "기출 유형을 참고한 새 연습문항",
+   "pinyin": "Tā jiào shénme míngzi?",
+   "meaning": "그는 이름이 무엇이니?"
+  },
+  {
+   "id": "q3-07",
+   "lesson": "3",
+   "kind": "writing",
+   "skill": "문장",
+   "prompt": "이름 전체가 王明(왕밍)인 사람이 자기 이름을 소개한다. 我와 叫를 사용하여 “내 이름은 왕밍이다”를 간화자와 병음으로 쓰시오. 王은 Wáng, 明은 Míng이다.",
+   "answer": "我叫王明。",
+   "explanation": "전체 이름을 소개하므로 叫를 쓴다. 姓은 성씨만 말하는 데 쓰므로 姓王明으로 쓰지 않는다.",
+   "criteria": [
+    {
+     "key": "hanzi",
+     "label": "전체 이름 소개",
+     "guide": "我叫王明。를 쓴다."
+    },
+    {
+     "key": "pinyin",
+     "label": "이름과 문장 병음",
+     "guide": "Wǒ jiào Wáng Míng.를 쓴다. 성과 이름의 띄어쓰기 차이는 감점하지 않는다."
+    }
+   ],
+   "sourceKey": "exam2026",
+   "sourceLabel": "기출 유형을 참고한 새 연습문항",
+   "pinyin": "Wǒ jiào Wáng Míng.",
+   "meaning": "내 이름은 왕밍이다."
+  },
+  {
+   "id": "q3-08",
+   "lesson": "3",
+   "kind": "writing",
+   "skill": "문장",
+   "prompt": "她를 주어로 “그녀는 일본인이 아니다”를 간화자와 병음으로 쓰시오. 不의 변조를 병음에 반영하시오.",
+   "answer": "她不是日本人。",
+   "explanation": "부정어 不는 是 앞에 온다. 是가 4성이므로 不는 bú로 적는다.",
+   "criteria": [
+    {
+     "key": "hanzi",
+     "label": "국적의 부정",
+     "guide": "她不是日本人。를 쓴다."
+    },
+    {
+     "key": "pinyin",
+     "label": "不是의 성조",
+     "guide": "Tā bú shì Rìběnrén.를 쓴다."
+    }
+   ],
+   "sourceKey": "exam2026",
+   "sourceLabel": "기출 유형을 참고한 새 연습문항",
+   "pinyin": "Tā bú shì Rìběnrén.",
+   "meaning": "그녀는 일본인이 아니다."
+  },
+  {
+   "id": "q3-09",
+   "lesson": "3",
+   "kind": "writing",
+   "skill": "어순",
+   "prompt": "다음 말을 각각 한 번씩 사용하여 “우리도 모두 학생이다”라는 문장을 만들고 한국어 뜻을 쓰시오: 学生 / 都 / 我们 / 是 / 也. 병음은 요구하지 않는다.",
+   "answer": "我们也都是学生。",
+   "explanation": "부사 也와 都는 서술어 앞에서 也都 순서로 결합한다. 주어는 我们이다.",
+   "criteria": [
+    {
+     "key": "order",
+     "label": "부사 어순",
+     "guide": "我们 + 也 + 都 + 是 + 学生 순서로 배열한다."
+    },
+    {
+     "key": "meaning",
+     "label": "해석",
+     "guide": "“우리도”와 “모두”의 뜻을 둘 다 포함한다."
+    }
+   ],
+   "sourceKey": "exam2026",
+   "sourceLabel": "기출 유형을 참고한 새 연습문항",
+   "meaning": "우리도 모두 학생이다."
+  },
+  {
+   "id": "q3-10",
+   "lesson": "3",
+   "kind": "writing",
+   "skill": "문장",
+   "prompt": "어느 나라 사람들인지 정보를 묻는 직접 의문문이다. 你们是哪国人吗？에서 불필요한 글자 하나만 지워 바른 문장을 쓰고, 수정 이유를 설명하시오. 병음과 해석은 요구하지 않는다.",
+   "answer": "你们是哪国人？",
+   "explanation": "哪가 “어느”라는 의문사로 쓰인 직접 정보 의문문이므로 끝에 吗를 덧붙이지 않는다. 이 설명은 의문사가 불특정 대상을 가리키는 별도의 용법에 대한 일반화가 아니다.",
+   "criteria": [
+    {
+     "key": "hanzi",
+     "label": "최소 수정",
+     "guide": "끝의 吗만 지운 你们是哪国人？를 쓴다."
+    },
+    {
+     "key": "rule",
+     "label": "수정 이유",
+     "guide": "哪를 의문사로 쓰는 정보 의문문에 吗를 중복하지 않는다고 설명한다."
+    }
+   ],
+   "sourceKey": "exam2026",
+   "sourceLabel": "기출 유형을 참고한 새 연습문항"
+  },
+  {
+   "id": "q4-01",
+   "lesson": "4",
+   "kind": "choice",
+   "skill": "문장",
+   "prompt": "“나에게는 남동생이 두 명 있다”를 말한다. 일반적인 인원 수 표현에서 빈칸에 맞는 것은? 我有___个弟弟。",
+   "choices": [
+    "二",
+    "两",
+    "吗",
+    "都"
+   ],
+   "answerIndex": 1,
+   "answer": "两",
+   "explanation": "个 같은 양사 앞에서 두 명을 나타낼 때는 일반적으로 两을 쓴다. 단순히 숫자를 읽는 二와 구별한다.",
+   "criteria": [
+    {
+     "key": "rule",
+     "label": "两+양사",
+     "guide": "양사 个 앞에서 两을 고른다."
+    }
+   ],
+   "sourceKey": "exam2026",
+   "sourceLabel": "기출 유형을 참고한 새 연습문항",
+   "pinyin": "Wǒ yǒu liǎng ge dìdi.",
+   "meaning": "나에게는 남동생이 두 명 있다."
+  },
+  {
+   "id": "q4-02",
+   "lesson": "4",
+   "kind": "choice",
+   "skill": "문장",
+   "prompt": "“나에게는 형이 없다”라는 뜻을 나타내는 문장은? 화자는 남학생이며, 사람의 존재 여부만 말한다.",
+   "choices": [
+    "我不有哥哥。",
+    "我不是哥哥。",
+    "我没有哥哥。",
+    "我不会哥哥。"
+   ],
+   "answerIndex": 2,
+   "answer": "我没有哥哥。",
+   "explanation": "소유·존재를 나타내는 有는 没有로 부정한다. 不是哥哥는 “형이 아니다”이므로 뜻이 달라진다.",
+   "criteria": [
+    {
+     "key": "rule",
+     "label": "有의 부정",
+     "guide": "我没有哥哥。를 고른다."
+    }
+   ],
+   "sourceKey": "exam2026",
+   "sourceLabel": "기출 유형을 참고한 새 연습문항",
+   "pinyin": "Wǒ méiyǒu gēge.",
+   "meaning": "나에게는 형이 없다."
+  },
+  {
+   "id": "q4-03",
+   "lesson": "4",
+   "kind": "choice",
+   "skill": "어순",
+   "prompt": "“엄마는 은행에서 일하신다”를 在+장소가 동사 앞에 오는 기본 어순으로 쓴 것은?",
+   "choices": [
+    "妈妈在银行工作。",
+    "妈妈银行在工作。",
+    "妈妈在工作银行。",
+    "妈妈银行工作在。"
+   ],
+   "answerIndex": 0,
+   "answer": "妈妈在银行工作。",
+   "explanation": "동작이 이루어지는 장소를 나타내는 在银行은 동사 工作 앞에 온다.",
+   "criteria": [
+    {
+     "key": "order",
+     "label": "장소와 동사",
+     "guide": "妈妈 + 在银行 + 工作의 순서를 고른다."
+    }
+   ],
+   "sourceKey": "exam2026",
+   "sourceLabel": "기출 유형을 참고한 새 연습문항",
+   "pinyin": "Māma zài yínháng gōngzuò.",
+   "meaning": "엄마는 은행에서 일하신다."
+  },
+  {
+   "id": "q4-04",
+   "lesson": "4",
+   "kind": "choice",
+   "skill": "뜻",
+   "prompt": "아버지의 어머니를 가리키는 가족 호칭은?",
+   "choices": [
+    "姥爷",
+    "爷爷",
+    "姥姥",
+    "奶奶"
+   ],
+   "answerIndex": 3,
+   "answer": "奶奶",
+   "explanation": "奶奶는 친할머니이다. 姥姥는 외할머니, 爷爷는 친할아버지, 姥爷는 외할아버지이다.",
+   "criteria": [
+    {
+     "key": "meaning",
+     "label": "가족 관계",
+     "guide": "아버지의 어머니를 奶奶로 고른다."
+    }
+   ],
+   "sourceKey": "exam2026",
+   "sourceLabel": "기출 유형을 참고한 새 연습문항",
+   "pinyin": "nǎinai",
+   "meaning": "친할머니"
+  },
+  {
+   "id": "q4-05",
+   "lesson": "4",
+   "kind": "choice",
+   "skill": "상황",
+   "prompt": "상대가 爸爸是工程师。라고 답했다. 바로 앞에서 아버지의 직업을 묻는 질문으로 알맞은 것은?",
+   "choices": [
+    "你家有几口人？",
+    "你爸爸做什么工作？",
+    "你爸爸是哪国人？",
+    "你爸爸在哪儿工作？"
+   ],
+   "answerIndex": 1,
+   "answer": "你爸爸做什么工作？",
+   "explanation": "做什么工作는 직업의 종류를 묻는다. 在哪儿工作는 근무 장소를 물으므로 직업을 묻는 이 조건과 다르다.",
+   "criteria": [
+    {
+     "key": "meaning",
+     "label": "직업 질문",
+     "guide": "做什么工作를 포함한 질문을 고른다."
+    }
+   ],
+   "sourceKey": "exam2026",
+   "sourceLabel": "기출 유형을 참고한 새 연습문항",
+   "pinyin": "Nǐ bàba zuò shénme gōngzuò?",
+   "meaning": "너희 아버지는 무슨 일을 하시니?"
+  },
+  {
+   "id": "q4-06",
+   "lesson": "4",
+   "kind": "choice",
+   "skill": "문장",
+   "prompt": "물건 개수를 세는 상황이 아니라 숫자를 0, 1, 2, 3 순서로 하나씩 읽는다. 숫자 2에 해당하는 글자는?",
+   "choices": [
+    "两",
+    "口",
+    "二",
+    "个"
+   ],
+   "answerIndex": 2,
+   "answer": "二",
+   "explanation": "숫자 자체를 순서대로 읽을 때는 二를 쓴다. 两个人처럼 양사와 결합하여 수량을 나타내는 경우와 구별한다.",
+   "criteria": [
+    {
+     "key": "rule",
+     "label": "숫자 二",
+     "guide": "숫자 자체를 읽는 二를 고른다."
+    }
+   ],
+   "sourceKey": "exam2026",
+   "sourceLabel": "기출 유형을 참고한 새 연습문항",
+   "pinyin": "èr",
+   "meaning": "둘; 숫자 2"
+  },
+  {
+   "id": "q4-07",
+   "lesson": "4",
+   "kind": "writing",
+   "skill": "문장",
+   "prompt": "여학생이 자기 가족을 소개한다. “나에게는 언니가 두 명 있다”를 我·有·个·姐姐를 사용하여 간화자와 병음으로 쓰시오.",
+   "answer": "我有两个姐姐。",
+   "explanation": "인원 수를 나타내므로 两个를 쓴다. 병음은 3성의 기본 표기를 유지하며, 수량구 속 个는 이 문항에서 경성 ge로 적는다.",
+   "criteria": [
+    {
+     "key": "hanzi",
+     "label": "수량과 가족 호칭",
+     "guide": "我有两个姐姐。를 쓴다."
+    },
+    {
+     "key": "pinyin",
+     "label": "문장 병음",
+     "guide": "Wǒ yǒu liǎng ge jiějie.를 쓴다. liǎng의 기본 3성과 姐姐의 둘째 음절 경성을 확인한다."
+    }
+   ],
+   "sourceKey": "exam2026",
+   "sourceLabel": "기출 유형을 참고한 새 연습문항",
+   "pinyin": "Wǒ yǒu liǎng ge jiějie.",
+   "meaning": "나에게는 언니가 두 명 있다."
+  },
+  {
+   "id": "q4-08",
+   "lesson": "4",
+   "kind": "writing",
+   "skill": "어순",
+   "prompt": "다음 말을 각각 한 번씩 사용하여 “형은 기숙사에서 인터넷을 한다”라는 문장을 만들고 한국어 뜻을 쓰시오. 在+장소가 동사 앞에 오는 어순을 사용한다: 上网 / 哥哥 / 宿舍 / 在. 병음은 요구하지 않는다.",
+   "answer": "哥哥在宿舍上网。",
+   "explanation": "在宿舍가 동작 上网이 이루어지는 장소를 나타내며 동사 앞에 온다.",
+   "criteria": [
+    {
+     "key": "order",
+     "label": "장소 부사어",
+     "guide": "哥哥 + 在宿舍 + 上网 순서로 배열한다."
+    },
+    {
+     "key": "meaning",
+     "label": "해석",
+     "guide": "형이 기숙사에서 인터넷을 한다는 뜻을 쓴다."
+    }
+   ],
+   "sourceKey": "exam2026",
+   "sourceLabel": "기출 유형을 참고한 새 연습문항",
+   "meaning": "형은 기숙사에서 인터넷을 한다."
+  },
+  {
+   "id": "q4-09",
+   "lesson": "4",
+   "kind": "writing",
+   "skill": "문장",
+   "prompt": "我有妹妹。를 “나에게는 여동생이 없다”라는 뜻으로 고쳐 간화자와 병음으로 쓰시오.",
+   "answer": "我没有妹妹。",
+   "explanation": "有의 부정은 没有이다. 不有를 쓰지 않는다. 妹妹의 둘째 음절은 경성이다.",
+   "criteria": [
+    {
+     "key": "hanzi",
+     "label": "没有 사용",
+     "guide": "我没有妹妹。를 쓴다."
+    },
+    {
+     "key": "pinyin",
+     "label": "부정문 병음",
+     "guide": "Wǒ méiyǒu mèimei.를 쓴다."
+    }
+   ],
+   "sourceKey": "exam2026",
+   "sourceLabel": "기출 유형을 참고한 새 연습문항",
+   "pinyin": "Wǒ méiyǒu mèimei.",
+   "meaning": "나에게는 여동생이 없다."
+  },
+  {
+   "id": "q4-10",
+   "lesson": "4",
+   "kind": "writing",
+   "skill": "문장",
+   "prompt": "아버지의 직업을 소개하려고 한다. “아빠는 변호사이시다”를 爸爸를 주어로 하여 간화자와 병음으로 쓰시오.",
+   "answer": "爸爸是律师。",
+   "explanation": "직업은 主语+是+직업명으로 말할 수 있다. 律师의 律는 lǜ로 적어 ü의 두 점을 남긴다.",
+   "criteria": [
+    {
+     "key": "hanzi",
+     "label": "직업 소개",
+     "guide": "爸爸是律师。를 쓴다."
+    },
+    {
+     "key": "pinyin",
+     "label": "직업명 병음",
+     "guide": "Bàba shì lǜshī.를 쓰고 律의 ü 및 4성을 확인한다."
+    }
+   ],
+   "sourceKey": "exam2026",
+   "sourceLabel": "기출 유형을 참고한 새 연습문항",
+   "pinyin": "Bàba shì lǜshī.",
+   "meaning": "아빠는 변호사이시다."
+  },
+  {
+   "id": "q6-01",
+   "lesson": "6",
+   "kind": "choice",
+   "skill": "뜻",
+   "prompt": "세 문장이 각각 ①취향 ②배워서 갖춘 능력 ③지금의 희망을 나타내도록 한다. 빈칸에 넣을 말을 순서대로 고르시오: ①我___打篮球。(농구를 좋아한다) ②我___踢足球。(축구할 줄 안다) ③我___做菜。(요리하고 싶다)",
+   "choices": [
+    "会 / 喜欢 / 想",
+    "想 / 会 / 喜欢",
+    "喜欢 / 会 / 想",
+    "喜欢 / 想 / 会"
+   ],
+   "answerIndex": 2,
+   "answer": "喜欢 / 会 / 想",
+   "explanation": "喜欢는 좋아하는 취향, 会는 이 문맥에서 배운 기능, 想은 하고 싶은 희망을 나타낸다. 각 문장의 한국어 뜻이 선택을 제한한다.",
+   "criteria": [
+    {
+     "key": "meaning",
+     "label": "취향·능력·희망 구별",
+     "guide": "喜欢 / 会 / 想을 순서대로 고른다."
+    }
+   ],
+   "sourceKey": "teacher6",
+   "sourceLabel": "기출 유형을 참고한 새 연습문항",
+   "pinyin": "xǐhuan / huì / xiǎng"
+  },
+  {
+   "id": "q6-02",
+   "lesson": "6",
+   "kind": "choice",
+   "skill": "문장",
+   "prompt": "“그는 축구와 농구를 할 줄 안다”를 완성한다. 두 운동을 하는 동사를 순서대로 고르시오: 他会___足球和___篮球。",
+   "choices": [
+    "踢 / 打",
+    "打 / 踢",
+    "做 / 打",
+    "踢 / 做"
+   ],
+   "answerIndex": 0,
+   "answer": "踢 / 打",
+   "explanation": "축구는 踢足球, 농구는 打篮球라고 한다. 이 문항은 이 두 운동의 동사 결합만을 묻는다.",
+   "criteria": [
+    {
+     "key": "hanzi",
+     "label": "운동 동사 결합",
+     "guide": "踢足球와 打篮球의 결합을 고른다."
+    }
+   ],
+   "sourceKey": "teacher6",
+   "sourceLabel": "기출 유형을 참고한 새 연습문항",
+   "pinyin": "Tā huì tī zúqiú hé dǎ lánqiú.",
+   "meaning": "그는 축구와 농구를 할 줄 안다."
+  },
+  {
+   "id": "q6-03",
+   "lesson": "6",
+   "kind": "choice",
+   "skill": "어순",
+   "prompt": "나는 축구를 할 줄 안다고 이미 말했다. 여기에 “나는 농구도 할 줄 안다”라는 능력을 추가한다. 还를 사용한 기본 어순으로 맞는 것은?",
+   "choices": [
+    "我会还打篮球。",
+    "我会打还篮球。",
+    "我还打会篮球。",
+    "我还会打篮球。"
+   ],
+   "answerIndex": 3,
+   "answer": "我还会打篮球。",
+   "explanation": "능력을 더 보태는 还는 이 문장에서 会 앞에 온다. 我还会打篮球는 “나는 농구도 할 줄 안다”이다.",
+   "criteria": [
+    {
+     "key": "order",
+     "label": "还의 위치",
+     "guide": "我 + 还 + 会 + 打篮球 순서를 고른다."
+    }
+   ],
+   "sourceKey": "teacher6",
+   "sourceLabel": "기출 유형을 참고한 새 연습문항",
+   "pinyin": "Wǒ hái huì dǎ lánqiú.",
+   "meaning": "나는 농구도 할 줄 안다."
+  },
+  {
+   "id": "q6-04",
+   "lesson": "6",
+   "kind": "choice",
+   "skill": "문장",
+   "prompt": "“너무 바빠!”라는 감탄을 太…了 틀로 나타낸 것은?",
+   "choices": [
+    "忙太了！",
+    "太忙了！",
+    "了太忙！",
+    "太了忙！"
+   ],
+   "answerIndex": 1,
+   "answer": "太忙了！",
+   "explanation": "太와 了 사이에 형용사 忙을 놓아 太忙了라고 한다. 이 문장의 了는 경성이다.",
+   "criteria": [
+    {
+     "key": "order",
+     "label": "감탄 표현 틀",
+     "guide": "太 + 忙 + 了 순서를 고른다."
+    }
+   ],
+   "sourceKey": "teacher6",
+   "sourceLabel": "기출 유형을 참고한 새 연습문항",
+   "pinyin": "Tài máng le!",
+   "meaning": "너무 바빠!"
+  },
+  {
+   "id": "q6-05",
+   "lesson": "6",
+   "kind": "choice",
+   "skill": "상황",
+   "prompt": "“우리 농구하자”라고 부드럽게 제안한다. 질문이나 과거 사실이 아니라 제안이 되도록 빈칸에 넣을 말은? 我们打篮球___。",
+   "choices": [
+    "吗",
+    "过",
+    "吧",
+    "的"
+   ],
+   "answerIndex": 2,
+   "answer": "吧",
+   "explanation": "문장 끝의 吧는 이 문맥에서 제안을 부드럽게 한다. 吗는 질문을 만들며, 过와 的는 이 자리에서 요구한 제안을 만들지 않는다.",
+   "criteria": [
+    {
+     "key": "rule",
+     "label": "제안의 吧",
+     "guide": "부드러운 제안을 나타내는 吧를 고른다."
+    }
+   ],
+   "sourceKey": "teacher6",
+   "sourceLabel": "기출 유형을 참고한 새 연습문항",
+   "pinyin": "Wǒmen dǎ lánqiú ba.",
+   "meaning": "우리 농구하자."
+  },
+  {
+   "id": "q6-06",
+   "lesson": "6",
+   "kind": "choice",
+   "skill": "성조",
+   "prompt": "“좀 가르쳐 주다”라는 가벼운 부탁에 쓰인 教教의 병음 표기 원칙은? 이때 教는 “가르치다”라는 뜻이다.",
+   "choices": [
+    "첫 음절은 1성, 두 번째 음절은 경성으로 적는다.",
+    "두 음절을 모두 4성으로 적는다.",
+    "첫 음절은 경성, 두 번째 음절은 1성으로 적는다.",
+    "두 음절을 모두 2성으로 적는다."
+   ],
+   "answerIndex": 0,
+   "answer": "첫 음절은 1성, 두 번째 음절은 경성으로 적는다.",
+   "explanation": "이 용법의 教는 jiāo이고, 동사 중첩 教教에서는 두 번째 음절을 경성으로 적어 jiāojiao라고 한다.",
+   "criteria": [
+    {
+     "key": "rule",
+     "label": "동사 중첩의 경성",
+     "guide": "첫 음절 1성·둘째 음절 경성을 고른다."
+    }
+   ],
+   "sourceKey": "teacher6",
+   "sourceLabel": "기출 유형을 참고한 새 연습문항",
+   "pinyin": "jiāojiao",
+   "meaning": "좀 가르쳐 주다"
+  },
+  {
+   "id": "q6-07",
+   "lesson": "6",
+   "kind": "writing",
+   "skill": "문장",
+   "prompt": "她를 주어로 “그녀는 농구를 할 줄 모른다”를 간화자와 병음으로 쓰시오. 배우지 못해 기능이 없다는 뜻이며, 不의 변조를 병음에 반영하시오.",
+   "answer": "她不会打篮球。",
+   "explanation": "기능의 부정은 不会이다. 会가 4성 huì이므로 不는 bú로 적는다. 농구를 하는 동사는 打이다.",
+   "criteria": [
+    {
+     "key": "hanzi",
+     "label": "능력의 부정",
+     "guide": "她不会打篮球。를 쓴다."
+    },
+    {
+     "key": "pinyin",
+     "label": "不会의 변조",
+     "guide": "Tā bú huì dǎ lánqiú.를 쓴다."
+    }
+   ],
+   "sourceKey": "teacher6",
+   "sourceLabel": "기출 유형을 참고한 새 연습문항",
+   "pinyin": "Tā bú huì dǎ lánqiú.",
+   "meaning": "그녀는 농구를 할 줄 모른다."
+  },
+  {
+   "id": "q6-08",
+   "lesson": "6",
+   "kind": "writing",
+   "skill": "문장",
+   "prompt": "“나는 오늘 축구를 하고 싶지 않다”를 간화자와 병음으로 쓰시오. 我로 시작하고 今天을 그 바로 뒤에 놓으며, 능력이 아니라 희망을 부정한다.",
+   "answer": "我今天不想踢足球。",
+   "explanation": "희망의 부정은 不想이다. 想은 3성이므로 不의 병음은 bù를 유지한다. 축구를 하는 동사는 踢이다.",
+   "criteria": [
+    {
+     "key": "hanzi",
+     "label": "희망의 부정",
+     "guide": "我今天不想踢足球。를 쓴다."
+    },
+    {
+     "key": "pinyin",
+     "label": "不想의 성조",
+     "guide": "Wǒ jīntiān bù xiǎng tī zúqiú.를 쓴다. bù를 bú로 바꾸지 않는다."
+    }
+   ],
+   "sourceKey": "teacher6",
+   "sourceLabel": "기출 유형을 참고한 새 연습문항",
+   "pinyin": "Wǒ jīntiān bù xiǎng tī zúqiú.",
+   "meaning": "나는 오늘 축구를 하고 싶지 않다."
+  },
+  {
+   "id": "q6-09",
+   "lesson": "6",
+   "kind": "writing",
+   "skill": "어순",
+   "prompt": "그가 다른 취미도 좋아한다는 말에 더하여 요리도 좋아한다고 한다. 다음 말을 각각 한 번씩 사용해 문장을 만들고 한국어 뜻을 쓰시오: 做菜 / 还 / 他 / 喜欢. 병음은 요구하지 않는다.",
+   "answer": "他还喜欢做菜。",
+   "explanation": "추가되는 취향을 나타내는 还는 喜欢 앞에 온다. 주어 他는 유지한다.",
+   "criteria": [
+    {
+     "key": "order",
+     "label": "还와 喜欢의 어순",
+     "guide": "他 + 还 + 喜欢 + 做菜 순서로 쓴다."
+    },
+    {
+     "key": "meaning",
+     "label": "추가의 의미",
+     "guide": "그가 요리하는 것도 좋아한다는 뜻을 쓴다."
+    }
+   ],
+   "sourceKey": "teacher6",
+   "sourceLabel": "기출 유형을 참고한 새 연습문항",
+   "meaning": "그는 요리하는 것도 좋아한다."
+  },
+  {
+   "id": "q6-10",
+   "lesson": "6",
+   "kind": "writing",
+   "skill": "문장",
+   "prompt": "친구에게 “너, 우리 좀 가르쳐 줘”라고 부드럽게 부탁한다. 你로 시작하고 教를 중첩하며 我们과 문장 끝의 吧를 사용해 간화자와 병음을 쓰시오. 중첩된 두 번째 教의 성조도 설명하시오.",
+   "answer": "你教教我们吧。",
+   "explanation": "가르치는 사람은 你, 배우는 사람들은 我们이다. 教教는 가벼운 부탁의 느낌을 내며 두 번째 教는 경성이다. 吧도 경성으로 적는다.",
+   "criteria": [
+    {
+     "key": "hanzi",
+     "label": "부탁 문장",
+     "guide": "你教教我们吧。를 쓴다."
+    },
+    {
+     "key": "pinyin",
+     "label": "문장 병음",
+     "guide": "Nǐ jiāojiao wǒmen ba.를 쓴다."
+    },
+    {
+     "key": "rule",
+     "label": "중첩 경성",
+     "guide": "두 번째 教는 경성이므로 성조 부호를 붙이지 않는다고 설명한다."
+    }
+   ],
+   "sourceKey": "teacher6",
+   "sourceLabel": "기출 유형을 참고한 새 연습문항",
+   "pinyin": "Nǐ jiāojiao wǒmen ba.",
+   "meaning": "너, 우리 좀 가르쳐 줘."
+  },
+  {
+   "id": "q7-01",
+   "lesson": "7",
+   "kind": "choice",
+   "skill": "문장",
+   "prompt": "“그는 훠궈를 먹어 본 적이 없다”라는 경험의 부정을 정확히 나타내는 문장은?",
+   "choices": [
+    "他不吃火锅。",
+    "他没吃过火锅。",
+    "他不想吃火锅。",
+    "他没过吃火锅。"
+   ],
+   "answerIndex": 1,
+   "answer": "他没吃过火锅。",
+   "explanation": "경험을 부정하려면 没를 동사 앞에, 过를 동사 바로 뒤에 놓는다. 不吃는 먹지 않는다는 뜻, 不想吃는 먹고 싶지 않다는 뜻이다.",
+   "criteria": [
+    {
+     "key": "rule",
+     "label": "경험의 부정",
+     "guide": "他没吃过火锅。를 고른다."
+    }
+   ],
+   "sourceKey": "teacher7",
+   "sourceLabel": "기출 유형을 참고한 새 연습문항",
+   "pinyin": "Tā méi chīguo huǒguō.",
+   "meaning": "그는 훠궈를 먹어 본 적이 없다."
+  },
+  {
+   "id": "q7-02",
+   "lesson": "7",
+   "kind": "choice",
+   "skill": "문장",
+   "prompt": "원인은 “내가 아주 피곤하다”, 결과는 “농구를 하고 싶지 않다”이다. 원인→결과 순서를 유지하며 두 접속사를 모두 쓰려 한다. 빈칸에 넣을 말은? ___我很累，___我不想打篮球。",
+   "choices": [
+    "所以 / 因为",
+    "因为 / 因为",
+    "所以 / 所以",
+    "因为 / 所以"
+   ],
+   "answerIndex": 3,
+   "answer": "因为 / 所以",
+   "explanation": "이 문항에서는 因为를 원인 앞, 所以를 결과 앞에 둔다. 실제 언어에서 둘 중 하나가 생략되는 경우도 있지만, 여기서는 둘 다 쓰도록 조건을 주었다.",
+   "criteria": [
+    {
+     "key": "rule",
+     "label": "원인과 결과",
+     "guide": "因为 / 所以를 순서대로 고른다."
+    }
+   ],
+   "sourceKey": "teacher7",
+   "sourceLabel": "기출 유형을 참고한 새 연습문항",
+   "pinyin": "Yīnwèi wǒ hěn lèi, suǒyǐ wǒ bù xiǎng dǎ lánqiú.",
+   "meaning": "나는 아주 피곤해서 농구를 하고 싶지 않다."
+  },
+  {
+   "id": "q7-03",
+   "lesson": "7",
+   "kind": "choice",
+   "skill": "상황",
+   "prompt": "친구는 마파두부를 이미 맛보았다. 그 친구에게 “마파두부의 맛이 어때?”라고 정보를 묻는 일반적인 의문문은?",
+   "choices": [
+    "麻婆豆腐的味道怎么样？",
+    "麻婆豆腐的味道怎么样吗？",
+    "麻婆豆腐的味道吗怎么样？",
+    "麻婆豆腐的怎么样味道？"
+   ],
+   "answerIndex": 0,
+   "answer": "麻婆豆腐的味道怎么样？",
+   "explanation": "맛을 묻는 말은 주제 麻婆豆腐的味道 뒤에 怎么样을 놓는다. 怎么样을 의문사로 쓰는 이 문장에는 吗를 다시 붙이지 않는다.",
+   "criteria": [
+    {
+     "key": "rule",
+     "label": "怎么样 질문",
+     "guide": "맛을 나타내는 명사구 뒤에 怎么样을 놓고 吗를 덧붙이지 않은 문장을 고른다."
+    }
+   ],
+   "sourceKey": "teacher7",
+   "sourceLabel": "기출 유형을 참고한 새 연습문항",
+   "pinyin": "Mápódòufu de wèidào zěnmeyàng?",
+   "meaning": "마파두부의 맛이 어때?"
+  },
+  {
+   "id": "q7-04",
+   "lesson": "7",
+   "kind": "choice",
+   "skill": "문장",
+   "prompt": "엄마가 비용을 내고 선생님께 훠궈를 대접한다. 대접하는 사람과 받는 사람을 바르게 나타낸 문장은?",
+   "choices": [
+    "老师请妈妈吃火锅。",
+    "妈妈请客老师吃火锅。",
+    "妈妈请老师吃火锅。",
+    "妈妈吃老师请火锅。"
+   ],
+   "answerIndex": 2,
+   "answer": "妈妈请老师吃火锅。",
+   "explanation": "대접하는 사람 妈妈 + 请 + 대접받는 사람 老师 + 吃火锅 순서이다. 请客 바로 뒤에 사람을 목적어처럼 붙이지 않는다.",
+   "criteria": [
+    {
+     "key": "order",
+     "label": "请+사람+동사",
+     "guide": "妈妈请老师吃火锅。를 고르고 두 사람의 역할을 뒤바꾸지 않는다."
+    }
+   ],
+   "sourceKey": "teacher7",
+   "sourceLabel": "기출 유형을 참고한 새 연습문항",
+   "pinyin": "Māma qǐng lǎoshī chī huǒguō.",
+   "meaning": "엄마가 선생님께 훠궈를 대접한다."
+  },
+  {
+   "id": "q7-05",
+   "lesson": "7",
+   "kind": "choice",
+   "skill": "문장",
+   "prompt": "“매운 것(음식)”처럼 辣를 명사화하려고 한다. 형용사 뒤에 的를 붙이는 구조에 해당하는 것은?",
+   "choices": [
+    "的辣",
+    "辣的",
+    "辣吗",
+    "很辣"
+   ],
+   "answerIndex": 1,
+   "answer": "辣的",
+   "explanation": "辣 뒤에 的를 붙인 辣的는 문맥상 매운 음식이나 매운 것을 가리킬 수 있다. 很辣는 매우 맵다는 형용사구이다.",
+   "criteria": [
+    {
+     "key": "rule",
+     "label": "的 명사화",
+     "guide": "형용사 辣 뒤에 的가 온 辣的를 고른다."
+    }
+   ],
+   "sourceKey": "teacher7",
+   "sourceLabel": "기출 유형을 참고한 새 연습문항",
+   "pinyin": "là de",
+   "meaning": "매운 것; 매운 음식"
+  },
+  {
+   "id": "q7-06",
+   "lesson": "7",
+   "kind": "choice",
+   "skill": "상황",
+   "prompt": "가족들과 식사비를 누가 낼지 이야기하던 엄마가 今天我请客。라고 말했다. “한턱내다”라는 동작을 나타내는 두 글자는?",
+   "choices": [
+    "今天",
+    "我请",
+    "天我",
+    "请客"
+   ],
+   "answerIndex": 3,
+   "answer": "请客",
+   "explanation": "请客는 “한턱내다/대접하다”라는 말이다. 今天我请客는 이 상황에서 “오늘은 내가 한턱낼게”라는 뜻이다.",
+   "criteria": [
+    {
+     "key": "meaning",
+     "label": "请客의 의미",
+     "guide": "请客를 고른다."
+    }
+   ],
+   "sourceKey": "teacher7",
+   "sourceLabel": "기출 유형을 참고한 새 연습문항",
+   "pinyin": "qǐngkè",
+   "meaning": "한턱내다"
+  },
+  {
+   "id": "q7-07",
+   "lesson": "7",
+   "kind": "writing",
+   "skill": "문장",
+   "prompt": "“우리는 훠궈를 먹어 본 적이 있다”를 我们을 주어로 하여 간화자와 병음으로 쓰시오. 경험을 나타내는 过를 쓰며, 완료의 了는 쓰지 않는다.",
+   "answer": "我们吃过火锅。",
+   "explanation": "경험의 过는 동사 吃 뒤에, 목적어 火锅 앞에 놓는다. 이 용법의 过는 경성 guo로 적는다. 3성은 기본 표기를 유지한다.",
+   "criteria": [
+    {
+     "key": "hanzi",
+     "label": "경험 문장",
+     "guide": "我们吃过火锅。를 쓴다."
+    },
+    {
+     "key": "pinyin",
+     "label": "경험의 过 병음",
+     "guide": "Wǒmen chīguo huǒguō.를 쓴다. guo는 경성으로 적는다."
+    }
+   ],
+   "sourceKey": "teacher7",
+   "sourceLabel": "기출 유형을 참고한 새 연습문항",
+   "pinyin": "Wǒmen chīguo huǒguō.",
+   "meaning": "우리는 훠궈를 먹어 본 적이 있다."
+  },
+  {
+   "id": "q7-08",
+   "lesson": "7",
+   "kind": "writing",
+   "skill": "어순",
+   "prompt": "다음 두 절을 원인→결과 순서로 연결하고 한국어 뜻을 쓰시오. 원인은 妈妈很忙, 결과는 我做菜이다. 因为와 所以를 모두 사용하고 각 절 맨 앞에 놓으시오. 병음은 요구하지 않는다.",
+   "answer": "因为妈妈很忙，所以我做菜。",
+   "explanation": "因为妈妈很忙가 원인, 所以我做菜가 결과이다. 중국어에서는 원인과 결과의 주어가 서로 달라도 이 구조를 사용할 수 있다.",
+   "criteria": [
+    {
+     "key": "order",
+     "label": "원인·결과 연결",
+     "guide": "因为妈妈很忙，所以我做菜。 순서로 쓴다."
+    },
+    {
+     "key": "meaning",
+     "label": "원인과 행동의 주체",
+     "guide": "엄마가 바쁜 것이 원인이고 내가 요리하는 것이 결과임을 드러낸다."
+    }
+   ],
+   "sourceKey": "teacher7",
+   "sourceLabel": "기출 유형을 참고한 새 연습문항",
+   "meaning": "엄마가 아주 바쁘시기 때문에 내가 요리한다."
+  },
+  {
+   "id": "q7-09",
+   "lesson": "7",
+   "kind": "writing",
+   "skill": "문장",
+   "prompt": "“오늘은 아빠가 나에게 훠궈를 사 주신다”를 간화자와 병음으로 쓰시오. 爸爸로 시작하고 今天을 그 바로 뒤에 놓는다. 请+사람+吃+음식 구조를 사용한다.",
+   "answer": "爸爸今天请我吃火锅。",
+   "explanation": "돈을 내고 대접하는 사람은 爸爸, 대접받는 사람은 我이다. 请我吃火锅를 쓴다. qǐng wǒ는 실제 연속 발음에서 변조가 나지만 병음에는 기본 3성을 유지한다.",
+   "criteria": [
+    {
+     "key": "hanzi",
+     "label": "대접의 주체와 대상",
+     "guide": "爸爸今天请我吃火锅。를 쓰고 爸爸와 我의 역할을 바꾸지 않는다."
+    },
+    {
+     "key": "pinyin",
+     "label": "기본 3성 병음",
+     "guide": "Bàba jīntiān qǐng wǒ chī huǒguō.를 쓴다. qǐng wǒ의 기본 3성을 유지한다."
+    }
+   ],
+   "sourceKey": "teacher7",
+   "sourceLabel": "기출 유형을 참고한 새 연습문항",
+   "pinyin": "Bàba jīntiān qǐng wǒ chī huǒguō.",
+   "meaning": "오늘은 아빠가 나에게 훠궈를 사 주신다."
+  },
+  {
+   "id": "q7-10",
+   "lesson": "7",
+   "kind": "writing",
+   "skill": "문장",
+   "prompt": "“그녀는 매운 것을 먹고 싶지 않다”를 간화자와 병음으로 쓰시오. 她를 주어로 하고 不想·吃·辣的를 사용한다. 辣的의 뜻과 的의 역할도 설명하시오.",
+   "answer": "她不想吃辣的。",
+   "explanation": "不想은 하고 싶지 않다는 뜻이다. 辣的에서 的는 형용사 辣를 “매운 것”처럼 명사적으로 쓰이게 한다. de는 경성이다.",
+   "criteria": [
+    {
+     "key": "hanzi",
+     "label": "희망의 부정 문장",
+     "guide": "她不想吃辣的。를 쓴다."
+    },
+    {
+     "key": "pinyin",
+     "label": "병음과 경성",
+     "guide": "Tā bù xiǎng chī là de.를 쓴다. 不는 bù, 的는 de이다."
+    },
+    {
+     "key": "rule",
+     "label": "的의 역할",
+     "guide": "辣的는 매운 것이고 的가 명사화한다는 점을 설명한다."
+    }
+   ],
+   "sourceKey": "teacher7",
+   "sourceLabel": "기출 유형을 참고한 새 연습문항",
+   "pinyin": "Tā bù xiǎng chī là de.",
+   "meaning": "그녀는 매운 것을 먹고 싶지 않다."
+  }
+ ]
+}
