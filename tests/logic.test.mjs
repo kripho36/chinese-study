@@ -10,9 +10,9 @@ const fresh = (storage = memStorage()) => new StudyStore(DATA, {storage});
 const checkAll = st => { st.answer().checks = st.criteriaFor(st.current()).map(c => c.key); };
 
 test('data: counts, unique ids, choice answers consistent', () => {
-  assert.equal(DATA.cards.length, 280);
+  assert.equal(DATA.cards.length, 281);
   assert.equal(DATA.questions.length, 60);
-  assert.equal(new Set([...DATA.cards, ...DATA.questions].map(x => x.id)).size, 340);
+  assert.equal(new Set([...DATA.cards, ...DATA.questions].map(x => x.id)).size, 341);
   for (const q of DATA.questions) {
     assert.equal(new Set(q.criteria.map(c => c.key)).size, q.criteria.length);
     if (q.kind === 'choice') { assert.equal(q.choices.length, 4); assert.equal(q.choices[q.answerIndex], q.answer); }
