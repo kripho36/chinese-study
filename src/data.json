@@ -48,10 +48,138 @@
    {
     "name": "7과 단어 학습지·7과 정리 학습지 사진",
     "note": "단어 45개 중 복습 자료와 겹치지 않는 28개와 정리 문장 12개를 추가. 빈칸 양식이라 병음·뜻·중국어 답은 앱이 채운 것이고 교사 공식 정답이 아님."
+   },
+   {
+    "name": "1~4과 수업 복습퀴즈 (클래스룸 과제)",
+    "note": "정답·해설에 나온 단어와 표현 46개를 기존 카드와 겹치지 않게 추가. 문제와 보기 자체는 옮기지 않음."
+   },
+   {
+    "name": "외래어 만드는 법 학습지 (브랜드네이밍 수행평가지)",
+    "note": "음역·의역·음역+의역·반음역+반의역 예시 단어 19개 추가, 热狗·电脑에 번역법 표시. 빈칸 답은 앱이 채운 것. 수행평가 학습지라 시험 포함 여부는 수업 기준으로 확인."
    }
   ]
  },
  "cards": [
+  {
+   "id": "v1-001",
+   "lesson": "1",
+   "hanzi": "妈",
+   "pinyin": "mā",
+   "meaning": "엄마 (1성)",
+   "sourceKey": "teacher1",
+   "sourceLabel": "1과 수업 복습 자료 어휘",
+   "note": "수업 복습퀴즈의 정답·해설에 나온 단어와 표현입니다. 뜻 일부는 앱이 덧붙였어요."
+  },
+  {
+   "id": "v1-002",
+   "lesson": "1",
+   "hanzi": "麻",
+   "pinyin": "má",
+   "meaning": "삼베; 얼얼하다 (2성)",
+   "sourceKey": "teacher1",
+   "sourceLabel": "1과 수업 복습 자료 어휘",
+   "note": "수업 복습퀴즈의 정답·해설에 나온 단어와 표현입니다. 뜻 일부는 앱이 덧붙였어요."
+  },
+  {
+   "id": "v1-003",
+   "lesson": "1",
+   "hanzi": "马",
+   "pinyin": "mǎ",
+   "meaning": "말(馬) (3성)",
+   "sourceKey": "teacher1",
+   "sourceLabel": "1과 수업 복습 자료 어휘",
+   "note": "수업 복습퀴즈의 정답·해설에 나온 단어와 표현입니다. 뜻 일부는 앱이 덧붙였어요."
+  },
+  {
+   "id": "v1-004",
+   "lesson": "1",
+   "hanzi": "骂",
+   "pinyin": "mà",
+   "meaning": "꾸짖다 (4성)",
+   "sourceKey": "teacher1",
+   "sourceLabel": "1과 수업 복습 자료 어휘",
+   "note": "수업 복습퀴즈의 정답·해설에 나온 단어와 표현입니다. 뜻 일부는 앱이 덧붙였어요."
+  },
+  {
+   "id": "v1-005",
+   "lesson": "1",
+   "hanzi": "买",
+   "pinyin": "mǎi",
+   "meaning": "사다 (3성)",
+   "sourceKey": "teacher1",
+   "sourceLabel": "1과 수업 복습 자료 어휘",
+   "note": "수업 복습퀴즈의 정답·해설에 나온 단어와 표현입니다. 뜻 일부는 앱이 덧붙였어요."
+  },
+  {
+   "id": "v1-006",
+   "lesson": "1",
+   "hanzi": "卖",
+   "pinyin": "mài",
+   "meaning": "팔다 (4성)",
+   "sourceKey": "teacher1",
+   "sourceLabel": "1과 수업 복습 자료 어휘",
+   "note": "수업 복습퀴즈의 정답·해설에 나온 단어와 표현입니다. 뜻 일부는 앱이 덧붙였어요."
+  },
+  {
+   "id": "v1-007",
+   "lesson": "1",
+   "hanzi": "学习",
+   "pinyin": "xuéxí",
+   "meaning": "공부하다 (2성+2성)",
+   "sourceKey": "teacher1",
+   "sourceLabel": "1과 수업 복습 자료 어휘",
+   "note": "수업 복습퀴즈의 정답·해설에 나온 단어와 표현입니다. 뜻 일부는 앱이 덧붙였어요."
+  },
+  {
+   "id": "v1-008",
+   "lesson": "1",
+   "hanzi": "老师",
+   "pinyin": "lǎoshī",
+   "meaning": "선생님 (3성+1성)",
+   "sourceKey": "teacher1",
+   "sourceLabel": "1과 수업 복습 자료 어휘",
+   "note": "수업 복습퀴즈의 정답·해설에 나온 단어와 표현입니다. 뜻 일부는 앱이 덧붙였어요."
+  },
+  {
+   "id": "v1-009",
+   "lesson": "1",
+   "hanzi": "电话",
+   "pinyin": "diànhuà",
+   "meaning": "전화 (4성+4성)",
+   "sourceKey": "teacher1",
+   "sourceLabel": "1과 수업 복습 자료 어휘",
+   "note": "수업 복습퀴즈의 정답·해설에 나온 단어와 표현입니다. 뜻 일부는 앱이 덧붙였어요."
+  },
+  {
+   "id": "v1-010",
+   "lesson": "1",
+   "hanzi": "妈妈",
+   "pinyin": "māma",
+   "meaning": "엄마 (뒤 글자는 경성)",
+   "sourceKey": "teacher1",
+   "sourceLabel": "1과 수업 복습 자료 어휘",
+   "note": "수업 복습퀴즈의 정답·해설에 나온 단어와 표현입니다. 뜻 일부는 앱이 덧붙였어요."
+  },
+  {
+   "id": "v1-011",
+   "lesson": "1",
+   "hanzi": "谢谢",
+   "pinyin": "xièxie",
+   "meaning": "고맙다 (뒤 글자는 경성)",
+   "sourceKey": "teacher1",
+   "sourceLabel": "1과 수업 복습 자료 어휘",
+   "note": "수업 복습퀴즈의 정답·해설에 나온 단어와 표현입니다. 뜻 일부는 앱이 덧붙였어요."
+  },
+  {
+   "id": "v1-012",
+   "lesson": "1",
+   "hanzi": "妈妈骂马。",
+   "pinyin": "Māma mà mǎ.",
+   "meaning": "엄마가 말을 꾸짖는다.",
+   "sourceKey": "teacher1",
+   "sourceLabel": "1과 수업 복습 자료 어휘",
+   "note": "수업 복습퀴즈의 정답·해설에 나온 단어와 표현입니다. 뜻 일부는 앱이 덧붙였어요."
+  },
   {
    "id": "v2-001",
    "lesson": "2",
@@ -383,6 +511,106 @@
    "note": "동일한 뜻의 다른 인사말도 있을 수 있습니다. 이 카드의 표현을 기준으로 점검하세요."
   },
   {
+   "id": "v2-034",
+   "lesson": "2",
+   "hanzi": "大家好！",
+   "pinyin": "Dàjiā hǎo!",
+   "meaning": "여러분, 안녕하세요!",
+   "sourceKey": "teacher2",
+   "sourceLabel": "2과 수업 복습 자료 어휘",
+   "note": "수업 복습퀴즈의 정답·해설에 나온 단어와 표현입니다. 뜻 일부는 앱이 덧붙였어요."
+  },
+  {
+   "id": "v2-035",
+   "lesson": "2",
+   "hanzi": "大家",
+   "pinyin": "dàjiā",
+   "meaning": "여러분",
+   "sourceKey": "teacher2",
+   "sourceLabel": "2과 수업 복습 자료 어휘",
+   "note": "수업 복습퀴즈의 정답·해설에 나온 단어와 표현입니다. 뜻 일부는 앱이 덧붙였어요."
+  },
+  {
+   "id": "v2-036",
+   "lesson": "2",
+   "hanzi": "后天见！",
+   "pinyin": "Hòutiān jiàn!",
+   "meaning": "모레 봐!",
+   "sourceKey": "teacher2",
+   "sourceLabel": "2과 수업 복습 자료 어휘",
+   "note": "수업 복습퀴즈의 정답·해설에 나온 단어와 표현입니다. 뜻 일부는 앱이 덧붙였어요."
+  },
+  {
+   "id": "v2-037",
+   "lesson": "2",
+   "hanzi": "后天",
+   "pinyin": "hòutiān",
+   "meaning": "모레",
+   "sourceKey": "teacher2",
+   "sourceLabel": "2과 수업 복습 자료 어휘",
+   "note": "수업 복습퀴즈의 정답·해설에 나온 단어와 표현입니다. 뜻 일부는 앱이 덧붙였어요."
+  },
+  {
+   "id": "v2-038",
+   "lesson": "2",
+   "hanzi": "明天",
+   "pinyin": "míngtiān",
+   "meaning": "내일",
+   "sourceKey": "teacher2",
+   "sourceLabel": "2과 수업 복습 자료 어휘",
+   "note": "수업 복습퀴즈의 정답·해설에 나온 단어와 표현입니다. 뜻 일부는 앱이 덧붙였어요."
+  },
+  {
+   "id": "v2-039",
+   "lesson": "2",
+   "hanzi": "一会儿",
+   "pinyin": "yíhuìr",
+   "meaning": "조금 이따가",
+   "sourceKey": "teacher2",
+   "sourceLabel": "2과 수업 복습 자료 어휘",
+   "note": "수업 복습퀴즈의 정답·해설에 나온 단어와 표현입니다. 뜻 일부는 앱이 덧붙였어요."
+  },
+  {
+   "id": "v2-040",
+   "lesson": "2",
+   "hanzi": "谢谢您！",
+   "pinyin": "Xièxie nín!",
+   "meaning": "감사합니다!",
+   "sourceKey": "teacher2",
+   "sourceLabel": "2과 수업 복습 자료 어휘",
+   "note": "수업 복습퀴즈의 정답·해설에 나온 단어와 표현입니다. 뜻 일부는 앱이 덧붙였어요."
+  },
+  {
+   "id": "v2-041",
+   "lesson": "2",
+   "hanzi": "见",
+   "pinyin": "jiàn",
+   "meaning": "만나다",
+   "sourceKey": "teacher2",
+   "sourceLabel": "2과 수업 복습 자료 어휘",
+   "note": "수업 복습퀴즈의 정답·해설에 나온 단어와 표현입니다. 뜻 일부는 앱이 덧붙였어요."
+  },
+  {
+   "id": "v2-042",
+   "lesson": "2",
+   "hanzi": "早上",
+   "pinyin": "zǎoshang",
+   "meaning": "아침",
+   "sourceKey": "teacher2",
+   "sourceLabel": "2과 수업 복습 자료 어휘",
+   "note": "수업 복습퀴즈의 정답·해설에 나온 단어와 표현입니다. 뜻 일부는 앱이 덧붙였어요."
+  },
+  {
+   "id": "v2-043",
+   "lesson": "2",
+   "hanzi": "晚上",
+   "pinyin": "wǎnshang",
+   "meaning": "저녁",
+   "sourceKey": "teacher2",
+   "sourceLabel": "2과 수업 복습 자료 어휘",
+   "note": "수업 복습퀴즈의 정답·해설에 나온 단어와 표현입니다. 뜻 일부는 앱이 덧붙였어요."
+  },
+  {
    "id": "v3-001",
    "lesson": "3",
    "hanzi": "叫",
@@ -691,6 +919,106 @@
    "sourceKey": "photos",
    "sourceLabel": "사용자가 제공한 수업 학습지",
    "note": ""
+  },
+  {
+   "id": "v3-032",
+   "lesson": "3",
+   "hanzi": "对",
+   "pinyin": "duì",
+   "meaning": "맞다; 맞아요",
+   "sourceKey": "teacher3",
+   "sourceLabel": "3과 수업 복습 자료 어휘",
+   "note": "수업 복습퀴즈의 정답·해설에 나온 단어와 표현입니다. 뜻 일부는 앱이 덧붙였어요."
+  },
+  {
+   "id": "v3-033",
+   "lesson": "3",
+   "hanzi": "贵",
+   "pinyin": "guì",
+   "meaning": "귀하다 (상대를 높임: 您贵姓)",
+   "sourceKey": "teacher3",
+   "sourceLabel": "3과 수업 복습 자료 어휘",
+   "note": "수업 복습퀴즈의 정답·해설에 나온 단어와 표현입니다. 뜻 일부는 앱이 덧붙였어요."
+  },
+  {
+   "id": "v3-034",
+   "lesson": "3",
+   "hanzi": "不是",
+   "pinyin": "bú shì",
+   "meaning": "~이 아니다 (是 앞에서 不는 2성)",
+   "sourceKey": "teacher3",
+   "sourceLabel": "3과 수업 복습 자료 어휘",
+   "note": "수업 복습퀴즈의 정답·해설에 나온 단어와 표현입니다. 뜻 일부는 앱이 덧붙였어요."
+  },
+  {
+   "id": "v3-035",
+   "lesson": "3",
+   "hanzi": "不都是",
+   "pinyin": "bù dōu shì",
+   "meaning": "모두 ~인 것은 아니다 (부분부정)",
+   "sourceKey": "teacher3",
+   "sourceLabel": "3과 수업 복습 자료 어휘",
+   "note": "수업 복습퀴즈의 정답·해설에 나온 단어와 표현입니다. 뜻 일부는 앱이 덧붙였어요."
+  },
+  {
+   "id": "v3-036",
+   "lesson": "3",
+   "hanzi": "都不是",
+   "pinyin": "dōu bú shì",
+   "meaning": "모두 ~이 아니다 (전체부정)",
+   "sourceKey": "teacher3",
+   "sourceLabel": "3과 수업 복습 자료 어휘",
+   "note": "수업 복습퀴즈의 정답·해설에 나온 단어와 표현입니다. 뜻 일부는 앱이 덧붙였어요."
+  },
+  {
+   "id": "v3-037",
+   "lesson": "3",
+   "hanzi": "孔子",
+   "pinyin": "Kǒngzǐ",
+   "meaning": "공자",
+   "sourceKey": "teacher3",
+   "sourceLabel": "3과 수업 복습 자료 어휘",
+   "note": "수업 복습퀴즈의 정답·해설에 나온 단어와 표현입니다. 뜻 일부는 앱이 덧붙였어요."
+  },
+  {
+   "id": "v3-038",
+   "lesson": "3",
+   "hanzi": "莎士比亚",
+   "pinyin": "Shāshìbǐyà",
+   "meaning": "셰익스피어",
+   "sourceKey": "teacher3",
+   "sourceLabel": "3과 수업 복습 자료 어휘",
+   "note": "수업 복습퀴즈의 정답·해설에 나온 단어와 표현입니다. 뜻 일부는 앱이 덧붙였어요."
+  },
+  {
+   "id": "v3-039",
+   "lesson": "3",
+   "hanzi": "拿破仑",
+   "pinyin": "Nápòlún",
+   "meaning": "나폴레옹",
+   "sourceKey": "teacher3",
+   "sourceLabel": "3과 수업 복습 자료 어휘",
+   "note": "수업 복습퀴즈의 정답·해설에 나온 단어와 표현입니다. 뜻 일부는 앱이 덧붙였어요."
+  },
+  {
+   "id": "v3-040",
+   "lesson": "3",
+   "hanzi": "孙兴慜",
+   "pinyin": "Sūn Xìngmǐn",
+   "meaning": "손흥민",
+   "sourceKey": "teacher3",
+   "sourceLabel": "3과 수업 복습 자료 어휘",
+   "note": "수업 복습퀴즈의 정답·해설에 나온 단어와 표현입니다. 뜻 일부는 앱이 덧붙였어요."
+  },
+  {
+   "id": "v3-041",
+   "lesson": "3",
+   "hanzi": "你是哪国人？",
+   "pinyin": "Nǐ shì nǎ guó rén?",
+   "meaning": "너는 어느 나라 사람이니?",
+   "sourceKey": "teacher3",
+   "sourceLabel": "3과 수업 복습 자료 어휘",
+   "note": "수업 복습퀴즈의 정답·해설에 나온 단어와 표현입니다. 뜻 일부는 앱이 덧붙였어요."
   },
   {
    "id": "v4-001",
@@ -1171,6 +1499,146 @@
    "sourceKey": "photos",
    "sourceLabel": "사용자가 제공한 수업 학습지",
    "note": ""
+  },
+  {
+   "id": "v4-049",
+   "lesson": "4",
+   "hanzi": "你家有几口人？",
+   "pinyin": "Nǐ jiā yǒu jǐ kǒu rén?",
+   "meaning": "너희 집은 식구가 몇 명이니?",
+   "sourceKey": "teacher4",
+   "sourceLabel": "4과 수업 복습 자료 어휘",
+   "note": "수업 복습퀴즈의 정답·해설에 나온 단어와 표현입니다. 뜻 일부는 앱이 덧붙였어요."
+  },
+  {
+   "id": "v4-050",
+   "lesson": "4",
+   "hanzi": "我家有四口人。",
+   "pinyin": "Wǒ jiā yǒu sì kǒu rén.",
+   "meaning": "우리 집은 네 식구야.",
+   "sourceKey": "teacher4",
+   "sourceLabel": "4과 수업 복습 자료 어휘",
+   "note": "수업 복습퀴즈의 정답·해설에 나온 단어와 표현입니다. 뜻 일부는 앱이 덧붙였어요."
+  },
+  {
+   "id": "v4-051",
+   "lesson": "4",
+   "hanzi": "你哥哥做什么工作？",
+   "pinyin": "Nǐ gēge zuò shénme gōngzuò?",
+   "meaning": "너희 형(오빠)은 무슨 일을 하니?",
+   "sourceKey": "teacher4",
+   "sourceLabel": "4과 수업 복습 자료 어휘",
+   "note": "수업 복습퀴즈의 정답·해설에 나온 단어와 표현입니다. 뜻 일부는 앱이 덧붙였어요."
+  },
+  {
+   "id": "v4-052",
+   "lesson": "4",
+   "hanzi": "你姐姐在哪儿工作？",
+   "pinyin": "Nǐ jiějie zài nǎr gōngzuò?",
+   "meaning": "너희 누나(언니)는 어디에서 일하니?",
+   "sourceKey": "teacher4",
+   "sourceLabel": "4과 수업 복습 자료 어휘",
+   "note": "수업 복습퀴즈의 정답·해설에 나온 단어와 표현입니다. 뜻 일부는 앱이 덧붙였어요."
+  },
+  {
+   "id": "v4-053",
+   "lesson": "4",
+   "hanzi": "你有姐姐吗？",
+   "pinyin": "Nǐ yǒu jiějie ma?",
+   "meaning": "너는 누나(언니)가 있니?",
+   "sourceKey": "teacher4",
+   "sourceLabel": "4과 수업 복습 자료 어휘",
+   "note": "수업 복습퀴즈의 정답·해설에 나온 단어와 표현입니다. 뜻 일부는 앱이 덧붙였어요."
+  },
+  {
+   "id": "v4-054",
+   "lesson": "4",
+   "hanzi": "我也有两个姐姐。",
+   "pinyin": "Wǒ yě yǒu liǎng ge jiějie.",
+   "meaning": "나도 누나(언니)가 두 명 있어.",
+   "sourceKey": "teacher4",
+   "sourceLabel": "4과 수업 복습 자료 어휘",
+   "note": "수업 복습퀴즈의 정답·해설에 나온 단어와 표현입니다. 뜻 일부는 앱이 덧붙였어요."
+  },
+  {
+   "id": "v4-055",
+   "lesson": "4",
+   "hanzi": "大姐是大夫。",
+   "pinyin": "Dàjiě shì dàifu.",
+   "meaning": "큰누나(큰언니)는 의사야.",
+   "sourceKey": "teacher4",
+   "sourceLabel": "4과 수업 복습 자료 어휘",
+   "note": "수업 복습퀴즈의 정답·해설에 나온 단어와 표현입니다. 뜻 일부는 앱이 덧붙였어요."
+  },
+  {
+   "id": "v4-056",
+   "lesson": "4",
+   "hanzi": "他在银行工作。",
+   "pinyin": "Tā zài yínháng gōngzuò.",
+   "meaning": "그는 은행에서 일해.",
+   "sourceKey": "teacher4",
+   "sourceLabel": "4과 수업 복습 자료 어휘",
+   "note": "수업 복습퀴즈의 정답·해설에 나온 단어와 표현입니다. 뜻 일부는 앱이 덧붙였어요."
+  },
+  {
+   "id": "v4-057",
+   "lesson": "4",
+   "hanzi": "我没有哥哥。",
+   "pinyin": "Wǒ méiyǒu gēge.",
+   "meaning": "나는 형(오빠)이 없어.",
+   "sourceKey": "teacher4",
+   "sourceLabel": "4과 수업 복습 자료 어휘",
+   "note": "수업 복습퀴즈의 정답·해설에 나온 단어와 표현입니다. 뜻 일부는 앱이 덧붙였어요."
+  },
+  {
+   "id": "v4-058",
+   "lesson": "4",
+   "hanzi": "大姐",
+   "pinyin": "dàjiě",
+   "meaning": "큰누나; 큰언니",
+   "sourceKey": "teacher4",
+   "sourceLabel": "4과 수업 복습 자료 어휘",
+   "note": "수업 복습퀴즈의 정답·해설에 나온 단어와 표현입니다. 뜻 일부는 앱이 덧붙였어요."
+  },
+  {
+   "id": "v4-059",
+   "lesson": "4",
+   "hanzi": "二姐",
+   "pinyin": "èrjiě",
+   "meaning": "둘째 누나; 둘째 언니",
+   "sourceKey": "teacher4",
+   "sourceLabel": "4과 수업 복습 자료 어휘",
+   "note": "수업 복습퀴즈의 정답·해설에 나온 단어와 표현입니다. 뜻 일부는 앱이 덧붙였어요."
+  },
+  {
+   "id": "v4-060",
+   "lesson": "4",
+   "hanzi": "在",
+   "pinyin": "zài",
+   "meaning": "~에서 (在 + 장소 + 동사)",
+   "sourceKey": "teacher4",
+   "sourceLabel": "4과 수업 복습 자료 어휘",
+   "note": "수업 복습퀴즈의 정답·해설에 나온 단어와 표현입니다. 뜻 일부는 앱이 덧붙였어요."
+  },
+  {
+   "id": "v4-061",
+   "lesson": "4",
+   "hanzi": "人口",
+   "pinyin": "rénkǒu",
+   "meaning": "인구 (식구는 口人으로 셈: 四口人)",
+   "sourceKey": "teacher4",
+   "sourceLabel": "4과 수업 복습 자료 어휘",
+   "note": "수업 복습퀴즈의 정답·해설에 나온 단어와 표현입니다. 뜻 일부는 앱이 덧붙였어요."
+  },
+  {
+   "id": "v4-062",
+   "lesson": "4",
+   "hanzi": "二十二个学生",
+   "pinyin": "èrshí'èr ge xuésheng",
+   "meaning": "학생 22명 (큰 수 안의 2는 二)",
+   "sourceKey": "teacher4",
+   "sourceLabel": "4과 수업 복습 자료 어휘",
+   "note": "수업 복습퀴즈의 정답·해설에 나온 단어와 표현입니다. 뜻 일부는 앱이 덧붙였어요."
   },
   {
    "id": "v6-001",
@@ -1697,7 +2165,7 @@
    "lesson": "7",
    "hanzi": "电脑",
    "pinyin": "diànnǎo",
-   "meaning": "컴퓨터",
+   "meaning": "컴퓨터 [의역 (개념을 근거로)]",
    "sourceKey": "teacher7",
    "sourceLabel": "7과 수업 복습 자료 어휘",
    "note": "수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."
@@ -2037,7 +2505,7 @@
    "lesson": "7",
    "hanzi": "热狗",
    "pinyin": "règǒu",
-   "meaning": "핫도그",
+   "meaning": "핫도그 [의역 (뜻을 하나하나 직역)]",
    "sourceKey": "sheet7",
    "sourceLabel": "7과 단어 학습지",
    "note": "학습지에는 뜻만 인쇄돼 있어요. 간화자와 병음은 앱이 채운 답이니 교재와 대조하세요."
@@ -2201,6 +2669,196 @@
    "sourceKey": "summary7",
    "sourceLabel": "7과 정리 학습지",
    "note": "학습지에는 한국어만 있어요. 중국어는 앱이 쓴 예시 답안이에요(교사 공식 정답 아님). 不가 아니라 没. 예: 我没吃过。"
+  },
+  {
+   "id": "v7-061",
+   "lesson": "7",
+   "hanzi": "咖啡",
+   "pinyin": "kāfēi",
+   "meaning": "커피 [음역]",
+   "sourceKey": "loan7",
+   "sourceLabel": "외래어 만드는 법 학습지",
+   "note": "학습지에 예시로 나온 단어예요. 외래어 번역법: 음역 / 의역 / 음역+의역 / 반음역+반의역. 수행평가 학습지라 시험 포함 여부는 수업 기준으로 확인하세요."
+  },
+  {
+   "id": "v7-062",
+   "lesson": "7",
+   "hanzi": "甘地",
+   "pinyin": "Gāndì",
+   "meaning": "간디 [음역]",
+   "sourceKey": "loan7",
+   "sourceLabel": "외래어 만드는 법 학습지",
+   "note": "학습지에 예시로 나온 단어예요. 외래어 번역법: 음역 / 의역 / 음역+의역 / 반음역+반의역. 수행평가 학습지라 시험 포함 여부는 수업 기준으로 확인하세요."
+  },
+  {
+   "id": "v7-063",
+   "lesson": "7",
+   "hanzi": "意大利",
+   "pinyin": "Yìdàlì",
+   "meaning": "이탈리아 [음역]",
+   "sourceKey": "loan7",
+   "sourceLabel": "외래어 만드는 법 학습지",
+   "note": "학습지에 예시로 나온 단어예요. 외래어 번역법: 음역 / 의역 / 음역+의역 / 반음역+반의역. 수행평가 학습지라 시험 포함 여부는 수업 기준으로 확인하세요."
+  },
+  {
+   "id": "v7-064",
+   "lesson": "7",
+   "hanzi": "沙发",
+   "pinyin": "shāfā",
+   "meaning": "소파 [음역]",
+   "sourceKey": "loan7",
+   "sourceLabel": "외래어 만드는 법 학습지",
+   "note": "학습지의 \"연상되는 뜻 적기\" 빈칸 답은 앱이 채운 것이에요. 외래어 번역법: 음역 / 의역 / 음역+의역 / 반음역+반의역. 수행평가 학습지라 시험 포함 여부는 수업 기준으로 확인하세요."
+  },
+  {
+   "id": "v7-065",
+   "lesson": "7",
+   "hanzi": "比萨",
+   "pinyin": "bǐsà",
+   "meaning": "피자 [음역]",
+   "sourceKey": "loan7",
+   "sourceLabel": "외래어 만드는 법 학습지",
+   "note": "학습지의 \"연상되는 뜻 적기\" 빈칸 답은 앱이 채운 것이에요. 외래어 번역법: 음역 / 의역 / 음역+의역 / 반음역+반의역. 수행평가 학습지라 시험 포함 여부는 수업 기준으로 확인하세요."
+  },
+  {
+   "id": "v7-066",
+   "lesson": "7",
+   "hanzi": "奥林匹克",
+   "pinyin": "àolínpǐkè",
+   "meaning": "올림픽 [음역]",
+   "sourceKey": "loan7",
+   "sourceLabel": "외래어 만드는 법 학습지",
+   "note": "학습지의 \"연상되는 뜻 적기\" 빈칸 답은 앱이 채운 것이에요. 외래어 번역법: 음역 / 의역 / 음역+의역 / 반음역+반의역. 수행평가 학습지라 시험 포함 여부는 수업 기준으로 확인하세요."
+  },
+  {
+   "id": "v7-067",
+   "lesson": "7",
+   "hanzi": "超人",
+   "pinyin": "chāorén",
+   "meaning": "슈퍼맨 [의역 (뜻을 하나하나 직역)]",
+   "sourceKey": "loan7",
+   "sourceLabel": "외래어 만드는 법 학습지",
+   "note": "학습지에 예시로 나온 단어예요. 외래어 번역법: 음역 / 의역 / 음역+의역 / 반음역+반의역. 수행평가 학습지라 시험 포함 여부는 수업 기준으로 확인하세요."
+  },
+  {
+   "id": "v7-068",
+   "lesson": "7",
+   "hanzi": "蜜月",
+   "pinyin": "mìyuè",
+   "meaning": "허니문; 신혼여행 [의역 (뜻을 하나하나 직역)]",
+   "sourceKey": "loan7",
+   "sourceLabel": "외래어 만드는 법 학습지",
+   "note": "학습지의 \"연상되는 뜻 적기\" 빈칸 답은 앱이 채운 것이에요. 외래어 번역법: 음역 / 의역 / 음역+의역 / 반음역+반의역. 수행평가 학습지라 시험 포함 여부는 수업 기준으로 확인하세요."
+  },
+  {
+   "id": "v7-069",
+   "lesson": "7",
+   "hanzi": "电视",
+   "pinyin": "diànshì",
+   "meaning": "텔레비전 [의역 (개념을 근거로)]",
+   "sourceKey": "loan7",
+   "sourceLabel": "외래어 만드는 법 학습지",
+   "note": "학습지의 \"연상되는 뜻 적기\" 빈칸 답은 앱이 채운 것이에요. 외래어 번역법: 음역 / 의역 / 음역+의역 / 반음역+반의역. 수행평가 학습지라 시험 포함 여부는 수업 기준으로 확인하세요."
+  },
+  {
+   "id": "v7-070",
+   "lesson": "7",
+   "hanzi": "钢铁侠",
+   "pinyin": "gāngtiěxiá",
+   "meaning": "아이언맨 [의역 (개념을 근거로)]",
+   "sourceKey": "loan7",
+   "sourceLabel": "외래어 만드는 법 학습지",
+   "note": "학습지의 \"연상되는 뜻 적기\" 빈칸 답은 앱이 채운 것이에요. 외래어 번역법: 음역 / 의역 / 음역+의역 / 반음역+반의역. 수행평가 학습지라 시험 포함 여부는 수업 기준으로 확인하세요."
+  },
+  {
+   "id": "v7-071",
+   "lesson": "7",
+   "hanzi": "可口可乐",
+   "pinyin": "kěkǒu kělè",
+   "meaning": "코카콜라 [음역+의역]",
+   "sourceKey": "loan7",
+   "sourceLabel": "외래어 만드는 법 학습지",
+   "note": "학습지에 예시로 나온 단어예요. 외래어 번역법: 음역 / 의역 / 음역+의역 / 반음역+반의역. 수행평가 학습지라 시험 포함 여부는 수업 기준으로 확인하세요."
+  },
+  {
+   "id": "v7-072",
+   "lesson": "7",
+   "hanzi": "咖啡陪你",
+   "pinyin": "kāfēi péi nǐ",
+   "meaning": "카페베네 [음역+의역]",
+   "sourceKey": "loan7",
+   "sourceLabel": "외래어 만드는 법 학습지",
+   "note": "학습지의 \"연상되는 뜻 적기\" 빈칸 답은 앱이 채운 것이에요. 외래어 번역법: 음역 / 의역 / 음역+의역 / 반음역+반의역. 수행평가 학습지라 시험 포함 여부는 수업 기준으로 확인하세요."
+  },
+  {
+   "id": "v7-073",
+   "lesson": "7",
+   "hanzi": "托福",
+   "pinyin": "tuōfú",
+   "meaning": "토플(TOEFL) [음역+의역]",
+   "sourceKey": "loan7",
+   "sourceLabel": "외래어 만드는 법 학습지",
+   "note": "학습지의 \"연상되는 뜻 적기\" 빈칸 답은 앱이 채운 것이에요. 외래어 번역법: 음역 / 의역 / 음역+의역 / 반음역+반의역. 수행평가 학습지라 시험 포함 여부는 수업 기준으로 확인하세요."
+  },
+  {
+   "id": "v7-074",
+   "lesson": "7",
+   "hanzi": "霹雳舞",
+   "pinyin": "pīlìwǔ",
+   "meaning": "브레이크댄스 [반음역+반의역]",
+   "sourceKey": "loan7",
+   "sourceLabel": "외래어 만드는 법 학습지",
+   "note": "학습지에 예시로 나온 단어예요. 외래어 번역법: 음역 / 의역 / 음역+의역 / 반음역+반의역. 수행평가 학습지라 시험 포함 여부는 수업 기준으로 확인하세요."
+  },
+  {
+   "id": "v7-075",
+   "lesson": "7",
+   "hanzi": "迷你裙",
+   "pinyin": "mínǐqún",
+   "meaning": "미니스커트 [반음역+반의역]",
+   "sourceKey": "loan7",
+   "sourceLabel": "외래어 만드는 법 학습지",
+   "note": "학습지의 \"연상되는 뜻 적기\" 빈칸 답은 앱이 채운 것이에요. 외래어 번역법: 음역 / 의역 / 음역+의역 / 반음역+반의역. 수행평가 학습지라 시험 포함 여부는 수업 기준으로 확인하세요."
+  },
+  {
+   "id": "v7-076",
+   "lesson": "7",
+   "hanzi": "摩托车",
+   "pinyin": "mótuōchē",
+   "meaning": "오토바이 [반음역+반의역]",
+   "sourceKey": "loan7",
+   "sourceLabel": "외래어 만드는 법 학습지",
+   "note": "학습지의 \"연상되는 뜻 적기\" 빈칸 답은 앱이 채운 것이에요. 외래어 번역법: 음역 / 의역 / 음역+의역 / 반음역+반의역. 수행평가 학습지라 시험 포함 여부는 수업 기준으로 확인하세요."
+  },
+  {
+   "id": "v7-077",
+   "lesson": "7",
+   "hanzi": "啤酒",
+   "pinyin": "píjiǔ",
+   "meaning": "맥주 [음역 + 부류 이름]",
+   "sourceKey": "loan7",
+   "sourceLabel": "외래어 만드는 법 학습지",
+   "note": "학습지에 예시로 나온 단어예요. 외래어 번역법: 음역 / 의역 / 음역+의역 / 반음역+반의역. 수행평가 학습지라 시험 포함 여부는 수업 기준으로 확인하세요."
+  },
+  {
+   "id": "v7-078",
+   "lesson": "7",
+   "hanzi": "吉普车",
+   "pinyin": "jípǔchē",
+   "meaning": "지프차 [음역 + 부류 이름]",
+   "sourceKey": "loan7",
+   "sourceLabel": "외래어 만드는 법 학습지",
+   "note": "학습지의 \"연상되는 뜻 적기\" 빈칸 답은 앱이 채운 것이에요. 외래어 번역법: 음역 / 의역 / 음역+의역 / 반음역+반의역. 수행평가 학습지라 시험 포함 여부는 수업 기준으로 확인하세요."
+  },
+  {
+   "id": "v7-079",
+   "lesson": "7",
+   "hanzi": "保龄球",
+   "pinyin": "bǎolíngqiú",
+   "meaning": "볼링 [음역 + 부류 이름]",
+   "sourceKey": "loan7",
+   "sourceLabel": "외래어 만드는 법 학습지",
+   "note": "학습지의 \"연상되는 뜻 적기\" 빈칸 답은 앱이 채운 것이에요. 외래어 번역법: 음역 / 의역 / 음역+의역 / 반음역+반의역. 수행평가 학습지라 시험 포함 여부는 수업 기준으로 확인하세요."
   }
  ],
  "questions": [

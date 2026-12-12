@@ -692,10 +692,10 @@ function SettingsView({ctx}) {
           <ul class="scope">
             ${ALL_UNITS.map(u => html`<li key=${u}><span class="unit-tag">${unitName(u)}</span><div><b>${UNIT[u].name}</b><small>${
               u === '문화' ? '학습지 원문 미확인. 일반 문화 상식으로 대체하지 않음.'
-              : u === '1' ? '병음표·듣기 해설·기출 유형을 바탕으로 한 핵심 개념 연습'
+              : u === '1' ? '병음표·듣기 해설·기출 유형 개념 연습 + 성조 복습퀴즈 단어'
               : u === '6' ? '복습 자료의 본문1 안내 기준. 교재 원문 전체 대조 전.'
-              : u === '7' ? '단어 학습지 45개·정리 학습지 문장 + 복습 자료 어휘. 빈칸 답은 앱이 채운 것이니 교재와 대조.'
-              : '학습지 사진의 단어·표현 + 새 연습문항'}</small></div></li>`)}
+              : u === '7' ? '단어·정리 학습지 + 외래어 만드는 법 학습지 + 복습 자료 어휘. 빈칸 답은 앱이 채운 것이니 교재와 대조.'
+              : '학습지 사진의 단어·표현 + 복습퀴즈 표현 + 새 연습문항'}</small></div></li>`)}
           </ul>
           <div class="disclosures">
           <${Collapsible} trigger="사용한 자료" defaultIsOpen=${false}>
