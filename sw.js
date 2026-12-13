@@ -1,5 +1,5 @@
 // Offline cache for the installed app. Built from src/sw.js; VERSION is replaced at build time.
-const VERSION = '7c29d564b3';
+const VERSION = '2380106afe';
 const CACHE = 'csr-' + VERSION;
 const ASSETS = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './icons/icon-maskable-512.png', './icons/apple-touch-icon.png'];
 
