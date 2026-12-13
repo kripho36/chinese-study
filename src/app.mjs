@@ -46,12 +46,46 @@ const useInstall = () => useSyncExternalStore(f => { install.listeners.add(f); r
 
 // ---------- speech ----------
 const speechOk = () => 'speechSynthesis' in window && 'SpeechSynthesisUtterance' in window;
-if (speechOk()) { speechSynthesis.getVoices(); speechSynthesis.addEventListener?.('voiceschanged', () => speechSynthesis.getVoices()); }
+const ZH_NAME = /chinese|mandarin|中文|普通话|普通話|國語|国语|tingting|婷婷|huihui|xiaoxiao|xiaoyi|yaoyao|kangkang|yunxi|yunyang|meijia/i;
+const isZhVoice = v => /^(zh|cmn)([-_]|$)/i.test(v.lang) || (ZH_NAME.test(v.name) && !/^yue|[-_]HK/i.test(v.lang));
+/** Prefer Mainland Mandarin; avoid Cantonese if anything else exists. */
+function findZhVoice(voices) {
+  const zh = voices.filter(isZhVoice);
+  return zh.find(v => /[-_](CN|SG|Hans)/i.test(v.lang)) || zh.find(v => !/HK|yue/i.test(v.lang + v.name)) || zh[0] || null;
+}
+const PLATFORM = (() => {
+  const ua = navigator.userAgent;
+  if (/iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1)) return 'ios';
+  if (/Android/.test(ua)) return 'android';
+  if (/Windows/.test(ua)) return 'windows';
+  if (/Macintosh/.test(ua)) return 'mac';
+  return 'other';
+})();
+const VOICE_HELP = {
+  ios: ['설정 → 손쉬운 사용 → 읽기 및 말하기 → 음성으로 가기', '중국어(중국 본토)에서 음성 하나(예: Tingting)를 내려받기', '이 앱을 완전히 닫았다가 다시 열기'],
+  android: ['설정에서 "텍스트 음성 변환" 또는 "글자 읽어주기"를 검색', '기본 엔진을 Google로 두고 톱니바퀴 → 음성 데이터 설치 → 중국어 내려받기', '이 앱을 완전히 닫았다가 다시 열기'],
+  windows: ['가장 빠른 방법: 이 주소를 Microsoft Edge나 Chrome으로 열기 (인터넷이 연결돼 있으면 중국어 음성이 들어 있어요)', '또는 Windows 설정 → 시간 및 언어 → 음성 → 음성 추가 → 중국어(간체, 중국) 설치', '설치했다면 브라우저를 완전히 닫았다가 다시 열기'],
+  mac: ['시스템 설정 → 손쉬운 사용 → 읽기 및 말하기 → 시스템 음성 → 음성 관리', '중국어(중국 본토) 음성 내려받기', '브라우저를 다시 열기'],
+  other: ['기기 설정의 텍스트 음성 변환(TTS)에서 중국어 음성 추가', '브라우저를 다시 열기'],
+};
+const VOICE_TIP = {
+  ios: '설정 → 손쉬운 사용 → 읽기 및 말하기 → 음성 → 중국어에서 받을 수 있어요',
+  android: '설정 → 텍스트 음성 변환 → 음성 데이터 설치 → 중국어에서 받을 수 있어요',
+  windows: 'Edge나 Chrome으로 열면 바로 들려요',
+  mac: '시스템 설정 → 손쉬운 사용 → 읽기 및 말하기에서 받을 수 있어요',
+  other: '기기의 TTS 설정에서 중국어를 추가해 주세요',
+};
+const voiceStore = {v: 0, listeners: new Set()};
+if (speechOk()) {
+  speechSynthesis.getVoices();
+  speechSynthesis.addEventListener?.('voiceschanged', () => { voiceStore.v++; voiceStore.listeners.forEach(f => f()); });
+}
+const useVoiceVersion = () => useSyncExternalStore(f => { voiceStore.listeners.add(f); return () => voiceStore.listeners.delete(f); }, () => voiceStore.v);
 /** Returns 'ok' | 'unsupported' | 'novoice'. */
 function speak(text) {
   if (!speechOk()) return 'unsupported';
   const voices = speechSynthesis.getVoices();
-  const voice = voices.find(v => /^zh[-_](CN|SG|Hans)/i.test(v.lang)) || voices.find(v => /^zh/i.test(v.lang));
+  const voice = findZhVoice(voices);
   if (!voice && voices.length) return 'novoice';
   speechSynthesis.cancel();
   const u = new SpeechSynthesisUtterance(text);
@@ -59,6 +93,18 @@ function speak(text) {
   u.rate = 0.8;
   speechSynthesis.speak(u);
   return 'ok';
+}
+function VoiceStatus() {
+  useVoiceVersion();
+  if (!speechOk()) return html`<${Text} color="secondary">이 브라우저는 음성 읽기를 지원하지 않아요.<//>`;
+  const voices = speechSynthesis.getVoices();
+  const zh = findZhVoice(voices);
+  if (zh) return html`<${Text}>이 기기에서 찾은 중국어 음성: <b>${zh.name}</b><//>`;
+  const langs = [...new Set(voices.map(v => v.lang))].slice(0, 5).join(', ');
+  return html`
+    <${Banner} status="warning" title="이 기기에서 중국어 음성을 못 찾았어요" collapsible=${false}
+      description=${voices.length ? `지금 있는 음성: ${voices.length}개 (${langs})` : '음성 목록이 비어 있어요.'} />
+    <ol class="voice-steps">${VOICE_HELP[PLATFORM].map(s => html`<li key=${s}>${s}</li>`)}</ol>`;
 }
 
 // ---------- hash routing (Android back button works) ----------
@@ -124,7 +170,7 @@ function App() {
   const speakItem = item => {
     const r = speak(item.hanzi || item.answer || '');
     if (r === 'ok') return true;
-    say(r === 'unsupported' ? '이 브라우저는 음성 읽기를 지원하지 않아요.' : '기기에 중국어 음성이 없어요. 설정 > 언어에서 중국어 음성을 추가해 주세요.', 'error');
+    say(r === 'unsupported' ? '이 브라우저는 음성 읽기를 지원하지 않아요.' : `이 기기에 중국어 음성이 없어요. ${VOICE_TIP[PLATFORM]}. 자세한 방법은 설정 탭에 있어요.`, 'error');
     if (store.session && store.direction() === 'audio') store.markAudioUnavailable();
     return false;
   };
@@ -680,6 +726,7 @@ function SettingsView({ctx}) {
         <${VStack} gap=${3}>
           <${Heading} level=${2}>중국어 음성<//>
           <${Text} color="secondary">기기에 중국어 음성이 있을 때만 들을 수 있어요. 없어도 종이 쓰기와 개념 훈련은 그대로 돼요.<//>
+          <${VoiceStatus} />
           <${Button} variant="secondary" label="음성 테스트 · 你好" icon=${ic(Volume2)} onClick=${() => { if (ctx.speakItem({hanzi: '你好'})) ctx.say('재생했어요. 소리가 안 들리면 무음 모드를 확인해 주세요.'); }} />
           <${Button} variant="ghost" label="내 수업 카드 추가" icon=${ic(Plus)} onClick=${() => ctx.openAdd()} />
         <//>

@@ -242,3 +242,5 @@ body { margin: 0; font-family: var(--font-family-body); overscroll-behavior-y: n
   #print-sheet .line { border-bottom: 1px solid #999; height: 22pt; }
 }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
+
+.voice-steps { margin: 0; padding-left: 1.4em; display: grid; gap: 6px; line-height: 1.5; }
