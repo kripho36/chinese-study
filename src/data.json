@@ -56,6 +56,10 @@
    {
     "name": "외래어 만드는 법 학습지 (브랜드네이밍 수행평가지)",
     "note": "음역·의역·음역+의역·반음역+반의역 예시 단어 19개 추가, 热狗·电脑에 번역법 표시. 빈칸 답은 앱이 채운 것. 수행평가 학습지라 시험 포함 여부는 수업 기준으로 확인."
+   },
+   {
+    "name": "7과 교과서 단어장·본문 사진",
+    "note": "단어 24개와 본문 10문장은 교과서 표기 그대로. 같은 단어의 기존 카드는 교과서 병음·뜻으로 교체. 본문의 한국어 뜻만 앱이 옮김."
    }
   ]
  },
@@ -2081,14 +2085,104 @@
    "note": "수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."
   },
   {
+   "id": "v7-021",
+   "lesson": "7",
+   "hanzi": "四川",
+   "pinyin": "Sìchuān",
+   "meaning": "쓰촨",
+   "sourceKey": "textbook7",
+   "sourceLabel": "7과 교과서 단어장",
+   "note": "교과서 단어장 표기 그대로예요."
+  },
+  {
+   "id": "v7-022",
+   "lesson": "7",
+   "hanzi": "吃",
+   "pinyin": "chī",
+   "meaning": "먹다",
+   "sourceKey": "textbook7",
+   "sourceLabel": "7과 교과서 단어장",
+   "note": "교과서 단어장 표기 그대로예요."
+  },
+  {
+   "id": "v7-023",
+   "lesson": "7",
+   "hanzi": "过",
+   "pinyin": "guo",
+   "meaning": "~한 적 있다",
+   "sourceKey": "textbook7",
+   "sourceLabel": "7과 교과서 단어장",
+   "note": "동사 바로 뒤에 붙어 경험을 나타내요 (경성 guo). 부정: 没 + 동사 + 过."
+  },
+  {
+   "id": "v7-024",
+   "lesson": "7",
+   "hanzi": "没",
+   "pinyin": "méi",
+   "meaning": "~하지 않았다",
+   "sourceKey": "textbook7",
+   "sourceLabel": "7과 교과서 단어장",
+   "note": "경험·과거의 부정은 不가 아니라 没: 我还没吃过。"
+  },
+  {
+   "id": "v7-003",
+   "lesson": "7",
+   "hanzi": "味道",
+   "pinyin": "wèidao",
+   "meaning": "맛",
+   "sourceKey": "textbook7",
+   "sourceLabel": "7과 교과서 단어장",
+   "note": "교과서 표기는 경성 wèidao예요."
+  },
+  {
+   "id": "v7-015",
+   "lesson": "7",
+   "hanzi": "怎么样",
+   "pinyin": "zěnmeyàng",
+   "meaning": "어떠하다",
+   "sourceKey": "textbook7",
+   "sourceLabel": "7과 교과서 단어장",
+   "note": "교과서 단어장 표기 그대로예요."
+  },
+  {
+   "id": "v7-009",
+   "lesson": "7",
+   "hanzi": "因为",
+   "pinyin": "yīnwèi",
+   "meaning": "왜냐하면",
+   "sourceKey": "textbook7",
+   "sourceLabel": "7과 교과서 단어장",
+   "note": "교과서 단어장 표기 그대로예요."
+  },
+  {
+   "id": "v7-025",
+   "lesson": "7",
+   "hanzi": "放",
+   "pinyin": "fàng",
+   "meaning": "넣다",
+   "sourceKey": "textbook7",
+   "sourceLabel": "7과 교과서 단어장",
+   "note": "교과서 단어장 표기 그대로예요."
+  },
+  {
+   "id": "v7-026",
+   "lesson": "7",
+   "hanzi": "多",
+   "pinyin": "duō",
+   "meaning": "많다",
+   "sourceKey": "textbook7",
+   "sourceLabel": "7과 교과서 단어장",
+   "note": "교과서 단어장 표기 그대로예요."
+  },
+  {
    "id": "v7-001",
    "lesson": "7",
    "hanzi": "辣椒",
    "pinyin": "làjiāo",
    "meaning": "고추",
-   "sourceKey": "teacher7",
-   "sourceLabel": "7과 수업 복습 자료 어휘",
-   "note": "수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."
+   "sourceKey": "textbook7",
+   "sourceLabel": "7과 교과서 단어장",
+   "note": "교과서 단어장 표기 그대로예요."
   },
   {
    "id": "v7-002",
@@ -2096,59 +2190,19 @@
    "hanzi": "大蒜",
    "pinyin": "dàsuàn",
    "meaning": "마늘",
-   "sourceKey": "teacher7",
-   "sourceLabel": "7과 수업 복습 자료 어휘",
-   "note": "수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."
+   "sourceKey": "textbook7",
+   "sourceLabel": "7과 교과서 단어장",
+   "note": "교과서 단어장 표기 그대로예요."
   },
   {
-   "id": "v7-003",
+   "id": "v7-019",
    "lesson": "7",
-   "hanzi": "味道",
-   "pinyin": "wèidào",
-   "meaning": "맛",
-   "sourceKey": "teacher7",
-   "sourceLabel": "7과 수업 복습 자료 어휘",
-   "note": "수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."
-  },
-  {
-   "id": "v7-004",
-   "lesson": "7",
-   "hanzi": "麻辣烫",
-   "pinyin": "málàtàng",
-   "meaning": "마라탕",
-   "sourceKey": "teacher7",
-   "sourceLabel": "7과 수업 복습 자료 어휘",
-   "note": "수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."
-  },
-  {
-   "id": "v7-005",
-   "lesson": "7",
-   "hanzi": "麻婆豆腐",
-   "pinyin": "mápódòufu",
-   "meaning": "마파두부",
-   "sourceKey": "teacher7",
-   "sourceLabel": "7과 수업 복습 자료 어휘",
-   "note": "수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."
-  },
-  {
-   "id": "v7-006",
-   "lesson": "7",
-   "hanzi": "辣子鸡",
-   "pinyin": "làzijī",
-   "meaning": "라쯔지 (고추 닭요리)",
-   "sourceKey": "teacher7",
-   "sourceLabel": "7과 수업 복습 자료 어휘",
-   "note": "수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."
-  },
-  {
-   "id": "v7-007",
-   "lesson": "7",
-   "hanzi": "火锅",
-   "pinyin": "huǒguō",
-   "meaning": "훠궈; 중국식 샤브샤브",
-   "sourceKey": "teacher7",
-   "sourceLabel": "7과 수업 복습 자료 어휘",
-   "note": "수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."
+   "hanzi": "什么的",
+   "pinyin": "shénme de",
+   "meaning": "~등",
+   "sourceKey": "textbook7",
+   "sourceLabel": "7과 교과서 단어장",
+   "note": "교과서 단어장 표기 그대로예요."
   },
   {
    "id": "v7-008",
@@ -2156,19 +2210,219 @@
    "hanzi": "所以",
    "pinyin": "suǒyǐ",
    "meaning": "그래서",
-   "sourceKey": "teacher7",
-   "sourceLabel": "7과 수업 복습 자료 어휘",
-   "note": "수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."
+   "sourceKey": "textbook7",
+   "sourceLabel": "7과 교과서 단어장",
+   "note": "교과서 단어장 표기 그대로예요."
   },
   {
-   "id": "v7-009",
+   "id": "v7-027",
    "lesson": "7",
-   "hanzi": "因为",
-   "pinyin": "yīnwèi",
-   "meaning": "왜냐하면; ~때문에",
-   "sourceKey": "teacher7",
-   "sourceLabel": "7과 수업 복습 자료 어휘",
-   "note": "수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."
+   "hanzi": "辣",
+   "pinyin": "là",
+   "meaning": "맵다",
+   "sourceKey": "textbook7",
+   "sourceLabel": "7과 교과서 단어장",
+   "note": "교과서 단어장 표기 그대로예요."
+  },
+  {
+   "id": "v7-013",
+   "lesson": "7",
+   "hanzi": "代表",
+   "pinyin": "dàibiǎo",
+   "meaning": "대표(하다)",
+   "sourceKey": "textbook7",
+   "sourceLabel": "7과 교과서 단어장",
+   "note": "교과서 단어장 표기 그대로예요."
+  },
+  {
+   "id": "v7-006",
+   "lesson": "7",
+   "hanzi": "辣子鸡",
+   "pinyin": "làzijī",
+   "meaning": "라즈지",
+   "sourceKey": "textbook7",
+   "sourceLabel": "7과 교과서 단어장",
+   "note": "교과서 단어장 표기 그대로예요."
+  },
+  {
+   "id": "v7-005",
+   "lesson": "7",
+   "hanzi": "麻婆豆腐",
+   "pinyin": "mápódòufu",
+   "meaning": "마파두부",
+   "sourceKey": "textbook7",
+   "sourceLabel": "7과 교과서 단어장",
+   "note": "교과서 단어장 표기 그대로예요."
+  },
+  {
+   "id": "v7-007",
+   "lesson": "7",
+   "hanzi": "火锅",
+   "pinyin": "huǒguō",
+   "meaning": "중국식 샤브샤브",
+   "sourceKey": "textbook7",
+   "sourceLabel": "7과 교과서 단어장",
+   "note": "교과서 단어장 표기예요. 우리말로는 보통 \"훠궈\"라고 해요."
+  },
+  {
+   "id": "v7-028",
+   "lesson": "7",
+   "hanzi": "现在",
+   "pinyin": "xiànzài",
+   "meaning": "지금",
+   "sourceKey": "textbook7",
+   "sourceLabel": "7과 교과서 단어장",
+   "note": "교과서 단어장 표기 그대로예요."
+  },
+  {
+   "id": "v7-029",
+   "lesson": "7",
+   "hanzi": "流行的",
+   "pinyin": "liúxíngde",
+   "meaning": "유행하는",
+   "sourceKey": "textbook7",
+   "sourceLabel": "7과 교과서 단어장",
+   "note": "교과서 단어장 표기예요. 본문 병음은 띄어서 liúxíng de로 적혀 있어요."
+  },
+  {
+   "id": "v7-004",
+   "lesson": "7",
+   "hanzi": "麻辣烫",
+   "pinyin": "málàtàng",
+   "meaning": "마라탕",
+   "sourceKey": "textbook7",
+   "sourceLabel": "7과 교과서 단어장",
+   "note": "교과서 단어장 표기 그대로예요."
+  },
+  {
+   "id": "v7-030",
+   "lesson": "7",
+   "hanzi": "辣的",
+   "pinyin": "làde",
+   "meaning": "매운 것",
+   "sourceKey": "textbook7",
+   "sourceLabel": "7과 교과서 단어장",
+   "note": "교과서 단어장 표기예요. 본문 병음은 띄어서 là de로 적혀 있어요. 的를 붙여 \"매운 것\"으로 명사화."
+  },
+  {
+   "id": "v7-014",
+   "lesson": "7",
+   "hanzi": "下次",
+   "pinyin": "xià cì",
+   "meaning": "다음번에",
+   "sourceKey": "textbook7",
+   "sourceLabel": "7과 교과서 단어장",
+   "note": "교과서 단어장 표기 그대로예요."
+  },
+  {
+   "id": "v7-017",
+   "lesson": "7",
+   "hanzi": "请",
+   "pinyin": "qǐng",
+   "meaning": "초대하다",
+   "sourceKey": "textbook7",
+   "sourceLabel": "7과 교과서 단어장",
+   "note": "교과서 단어장 표기예요. 본문에서는 请 + 사람 + 吃 + 음식 = (사람)에게 (음식)을 사 주다(한턱내다)로 쓰여요."
+  },
+  {
+   "id": "v7-049",
+   "lesson": "7",
+   "hanzi": "你吃过四川菜吗？",
+   "pinyin": "Nǐ chīguo Sìchuān cài ma?",
+   "meaning": "너 쓰촨 요리 먹어 본 적 있어?",
+   "sourceKey": "textbook7text",
+   "sourceLabel": "7과 교과서 본문",
+   "note": "중국어와 병음은 교과서 본문 그대로예요. 한국어 뜻은 앱이 옮긴 것이에요(교과서 페이지에 해석 없음)."
+  },
+  {
+   "id": "v7-080",
+   "lesson": "7",
+   "hanzi": "我还没吃过。",
+   "pinyin": "Wǒ hái méi chīguo.",
+   "meaning": "나는 아직 먹어 본 적 없어.",
+   "sourceKey": "textbook7text",
+   "sourceLabel": "7과 교과서 본문",
+   "note": "중국어와 병음은 교과서 본문 그대로예요. 한국어 뜻은 앱이 옮긴 것이에요(교과서 페이지에 해석 없음)."
+  },
+  {
+   "id": "v7-050",
+   "lesson": "7",
+   "hanzi": "味道怎么样？",
+   "pinyin": "Wèidao zěnmeyàng?",
+   "meaning": "맛이 어때?",
+   "sourceKey": "textbook7text",
+   "sourceLabel": "7과 교과서 본문",
+   "note": "중국어와 병음은 교과서 본문 그대로예요. 한국어 뜻은 앱이 옮긴 것이에요(교과서 페이지에 해석 없음)."
+  },
+  {
+   "id": "v7-081",
+   "lesson": "7",
+   "hanzi": "因为放了很多辣椒和大蒜什么的，所以四川菜味道很辣。",
+   "pinyin": "Yīnwèi fàng le hěn duō làjiāo hé dàsuàn shénme de, suǒyǐ Sìchuān cài wèidao hěn là.",
+   "meaning": "고추랑 마늘 같은 걸 많이 넣어서 쓰촨 요리는 맛이 아주 매워.",
+   "sourceKey": "textbook7text",
+   "sourceLabel": "7과 교과서 본문",
+   "note": "중국어와 병음은 교과서 본문 그대로예요. 한국어 뜻은 앱이 옮긴 것이에요(교과서 페이지에 해석 없음)."
+  },
+  {
+   "id": "v7-052",
+   "lesson": "7",
+   "hanzi": "四川菜的代表有什么？",
+   "pinyin": "Sìchuān cài de dàibiǎo yǒu shénme?",
+   "meaning": "쓰촨 요리의 대표 요리는 뭐가 있어?",
+   "sourceKey": "textbook7text",
+   "sourceLabel": "7과 교과서 본문",
+   "note": "중국어와 병음은 교과서 본문 그대로예요. 한국어 뜻은 앱이 옮긴 것이에요(교과서 페이지에 해석 없음)."
+  },
+  {
+   "id": "v7-082",
+   "lesson": "7",
+   "hanzi": "有辣子鸡、麻婆豆腐、火锅，还有现在很流行的麻辣烫等。",
+   "pinyin": "Yǒu làzijī、mápódòufu、huǒguō, háiyǒu xiànzài hěn liúxíng de málàtàng děng.",
+   "meaning": "라즈지, 마파두부, 훠궈가 있고, 지금 아주 유행하는 마라탕 등도 있어.",
+   "sourceKey": "textbook7text",
+   "sourceLabel": "7과 교과서 본문",
+   "note": "중국어와 병음은 교과서 본문 그대로예요. 한국어 뜻은 앱이 옮긴 것이에요(교과서 페이지에 해석 없음)."
+  },
+  {
+   "id": "v7-083",
+   "lesson": "7",
+   "hanzi": "你想尝尝吗？",
+   "pinyin": "Nǐ xiǎng chángchang ma?",
+   "meaning": "(한번) 맛보고 싶어?",
+   "sourceKey": "textbook7text",
+   "sourceLabel": "7과 교과서 본문",
+   "note": "중국어와 병음은 교과서 본문 그대로예요. 한국어 뜻은 앱이 옮긴 것이에요(교과서 페이지에 해석 없음)."
+  },
+  {
+   "id": "v7-054",
+   "lesson": "7",
+   "hanzi": "我很爱吃辣的。",
+   "pinyin": "Wǒ hěn ài chī là de.",
+   "meaning": "나는 매운 걸 아주 좋아해.",
+   "sourceKey": "textbook7text",
+   "sourceLabel": "7과 교과서 본문",
+   "note": "중국어와 병음은 교과서 본문 그대로예요. 한국어 뜻은 앱이 옮긴 것이에요(교과서 페이지에 해석 없음). 喜欢를 써서 我很喜欢吃辣的。라고 해도 같은 뜻이에요."
+  },
+  {
+   "id": "v7-055",
+   "lesson": "7",
+   "hanzi": "那我今天请你吃麻辣烫吧。",
+   "pinyin": "Nà wǒ jīntiān qǐng nǐ chī málàtàng ba.",
+   "meaning": "그럼 오늘은 내가 마라탕 사 줄게.",
+   "sourceKey": "textbook7text",
+   "sourceLabel": "7과 교과서 본문",
+   "note": "중국어와 병음은 교과서 본문 그대로예요. 한국어 뜻은 앱이 옮긴 것이에요(교과서 페이지에 해석 없음)."
+  },
+  {
+   "id": "v7-056",
+   "lesson": "7",
+   "hanzi": "谢谢，下次我请你。",
+   "pinyin": "Xièxie, xià cì wǒ qǐng nǐ.",
+   "meaning": "고마워, 다음번엔 내가 살게.",
+   "sourceKey": "textbook7text",
+   "sourceLabel": "7과 교과서 본문",
+   "note": "중국어와 병음은 교과서 본문 그대로예요. 한국어 뜻은 앱이 옮긴 것이에요(교과서 페이지에 해석 없음)."
   },
   {
    "id": "v7-010",
@@ -2201,51 +2455,11 @@
    "note": "수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."
   },
   {
-   "id": "v7-013",
-   "lesson": "7",
-   "hanzi": "代表",
-   "pinyin": "dàibiǎo",
-   "meaning": "대표하다; 대표",
-   "sourceKey": "teacher7",
-   "sourceLabel": "7과 수업 복습 자료 어휘",
-   "note": "수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."
-  },
-  {
-   "id": "v7-014",
-   "lesson": "7",
-   "hanzi": "下次",
-   "pinyin": "xià cì",
-   "meaning": "다음번",
-   "sourceKey": "teacher7",
-   "sourceLabel": "7과 수업 복습 자료 어휘",
-   "note": "수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."
-  },
-  {
-   "id": "v7-015",
-   "lesson": "7",
-   "hanzi": "怎么样",
-   "pinyin": "zěnmeyàng",
-   "meaning": "어떠하다; 어떻다",
-   "sourceKey": "teacher7",
-   "sourceLabel": "7과 수업 복습 자료 어휘",
-   "note": "수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."
-  },
-  {
    "id": "v7-016",
    "lesson": "7",
    "hanzi": "尝尝",
    "pinyin": "chángchang",
-   "meaning": "좀 맛보다",
-   "sourceKey": "teacher7",
-   "sourceLabel": "7과 수업 복습 자료 어휘",
-   "note": "수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."
-  },
-  {
-   "id": "v7-017",
-   "lesson": "7",
-   "hanzi": "请",
-   "pinyin": "qǐng",
-   "meaning": "청하다; ~해 주세요; 초대하다; 대접하다",
+   "meaning": "(한번) 맛보다",
    "sourceKey": "teacher7",
    "sourceLabel": "7과 수업 복습 자료 어휘",
    "note": "수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."
@@ -2261,124 +2475,14 @@
    "note": "수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."
   },
   {
-   "id": "v7-019",
-   "lesson": "7",
-   "hanzi": "什么的",
-   "pinyin": "shénme de",
-   "meaning": "~따위; ~등",
-   "sourceKey": "teacher7",
-   "sourceLabel": "7과 수업 복습 자료 어휘",
-   "note": "수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."
-  },
-  {
    "id": "v7-020",
    "lesson": "7",
    "hanzi": "流行",
    "pinyin": "liúxíng",
-   "meaning": "유행하다",
+   "meaning": "유행하다 (교과서 단어장은 流行的 liúxíngde 유행하는)",
    "sourceKey": "teacher7",
    "sourceLabel": "7과 수업 복습 자료 어휘",
    "note": "수업 복습 자료의 어휘를 정리한 카드입니다. 교재 전체 단어장을 대체하지 않습니다."
-  },
-  {
-   "id": "v7-021",
-   "lesson": "7",
-   "hanzi": "四川",
-   "pinyin": "Sìchuān",
-   "meaning": "쓰촨(사천) [지명]",
-   "sourceKey": "sheet7",
-   "sourceLabel": "7과 단어 학습지",
-   "note": "학습지에는 간화자만 인쇄돼 있어요. 병음과 뜻은 앱이 채운 답이니 교재와 대조하세요."
-  },
-  {
-   "id": "v7-022",
-   "lesson": "7",
-   "hanzi": "吃",
-   "pinyin": "chī",
-   "meaning": "먹다",
-   "sourceKey": "sheet7",
-   "sourceLabel": "7과 단어 학습지",
-   "note": "학습지에는 뜻만 인쇄돼 있어요. 간화자와 병음은 앱이 채운 답이니 교재와 대조하세요."
-  },
-  {
-   "id": "v7-023",
-   "lesson": "7",
-   "hanzi": "过",
-   "pinyin": "guo",
-   "meaning": "~한 적 있다 (경험)",
-   "sourceKey": "sheet7",
-   "sourceLabel": "7과 단어 학습지",
-   "note": "학습지에는 간화자만 인쇄돼 있어요. 병음과 뜻은 앱이 채운 답이니 교재와 대조하세요."
-  },
-  {
-   "id": "v7-024",
-   "lesson": "7",
-   "hanzi": "没",
-   "pinyin": "méi",
-   "meaning": "~하지 않았다",
-   "sourceKey": "sheet7",
-   "sourceLabel": "7과 단어 학습지",
-   "note": "학습지에는 뜻만 인쇄돼 있어요. 간화자와 병음은 앱이 채운 답이니 교재와 대조하세요."
-  },
-  {
-   "id": "v7-025",
-   "lesson": "7",
-   "hanzi": "放",
-   "pinyin": "fàng",
-   "meaning": "넣다",
-   "sourceKey": "sheet7",
-   "sourceLabel": "7과 단어 학습지",
-   "note": "학습지에는 뜻만 인쇄돼 있어요. 간화자와 병음은 앱이 채운 답이니 교재와 대조하세요."
-  },
-  {
-   "id": "v7-026",
-   "lesson": "7",
-   "hanzi": "多",
-   "pinyin": "duō",
-   "meaning": "많다",
-   "sourceKey": "sheet7",
-   "sourceLabel": "7과 단어 학습지",
-   "note": "학습지에는 뜻만 인쇄돼 있어요. 간화자와 병음은 앱이 채운 답이니 교재와 대조하세요."
-  },
-  {
-   "id": "v7-027",
-   "lesson": "7",
-   "hanzi": "辣",
-   "pinyin": "là",
-   "meaning": "맵다",
-   "sourceKey": "sheet7",
-   "sourceLabel": "7과 단어 학습지",
-   "note": "학습지에는 뜻만 인쇄돼 있어요. 간화자와 병음은 앱이 채운 답이니 교재와 대조하세요."
-  },
-  {
-   "id": "v7-028",
-   "lesson": "7",
-   "hanzi": "现在",
-   "pinyin": "xiànzài",
-   "meaning": "지금",
-   "sourceKey": "sheet7",
-   "sourceLabel": "7과 단어 학습지",
-   "note": "학습지에는 뜻만 인쇄돼 있어요. 간화자와 병음은 앱이 채운 답이니 교재와 대조하세요."
-  },
-  {
-   "id": "v7-029",
-   "lesson": "7",
-   "hanzi": "流行的",
-   "pinyin": "liúxíng de",
-   "meaning": "유행하는 (것)",
-   "sourceKey": "sheet7",
-   "sourceLabel": "7과 단어 학습지",
-   "note": "학습지에는 간화자만 인쇄돼 있어요. 병음과 뜻은 앱이 채운 답이니 교재와 대조하세요."
-  },
-  {
-   "id": "v7-030",
-   "lesson": "7",
-   "hanzi": "辣的",
-   "pinyin": "là de",
-   "meaning": "매운 것",
-   "sourceKey": "sheet7",
-   "sourceLabel": "7과 단어 학습지",
-   "note": "학습지에는 간화자만 인쇄돼 있어요. 병음과 뜻은 앱이 채운 답이니 교재와 대조하세요."
   },
   {
    "id": "v7-031",
@@ -2561,26 +2665,6 @@
    "note": "학습지에는 간화자만 인쇄돼 있어요. 병음과 뜻은 앱이 채운 답이니 교재와 대조하세요."
   },
   {
-   "id": "v7-049",
-   "lesson": "7",
-   "hanzi": "你吃过四川菜吗？",
-   "pinyin": "Nǐ chīguo Sìchuān cài ma?",
-   "meaning": "너 쓰촨 요리 먹어 본 적 있니?",
-   "sourceKey": "summary7",
-   "sourceLabel": "7과 정리 학습지",
-   "note": "학습지에는 한국어만 있어요. 중국어는 앱이 쓴 예시 답안이에요(교사 공식 정답 아님). 학습지 제목과 같은 문장이에요."
-  },
-  {
-   "id": "v7-050",
-   "lesson": "7",
-   "hanzi": "味道怎么样？",
-   "pinyin": "Wèidào zěnmeyàng?",
-   "meaning": "맛이 어때?",
-   "sourceKey": "summary7",
-   "sourceLabel": "7과 정리 학습지",
-   "note": "학습지에는 한국어만 있어요. 중국어는 앱이 쓴 예시 답안이에요(교사 공식 정답 아님). 怎么样 의문문에는 吗를 붙이지 않아요."
-  },
-  {
    "id": "v7-051",
    "lesson": "7",
    "hanzi": "我还没吃过四川菜。",
@@ -2588,57 +2672,17 @@
    "meaning": "나는 아직 (쓰촨 요리를) 먹어 본 적이 없어.",
    "sourceKey": "summary7",
    "sourceLabel": "7과 정리 학습지",
-   "note": "학습지에는 한국어만 있어요. 중국어는 앱이 쓴 예시 답안이에요(교사 공식 정답 아님). 학습지 틀: 我(还)没吃(过)四川菜。 경험의 부정은 没…过."
-  },
-  {
-   "id": "v7-052",
-   "lesson": "7",
-   "hanzi": "四川菜的代表有什么？",
-   "pinyin": "Sìchuān cài de dàibiǎo yǒu shénme?",
-   "meaning": "쓰촨 요리의 대표는 뭐가 있어?",
-   "sourceKey": "summary7",
-   "sourceLabel": "7과 정리 학습지",
-   "note": "학습지에는 한국어만 있어요. 중국어는 앱이 쓴 예시 답안이에요(교사 공식 정답 아님). 의문사 什么는 답이 들어갈 자리에 그대로 둬요."
+   "note": "정리 학습지에는 한국어만 있어요. 중국어는 앱이 교과서 본문에 맞춰 쓴 예시 답안이에요(교사 공식 정답 아님). 학습지 틀: 我(还)没吃(过)四川菜。 경험의 부정은 没…过."
   },
   {
    "id": "v7-053",
    "lesson": "7",
-   "hanzi": "四川菜的味道很辣。",
-   "pinyin": "Sìchuān cài de wèidào hěn là.",
+   "hanzi": "四川菜味道很辣。",
+   "pinyin": "Sìchuān cài wèidao hěn là.",
    "meaning": "쓰촨 요리는 맛이 아주 매워.",
    "sourceKey": "summary7",
    "sourceLabel": "7과 정리 학습지",
-   "note": "학습지에는 한국어만 있어요. 중국어는 앱이 쓴 예시 답안이에요(교사 공식 정답 아님). 아주 = 很 (非常도 가능). 四川菜很辣。처럼 줄여 쓸 수도 있어요."
-  },
-  {
-   "id": "v7-054",
-   "lesson": "7",
-   "hanzi": "我很喜欢吃辣的。",
-   "pinyin": "Wǒ hěn xǐhuan chī là de.",
-   "meaning": "나는 매운 것을 아주 좋아해.",
-   "sourceKey": "summary7",
-   "sourceLabel": "7과 정리 학습지",
-   "note": "학습지에는 한국어만 있어요. 중국어는 앱이 쓴 예시 답안이에요(교사 공식 정답 아님). 我很喜欢辣的。도 가능. 辣的 = 매운 것(的로 명사화)."
-  },
-  {
-   "id": "v7-055",
-   "lesson": "7",
-   "hanzi": "今天我请你吃麻辣烫。",
-   "pinyin": "Jīntiān wǒ qǐng nǐ chī málàtàng.",
-   "meaning": "오늘은 내가 마라탕 사 줄게.",
-   "sourceKey": "summary7",
-   "sourceLabel": "7과 정리 학습지",
-   "note": "학습지에는 한국어만 있어요. 중국어는 앱이 쓴 예시 답안이에요(교사 공식 정답 아님). 请 + 사람 + 吃 + 음식 = (사람)에게 (음식)을 사 주다."
-  },
-  {
-   "id": "v7-056",
-   "lesson": "7",
-   "hanzi": "谢谢，下次我请你。",
-   "pinyin": "Xièxie, xià cì wǒ qǐng nǐ.",
-   "meaning": "고마워, 다음번엔 내가 살게.",
-   "sourceKey": "summary7",
-   "sourceLabel": "7과 정리 학습지",
-   "note": "학습지에는 한국어만 있어요. 중국어는 앱이 쓴 예시 답안이에요(교사 공식 정답 아님). 下次我请客。도 가능."
+   "note": "교과서 본문 표현: …所以四川菜味道很辣。 (四川菜的味道很辣。도 가능)"
   },
   {
    "id": "v7-057",
@@ -2648,7 +2692,7 @@
    "meaning": "나는 훠궈를 먹어 본 적이 있어.",
    "sourceKey": "summary7",
    "sourceLabel": "7과 정리 학습지",
-   "note": "학습지에는 한국어만 있어요. 중국어는 앱이 쓴 예시 답안이에요(교사 공식 정답 아님). 过는 동사 바로 뒤. 경험에는 了를 쓰지 않아요."
+   "note": "정리 학습지에는 한국어만 있어요. 중국어는 앱이 교과서 본문에 맞춰 쓴 예시 답안이에요(교사 공식 정답 아님). 过는 동사 바로 뒤. 경험에는 了를 쓰지 않아요."
   },
   {
    "id": "v7-058",
@@ -2658,7 +2702,7 @@
    "meaning": "바깥이 아주 추워서, 나는 나가고 싶지 않아.",
    "sourceKey": "summary7",
    "sourceLabel": "7과 정리 학습지",
-   "note": "학습지에는 한국어만 있어요. 중국어는 앱이 쓴 예시 답안이에요(교사 공식 정답 아님). 因为(원인)…，所以(결과)… 순서."
+   "note": "정리 학습지에는 한국어만 있어요. 중국어는 앱이 교과서 본문에 맞춰 쓴 예시 답안이에요(교사 공식 정답 아님). 因为(원인)…，所以(결과)… 순서."
   },
   {
    "id": "v7-059",
@@ -2668,7 +2712,7 @@
    "meaning": "아주 매워서, 나는 쓰촨 요리를 좋아해.",
    "sourceKey": "summary7",
    "sourceLabel": "7과 정리 학습지",
-   "note": "학습지에는 한국어만 있어요. 중국어는 앱이 쓴 예시 답안이에요(교사 공식 정답 아님). 因为四川菜很辣，所以我很喜欢。처럼 써도 돼요."
+   "note": "정리 학습지에는 한국어만 있어요. 중국어는 앱이 교과서 본문에 맞춰 쓴 예시 답안이에요(교사 공식 정답 아님). 因为四川菜很辣，所以我很喜欢。처럼 써도 돼요."
   },
   {
    "id": "v7-060",
@@ -2678,7 +2722,7 @@
    "meaning": "경험의 부정형: ___ + 동사 + 过 (~한 적 없다)",
    "sourceKey": "summary7",
    "sourceLabel": "7과 정리 학습지",
-   "note": "학습지에는 한국어만 있어요. 중국어는 앱이 쓴 예시 답안이에요(교사 공식 정답 아님). 不가 아니라 没. 예: 我没吃过。"
+   "note": "정리 학습지에는 한국어만 있어요. 중국어는 앱이 교과서 본문에 맞춰 쓴 예시 답안이에요(교사 공식 정답 아님). 不가 아니라 没. 예: 我没吃过。"
   },
   {
    "id": "v7-061",
@@ -4252,7 +4296,7 @@
    ],
    "sourceKey": "teacher7",
    "sourceLabel": "기출 유형을 참고한 새 연습문항",
-   "pinyin": "Mápódòufu de wèidào zěnmeyàng?",
+   "pinyin": "Mápódòufu de wèidao zěnmeyàng?",
    "meaning": "마파두부의 맛이 어때?"
   },
   {
